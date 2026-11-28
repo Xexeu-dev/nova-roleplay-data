@@ -4492,9 +4492,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 119,
-      "publicationId": "86e84da2-c0d9-4e9b-873f-b9f339db7278",
-      "updatedAt": "2026-11-28T21:04:03.558649+00:00",
+      "dataVersion": 120,
+      "publicationId": "f50ad50c-781f-46e8-843f-d461fbcf4cb7",
+      "updatedAt": "2026-11-28T23:24:32.731Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16297,9 +16297,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 28593,
-          "sha256": "a66913e24a40403794ec72ad4d700bb373733e41778e92d83d88da296136d211",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v106-nov27-corrections/a66913e24a40403794ec72ad4d700bb373733e41778e92d83d88da296136d211-NOVA-Phone.lua"
+          "sizeBytes": 28833,
+          "sha256": "cf4eb096562ef7bd5f74645a23becaa9c9ff2dfb47ea96510570ce095eb1baa7",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v120-phone-reopen/cf4eb096562ef7bd5f74645a23becaa9c9ff2dfb47ea96510570ce095eb1baa7-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -19389,9 +19389,9 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2341375200,
-      "publishedAt": "2026-11-28T22:11:44.660Z",
-      "notes": "Org14: Dicria lider66,02 sub135,byShirouZ90 membro48,byShirouZ91 feminina13. RAM9000kg/aceleracao reduzida, freios3x dos carros e limitador pessoal. Demais mods preservados."
+      "totalBytes": 2341375440,
+      "publishedAt": "2026-11-28T23:24:32.731Z",
+      "notes": "Correção da reabertura do telefone pelo /cel após receber respostas atrasadas."
     }
   },
   "minimumGameBuild": 196,
