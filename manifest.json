@@ -4492,7 +4492,7 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 118,
+      "dataVersion": 119,
       "publicationId": "86e84da2-c0d9-4e9b-873f-b9f339db7278",
       "updatedAt": "2026-11-28T21:04:03.558649+00:00",
       "distributionMode": "official",
@@ -18232,6 +18232,30 @@
           "sizeBytes": 1468960,
           "sha256": "6d38151536173579c408edb5dc4c3353a0316ce2e6b3efa5476e6d74c5f1f4fb",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v118-org14-vehicles/6d38151536173579c408edb5dc4c3353a0316ce2e6b3efa5476e6d74c5f1f4fb-bfyst.txd"
+        },
+        {
+          "path": "d3dx9_43.dll",
+          "sha256": "2fea401698db2764ec5943de6634bf0eb5dbe191a963b1ef3620a027730b83e9",
+          "sizeBytes": 2001304,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v119-directx-runtime/2fea401698db2764ec5943de6634bf0eb5dbe191a963b1ef3620a027730b83e9-d3dx9_43.dll"
+        },
+        {
+          "path": "D3DCompiler_43.dll",
+          "sha256": "aaca0bac2e1e94966f4546b6234333f9cdc1a4599024e30cd20aef4c1fd1b4f1",
+          "sizeBytes": 2109336,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v119-directx-runtime/aaca0bac2e1e94966f4546b6234333f9cdc1a4599024e30cd20aef4c1fd1b4f1-D3DCompiler_43.dll"
+        },
+        {
+          "path": "CREDITOS-MODS/Microsoft-DXSDK-D3DX/LICENSE.txt",
+          "sha256": "d287af0e16fbcee5c96fba66a3030e2cb09e3a782b80553a27fc0e19c76f02fb",
+          "sizeBytes": 11846,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v119-directx-runtime/d287af0e16fbcee5c96fba66a3030e2cb09e3a782b80553a27fc0e19c76f02fb-LICENSE.txt"
+        },
+        {
+          "path": "CREDITOS-MODS/Microsoft-DXSDK-D3DX/README.md",
+          "sha256": "75ca088678de1da6b1852c866c1c1b957e10635d6b4990312e12963b23156959",
+          "sizeBytes": 6469,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v119-directx-runtime/75ca088678de1da6b1852c866c1c1b957e10635d6b4990312e12963b23156959-README.md"
         }
       ],
       "deletes": [
@@ -19365,8 +19389,8 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2337246245,
-      "publishedAt": "2026-11-28T21:04:03.558649+00:00",
+      "totalBytes": 2341375200,
+      "publishedAt": "2026-11-28T22:11:44.660Z",
       "notes": "Org14: Dicria lider66,02 sub135,byShirouZ90 membro48,byShirouZ91 feminina13. RAM9000kg/aceleracao reduzida, freios3x dos carros e limitador pessoal. Demais mods preservados."
     }
   },
