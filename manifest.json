@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 58,
-  "updatedAt": "2026-11-28T21:04:03.558649+00:00",
+  "dataVersion": 59,
+  "updatedAt": "2026-11-29T02:04:52.041036+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -454,6 +454,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-DATA-v58-org14-vehicles.zip",
       "sha256": "edd668ffd246194bcea190da8c93d73f918c039a620378461feb6889797d2e30",
       "sizeBytes": 568324079,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 59,
+      "fromVersion": 58,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+      "sha256": "93078bc9ed96501a6631e4a081a370ff461e9564eb571fead5badd615ced5e91",
+      "sizeBytes": 569541025,
       "deletes": []
     }
   ],
@@ -3586,63 +3595,27 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1036615680,
-      "sha256": "af0ffd3b7a0911500f23738eaff7dc7582ef477106e53b061fd425bca3242e95",
+      "sizeBytes": 1038110720,
+      "sha256": "b8879fd58ab813a6f43abb941b75c2adca6161fa27dad88e810e7b0e61e34fd7",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-DATA-v58-org14-vehicles.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
         "start": 44,
-        "sizeBytes": 456748080,
-        "archiveSizeBytes": 568324079,
+        "sizeBytes": 457566088,
+        "archiveSizeBytes": 569541025,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "5faee6971eb194124aa7ce6eb24ceb7a1003b8c7f4507351fd0e1ac69b11f260",
+        "fromSha256": "af0ffd3b7a0911500f23738eaff7dc7582ef477106e53b061fd425bca3242e95",
         "models": [
           {
-            "name": "bfyst.dff",
-            "sizeBytes": 2418688,
-            "sha256": "a5bbfebc2fda979a29e2a613af0a035ad963c26b8cd7d4d14e20e3a015e5639f",
+            "name": "ofyst.dff",
+            "sizeBytes": 1544192,
+            "sha256": "bead28023ff449d7c05725a688b9446b752ae836f4f18df9fc5b21a4dd42ef63",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-org14-vehicles-delta.zip",
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-ofyst56-delta.zip",
               "start": 46,
-              "sizeBytes": 1182016,
-              "archiveSizeBytes": 6635578,
-              "compression": 8
-            }
-          },
-          {
-            "name": "bmypol1.dff",
-            "sizeBytes": 2611200,
-            "sha256": "56f2b99b5de2188819b5acc22b25fe1bb5e10eb9006793e7dc533860f0ae7866",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-org14-vehicles-delta.zip",
-              "start": 1182110,
-              "sizeBytes": 1048718,
-              "archiveSizeBytes": 6635578,
-              "compression": 8
-            }
-          },
-          {
-            "name": "hmyst.dff",
-            "sizeBytes": 2922496,
-            "sha256": "0713cc2668ef7806ee362451b30b5a3007d1d7853c98ed47a34219eb26a25738",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-org14-vehicles-delta.zip",
-              "start": 2230874,
-              "sizeBytes": 901622,
-              "archiveSizeBytes": 6635578,
-              "compression": 8
-            }
-          },
-          {
-            "name": "swmotr2.dff",
-            "sizeBytes": 700416,
-            "sha256": "695765bf6b1fa5c4be611c85ead579db23854dd7e5880299c154979e72404fbd",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-org14-vehicles-delta.zip",
-              "start": 3132544,
-              "sizeBytes": 377483,
-              "archiveSizeBytes": 6635578,
+              "sizeBytes": 850565,
+              "archiveSizeBytes": 1249764,
               "compression": 8
             }
           }
@@ -4419,61 +4392,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 165373,
-      "sha256": "9ffdcf6a684543cb9f2f0bb4374686c219f72d9dda90701a5b0d1e7e538d1c76",
+      "sizeBytes": 166005,
+      "sha256": "594075601f0023afc21eb521b48703f5c60fc3a90697642b685d0b98fbd32145",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-DATA-v58-org14-vehicles.zip",
-        "start": 456748183,
-        "sizeBytes": 30173,
-        "archiveSizeBytes": 568324079,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+        "start": 457566191,
+        "sizeBytes": 30272,
+        "archiveSizeBytes": 569541025,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 644399272,
-      "sha256": "fe01a3f456b137d9879502330e8b0ed75d59414a3cb0c4e6dacecb7b349d7678",
+      "sizeBytes": 648943228,
+      "sha256": "1414232b96e82ec9600cdc7af32ef46624f587ee9c8c3ae1d78e9cd592295386",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-DATA-v58-org14-vehicles.zip",
-        "start": 456778419,
-        "sizeBytes": 111523464,
-        "archiveSizeBytes": 568324079,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+        "start": 457596526,
+        "sizeBytes": 111922219,
+        "archiveSizeBytes": 569541025,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 628484300,
-        "fromSha256": "bb2d2cc737011145b1c68206292a6a0a6e772ca762d3b9591f55bfa8b1751fd3",
-        "sha256": "51920bf9e33deb8b3048668d78fd396cabbaa8029c278733744a16ba86d86cc0",
+        "fromSizeBytes": 644399272,
+        "fromSha256": "fe01a3f456b137d9879502330e8b0ed75d59414a3cb0c4e6dacecb7b349d7678",
+        "sha256": "eb31736dfa3a218ec923c755f1879639f477838e2dfa10dc3924b4a4c30a83ae",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-org14-vehicles-delta.zip",
-          "start": 3510090,
-          "sizeBytes": 3125135,
-          "archiveSizeBytes": 6635578,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-ofyst56-delta.zip",
+          "start": 850674,
+          "sizeBytes": 398927,
+          "archiveSizeBytes": 1249764,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 41560,
-      "sha256": "c90ccf28f6c2608736c677e62649597def84b520539c1aed81c97975134813bb",
+      "sizeBytes": 41720,
+      "sha256": "957385ee7c425147e110f5bbfbffc8c94dff0a9df3003f4d7f9fb82b0d088263",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-DATA-v58-org14-vehicles.zip",
-        "start": 568310062,
-        "sizeBytes": 13623,
-        "archiveSizeBytes": 568324079,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+        "start": 569526952,
+        "sizeBytes": 13679,
+        "archiveSizeBytes": 569541025,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 8316,
-      "sha256": "83f799c6de6423b45f562221050e280125597dcf2183dc679b28f6e0eb5576b5",
+      "sizeBytes": 8348,
+      "sha256": "03fa934b5870cedef4eb2fbcc3ad223d1e1d87b5687d943e22ea968f7852946e",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-DATA-v58-org14-vehicles.zip",
-        "start": 568301946,
-        "sizeBytes": 8053,
-        "archiveSizeBytes": 568324079,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+        "start": 569518808,
+        "sizeBytes": 8081,
+        "archiveSizeBytes": 569541025,
         "compression": 8
       }
     },
@@ -4492,9 +4465,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 120,
-      "publicationId": "f50ad50c-781f-46e8-843f-d461fbcf4cb7",
-      "updatedAt": "2026-11-28T23:24:32.731Z",
+      "dataVersion": 121,
+      "publicationId": "857aecf3-d0f7-45ba-97c2-6240df73e867",
+      "updatedAt": "2026-11-29T02:04:52.041036+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -18256,6 +18229,18 @@
           "sha256": "75ca088678de1da6b1852c866c1c1b957e10635d6b4990312e12963b23156959",
           "sizeBytes": 6469,
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v119-directx-runtime/75ca088678de1da6b1852c866c1c1b957e10635d6b4990312e12963b23156959-README.md"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/ofyst.dff",
+          "sizeBytes": 1542060,
+          "sha256": "a51da953493ac92678e8c466c87014f5055581dd922b2f6bcb33242cd90c3a21",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v121-ofyst56/a51da953493ac92678e8c466c87014f5055581dd922b2f6bcb33242cd90c3a21-ofyst.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/ofyst.txd",
+          "sizeBytes": 3409372,
+          "sha256": "42cf3b1a9d8e11ab7e4e502a529ea3e789d3fed7a07ec4aff25db8aa780faead",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v121-ofyst56/42cf3b1a9d8e11ab7e4e502a529ea3e789d3fed7a07ec4aff25db8aa780faead-ofyst.txd"
         }
       ],
       "deletes": [
@@ -19389,16 +19374,16 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2341375440,
-      "publishedAt": "2026-11-28T23:24:32.731Z",
-      "notes": "Correção da reabertura do telefone pelo /cel após receber respostas atrasadas."
+      "totalBytes": 2346326872,
+      "publishedAt": "2026-11-29T02:04:52.041036+00:00",
+      "notes": "Skin ofyst56 atualizada com Karina verde, preservando os demais modelos e integracoes."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 56,
+    "version": 57,
     "models": [
       {
         "name": "admiral.dff",
@@ -22099,66 +22084,78 @@
           "archiveSizeBytes": 6635578,
           "compression": 8
         }
+      },
+      {
+        "name": "ofyst.dff",
+        "sizeBytes": 1544192,
+        "sha256": "bead28023ff449d7c05725a688b9446b752ae836f4f18df9fc5b21a4dd42ef63",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-ofyst56-delta.zip",
+          "start": 46,
+          "sizeBytes": 850565,
+          "archiveSizeBytes": 1249764,
+          "compression": 8
+        }
       }
     ],
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 165373,
-        "sha256": "9ffdcf6a684543cb9f2f0bb4374686c219f72d9dda90701a5b0d1e7e538d1c76",
+        "sizeBytes": 166005,
+        "sha256": "594075601f0023afc21eb521b48703f5c60fc3a90697642b685d0b98fbd32145",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v56-org14-vehicles/NOVA-MODS-org14-vehicles.zip",
-          "start": 3510052,
-          "sizeBytes": 30173,
-          "archiveSizeBytes": 115086140,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+          "start": 457566191,
+          "sizeBytes": 30272,
+          "archiveSizeBytes": 569541025,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 644399272,
-        "sha256": "fe01a3f456b137d9879502330e8b0ed75d59414a3cb0c4e6dacecb7b349d7678",
+        "sizeBytes": 648943228,
+        "sha256": "1414232b96e82ec9600cdc7af32ef46624f587ee9c8c3ae1d78e9cd592295386",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v56-org14-vehicles/NOVA-MODS-org14-vehicles.zip",
-          "start": 3540288,
-          "sizeBytes": 111523464,
-          "archiveSizeBytes": 115086140,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+          "start": 457596526,
+          "sizeBytes": 111922219,
+          "archiveSizeBytes": 569541025,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 628484300,
-          "fromSha256": "bb2d2cc737011145b1c68206292a6a0a6e772ca762d3b9591f55bfa8b1751fd3",
-          "sha256": "51920bf9e33deb8b3048668d78fd396cabbaa8029c278733744a16ba86d86cc0",
+          "fromSizeBytes": 644399272,
+          "fromSha256": "fe01a3f456b137d9879502330e8b0ed75d59414a3cb0c4e6dacecb7b349d7678",
+          "sha256": "eb31736dfa3a218ec923c755f1879639f477838e2dfa10dc3924b4a4c30a83ae",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v58-org14-vehicles/NOVA-org14-vehicles-delta.zip",
-            "start": 3510090,
-            "sizeBytes": 3125135,
-            "archiveSizeBytes": 6635578,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-ofyst56-delta.zip",
+            "start": 850674,
+            "sizeBytes": 398927,
+            "archiveSizeBytes": 1249764,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 8316,
-        "sha256": "83f799c6de6423b45f562221050e280125597dcf2183dc679b28f6e0eb5576b5",
+        "sizeBytes": 8348,
+        "sha256": "03fa934b5870cedef4eb2fbcc3ad223d1e1d87b5687d943e22ea968f7852946e",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v56-org14-vehicles/NOVA-MODS-org14-vehicles.zip",
-          "start": 115063815,
-          "sizeBytes": 8053,
-          "archiveSizeBytes": 115086140,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+          "start": 569518808,
+          "sizeBytes": 8081,
+          "archiveSizeBytes": 569541025,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 41560,
-        "sha256": "c90ccf28f6c2608736c677e62649597def84b520539c1aed81c97975134813bb",
+        "sizeBytes": 41720,
+        "sha256": "957385ee7c425147e110f5bbfbffc8c94dff0a9df3003f4d7f9fb82b0d088263",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v56-org14-vehicles/NOVA-MODS-org14-vehicles.zip",
-          "start": 115071931,
-          "sizeBytes": 13623,
-          "archiveSizeBytes": 115086140,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v59-ofyst56/NOVA-DATA-v59-ofyst56.zip",
+          "start": 569526952,
+          "sizeBytes": 13679,
+          "archiveSizeBytes": 569541025,
           "compression": 8
         }
       },
