@@ -4465,9 +4465,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 121,
-      "publicationId": "857aecf3-d0f7-45ba-97c2-6240df73e867",
-      "updatedAt": "2026-11-29T02:04:52.041036+00:00",
+      "dataVersion": 122,
+      "publicationId": "96fd00b0-a1b5-479d-9208-efa0d8f2e7ce",
+      "updatedAt": "2026-11-29T06:45:16.245Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16270,9 +16270,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 28833,
-          "sha256": "cf4eb096562ef7bd5f74645a23becaa9c9ff2dfb47ea96510570ce095eb1baa7",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v120-phone-reopen/cf4eb096562ef7bd5f74645a23becaa9c9ff2dfb47ea96510570ce095eb1baa7-NOVA-Phone.lua"
+          "sizeBytes": 29390,
+          "sha256": "c6d42d0f3feaba4a09225cd26fdf55141af41e1517e9d410c4eebfda9abc738a",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v122-lifecycle/c6d42d0f3feaba4a09225cd26fdf55141af41e1517e9d410c4eebfda9abc738a-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -16811,8 +16811,8 @@
         {
           "path": "NovaPhoneRenderer.dll",
           "sizeBytes": 477696,
-          "sha256": "8b678c7bc295bf3e0e72de5bc3c9bba72025d3f814c5bbc3b57defe4bf2e061c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v113-audio-continuous/8b678c7bc295bf3e0e72de5bc3c9bba72025d3f814c5bbc3b57defe4bf2e061c-NovaPhoneRenderer.dll"
+          "sha256": "42c3c25185a502ff4cc18d72c078860a78bf728cc925962053fbcfb80667ed46",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v122-lifecycle/42c3c25185a502ff4cc18d72c078860a78bf728cc925962053fbcfb80667ed46-NovaPhoneRenderer.dll"
         },
         {
           "path": "MoonLoader/lib/nova/phone_legacy.lua",
@@ -19374,9 +19374,9 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2346326872,
-      "publishedAt": "2026-11-29T02:04:52.041036+00:00",
-      "notes": "Skin ofyst56 atualizada com Karina verde, preservando os demais modelos e integracoes."
+      "totalBytes": 2346327429,
+      "publishedAt": "2026-11-29T06:45:16.245Z",
+      "notes": "Encerramento do telefone e das fontes de audio sincronizado com as tarefas pendentes."
     }
   },
   "minimumGameBuild": 196,
