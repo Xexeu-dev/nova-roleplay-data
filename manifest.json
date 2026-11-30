@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 62,
-  "updatedAt": "2026-11-30T08:56:15.309505+00:00",
+  "dataVersion": 63,
+  "updatedAt": "2026-11-30T14:02:28.805826+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -490,6 +490,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
       "sha256": "7e55ed9f286b4c04323de331096d84effb523d0b49a5a92477020a0046ce00f7",
       "sizeBytes": 591699265,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 63,
+      "fromVersion": 62,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v63-r1200/NOVA-DATA-v63-r1200.zip",
+      "sha256": "3fa4e76c11baaf68e4f60d8841289d63ed19b2e9a7440aac43845ec1ded00966",
+      "sizeBytes": 467403008,
       "deletes": []
     }
   ],
@@ -3623,28 +3632,28 @@
     {
       "path": "texdb/gta3.img",
       "sizeBytes": 1061740544,
-      "sha256": "f6c1577c930e227af0c0543f8b5633fbc4f78c21023e8c2e4203d5fe473a3376",
+      "sha256": "8e298b4a04538023cb5da2939584018d84555fb009a98c22355ca84159c292b6",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v63-r1200/NOVA-DATA-v63-r1200.zip",
         "start": 44,
-        "sizeBytes": 467402819,
-        "archiveSizeBytes": 591699265,
+        "sizeBytes": 467402882,
+        "archiveSizeBytes": 467403008,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "5ce973ab22dda4787853a7f702a3e4688d184b61ccf644bd2c9fd2f018d42e9d",
+        "fromSha256": "f6c1577c930e227af0c0543f8b5633fbc4f78c21023e8c2e4203d5fe473a3376",
         "models": [
           {
-            "name": "burrito.dff",
-            "sizeBytes": 8658944,
-            "sha256": "a0c65d28f96e51e6ea2d5bbff1257d2cf6648f9593f5db1c3af92c70abfb3c9f",
+            "sizeBytes": 8761344,
+            "sha256": "c3edc6cc417452fa2cbbe7cd49bba369cc3bc2e3e07657c333b233acd90363ef",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-burrito-delta.zip",
-              "start": 48,
-              "sizeBytes": 4070877,
-              "archiveSizeBytes": 8124059,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v63-r1200/NOVA-r1200-delta.zip",
+              "start": 47,
+              "sizeBytes": 4675703,
+              "archiveSizeBytes": 4675835,
               "compression": 8
-            }
+            },
+            "name": "fcr900.dff"
           }
         ]
       }
@@ -4492,9 +4501,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 126,
-      "publicationId": "566942a8-7ac4-4729-872f-e129809b3c78",
-      "updatedAt": "2026-11-30T08:56:15.309505+00:00",
+      "dataVersion": 127,
+      "publicationId": "fb5041ae-74fb-4afa-925b-a5ab1ab37883",
+      "updatedAt": "2026-11-30T14:02:28.805826+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -8677,9 +8686,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/fcr900/fcr900.dff",
+          "sha256": "70bafa7a2db8b2ad2fe5547c4f28a4c1c1e83e4b069f023587580725a2388cb4",
           "sizeBytes": 8759296,
-          "sha256": "0718976fbcd7b9282ed7277c9566e9ff55b024cf4843b50c3045eed66f254641",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v4-d7210caf/0718976fbcd7b9282ed7277c9566e9ff55b024cf4843b50c3045eed66f254641-fcr900.dff"
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v127-r1200/70bafa7a2db8b2ad2fe5547c4f28a4c1c1e83e4b069f023587580725a2388cb4-fcr900.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/fcr900/fcr900.txd",
@@ -19486,15 +19495,15 @@
       ],
       "mods": [],
       "totalBytes": 2398676171,
-      "publishedAt": "2026-11-30T08:56:15.309505+00:00",
-      "notes": "Modelo do furgão Burrito atualizado."
+      "publishedAt": "2026-11-30T14:02:28.805826+00:00",
+      "notes": "BMW R1200: pintura principal da carroceria e secundaria do vidro."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 60,
+    "version": 61,
     "models": [
       {
         "name": "admiral.dff",
@@ -20205,16 +20214,16 @@
         }
       },
       {
-        "name": "fcr900.dff",
         "sizeBytes": 8761344,
-        "sha256": "6d238786e4697bcb8381805791d06d7cbdc2c99c4d998ba0cfcc852628007160",
+        "sha256": "c3edc6cc417452fa2cbbe7cd49bba369cc3bc2e3e07657c333b233acd90363ef",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 80529046,
-          "sizeBytes": 4660304,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v63-r1200/NOVA-r1200-delta.zip",
+          "start": 47,
+          "sizeBytes": 4675703,
+          "archiveSizeBytes": 4675835,
           "compression": 8
-        }
+        },
+        "name": "fcr900.dff"
       },
       {
         "name": "feltzer.dff",
