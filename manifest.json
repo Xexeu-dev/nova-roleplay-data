@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 61,
-  "updatedAt": "2026-11-29T23:40:51.317101+00:00",
+  "dataVersion": 62,
+  "updatedAt": "2026-11-30T08:56:15.309505+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -481,6 +481,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
       "sha256": "d9b43779dc6fb0936415f6f2c3b86874aa90a41f132ea6a1bb155b783476c5d3",
       "sizeBytes": 583638107,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 62,
+      "fromVersion": 61,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+      "sha256": "7e55ed9f286b4c04323de331096d84effb523d0b49a5a92477020a0046ce00f7",
+      "sizeBytes": 591699265,
       "deletes": []
     }
   ],
@@ -3613,63 +3622,27 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1053284352,
-      "sha256": "5ce973ab22dda4787853a7f702a3e4688d184b61ccf644bd2c9fd2f018d42e9d",
+      "sizeBytes": 1061740544,
+      "sha256": "f6c1577c930e227af0c0543f8b5633fbc4f78c21023e8c2e4203d5fe473a3376",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
         "start": 44,
-        "sizeBytes": 463400077,
-        "archiveSizeBytes": 583638107,
+        "sizeBytes": 467402819,
+        "archiveSizeBytes": 591699265,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "fa5384b09230736a43e967c99e945465323874e918681c2b46ad5470ecd03f91",
+        "fromSha256": "5ce973ab22dda4787853a7f702a3e4688d184b61ccf644bd2c9fd2f018d42e9d",
         "models": [
           {
-            "name": "bmybe.dff",
-            "sizeBytes": 1185792,
-            "sha256": "fca349d67435648c2976897383b56b7a6bf0bf0f969da3687705fe753c32dc78",
+            "name": "burrito.dff",
+            "sizeBytes": 8658944,
+            "sha256": "a0c65d28f96e51e6ea2d5bbff1257d2cf6648f9593f5db1c3af92c70abfb3c9f",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-org21-delta.zip",
-              "start": 46,
-              "sizeBytes": 595082,
-              "archiveSizeBytes": 8789705,
-              "compression": 8
-            }
-          },
-          {
-            "name": "dnb2.dff",
-            "sizeBytes": 2111488,
-            "sha256": "16d24edc050295dbf1a32a5df55413447f8dbee5dc608294603bf1ae170d70e4",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-org21-delta.zip",
-              "start": 595173,
-              "sizeBytes": 947326,
-              "archiveSizeBytes": 8789705,
-              "compression": 8
-            }
-          },
-          {
-            "name": "mecgrl3.dff",
-            "sizeBytes": 3280896,
-            "sha256": "227ee6a93acc42590a06778e5ce46b566af34b5d3d442528f08ecb66d554ac2a",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-org21-delta.zip",
-              "start": 1542547,
-              "sizeBytes": 1555511,
-              "archiveSizeBytes": 8789705,
-              "compression": 8
-            }
-          },
-          {
-            "name": "wmyri.dff",
-            "sizeBytes": 3602432,
-            "sha256": "d0ae53d07481942cde872e8e72919afe37b7c4f936922c82f71d5aa9979b88ac",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-org21-delta.zip",
-              "start": 3098104,
-              "sizeBytes": 1003728,
-              "archiveSizeBytes": 8789705,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-burrito-delta.zip",
+              "start": 48,
+              "sizeBytes": 4070877,
+              "archiveSizeBytes": 8124059,
               "compression": 8
             }
           }
@@ -4446,61 +4419,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 172920,
-      "sha256": "ec3795b4b1518f8dbe7e098cee4217224abd06ea2cde2c516eb9b9596d45b001",
+      "sizeBytes": 177158,
+      "sha256": "9de057e32496168074e7f7ca390f198f47451b0474a2fce8a7238776af72a05a",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-        "start": 463400180,
-        "sizeBytes": 31366,
-        "archiveSizeBytes": 583638107,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+        "start": 467402922,
+        "sizeBytes": 32024,
+        "archiveSizeBytes": 591699265,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 684970294,
-      "sha256": "325225dee1c01d44420431010956cf7d6bd9b67a0009cc44df4512e9c065020d",
+      "sizeBytes": 708837136,
+      "sha256": "bfe92565e28fd12dc3b63c81585fd2676cd29a2520d34d6b973dcde1af2927c5",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-        "start": 463431609,
-        "sizeBytes": 120183295,
-        "archiveSizeBytes": 583638107,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+        "start": 467435009,
+        "sizeBytes": 124240487,
+        "archiveSizeBytes": 591699265,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 664292934,
-        "fromSha256": "48d16d32b6fa6b30b0e9c396c27bd653ef00badb1275ec56af576c109f75d0f8",
-        "sha256": "ceda4ce19a15fa9740d088804d004aac4fbd19383fc8faa9355d096e01e4d491",
+        "fromSizeBytes": 684970294,
+        "fromSha256": "325225dee1c01d44420431010956cf7d6bd9b67a0009cc44df4512e9c065020d",
+        "sha256": "b4a66ba682d1afeeda4839aa332877847034e998e801834f1f0e3bb9995138a3",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-org21-delta.zip",
-          "start": 4101895,
-          "sizeBytes": 4687460,
-          "archiveSizeBytes": 8789705,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-burrito-delta.zip",
+          "start": 4070988,
+          "sizeBytes": 4052906,
+          "archiveSizeBytes": 8124059,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 43460,
-      "sha256": "0d2a0225fbb5cd6a4d261ae741306b38e284092d928de8e2715f5d908a231941",
+      "sizeBytes": 44520,
+      "sha256": "0c70dd7689ba24f22fe05fdc75955cace065ff8b7da3e5c3d3c7a48bb61d9b98",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-        "start": 583623459,
-        "sizeBytes": 14254,
-        "archiveSizeBytes": 583638107,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+        "start": 591684263,
+        "sizeBytes": 14608,
+        "archiveSizeBytes": 591699265,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 8696,
-      "sha256": "3c11b45e1a0441d557d5df3dcea5349f3e9efdcebac950fb556e477840ef0d5f",
+      "sizeBytes": 8908,
+      "sha256": "c243e5a10c3d5d338297e5f92ccbfb8e671c94b85f085b990fd450413a8f3cb6",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-        "start": 583614967,
-        "sizeBytes": 8429,
-        "archiveSizeBytes": 583638107,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+        "start": 591675559,
+        "sizeBytes": 8641,
+        "archiveSizeBytes": 591699265,
         "compression": 8
       }
     },
@@ -4519,9 +4492,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 125,
-      "publicationId": "4c5d3522-a2d6-405f-bab5-8a86b77bfa5a",
-      "updatedAt": "2026-11-30T04:50:54.840Z",
+      "dataVersion": 126,
+      "publicationId": "566942a8-7ac4-4729-872f-e129809b3c78",
+      "updatedAt": "2026-11-30T08:56:15.309505+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -7744,15 +7717,15 @@
         },
         {
           "path": "modloader/NOVA-PLACAS/burrito.dff",
-          "sizeBytes": 247630,
-          "sha256": "e0d79e315a90206d0ed0a5b4980d4996f3e3693879aec0126aacf439e78d303d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/e0d79e315a90206d0ed0a5b4980d4996f3e3693879aec0126aacf439e78d303d-burrito.dff"
+          "sizeBytes": 8655099,
+          "sha256": "e268feb714d48ea3acb88366a76a6b229344ea270d086cdd2ea615f039c90c00",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v126-burrito/e268feb714d48ea3acb88366a76a6b229344ea270d086cdd2ea615f039c90c00-burrito.dff"
         },
         {
           "path": "modloader/NOVA-PLACAS/burrito.txd",
-          "sizeBytes": 137032,
-          "sha256": "960003d3449b4372d6c8ec78294f01ab1663163895b59a3d057b8e0c3e5f48c6",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/960003d3449b4372d6c8ec78294f01ab1663163895b59a3d057b8e0c3e5f48c6-burrito.txd"
+          "sizeBytes": 9069224,
+          "sha256": "eaee78103e1c05e23dd9af6bd0d49e8cc9d522dca220f0b63c288bbca4b46662",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v126-burrito/eaee78103e1c05e23dd9af6bd0d49e8cc9d522dca220f0b63c288bbca4b46662-burrito.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/bus.dff",
@@ -19512,16 +19485,16 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2381336510,
-      "publishedAt": "2026-11-30T04:50:54.840Z",
-      "notes": "Telefone e oficina no Windows: suporte a caminhos de instalação com acentos."
+      "totalBytes": 2398676171,
+      "publishedAt": "2026-11-30T08:56:15.309505+00:00",
+      "notes": "Modelo do furgão Burrito atualizado."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 59,
+    "version": 60,
     "models": [
       {
         "name": "admiral.dff",
@@ -19837,13 +19810,13 @@
       },
       {
         "name": "burrito.dff",
-        "sizeBytes": 202752,
-        "sha256": "7235dcdd84ea6461978f197f7f7727f948773d27d33415a34d99073b675f6bda",
+        "sizeBytes": 8658944,
+        "sha256": "a0c65d28f96e51e6ea2d5bbff1257d2cf6648f9593f5db1c3af92c70abfb3c9f",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 22880501,
-          "sizeBytes": 69991,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-burrito-delta.zip",
+          "start": 48,
+          "sizeBytes": 4070877,
+          "archiveSizeBytes": 8124059,
           "compression": 8
         }
       },
@@ -22323,61 +22296,61 @@
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 172920,
-        "sha256": "ec3795b4b1518f8dbe7e098cee4217224abd06ea2cde2c516eb9b9596d45b001",
+        "sizeBytes": 177158,
+        "sha256": "9de057e32496168074e7f7ca390f198f47451b0474a2fce8a7238776af72a05a",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-          "start": 463400180,
-          "sizeBytes": 31366,
-          "archiveSizeBytes": 583638107,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+          "start": 467402922,
+          "sizeBytes": 32024,
+          "archiveSizeBytes": 591699265,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 684970294,
-        "sha256": "325225dee1c01d44420431010956cf7d6bd9b67a0009cc44df4512e9c065020d",
+        "sizeBytes": 708837136,
+        "sha256": "bfe92565e28fd12dc3b63c81585fd2676cd29a2520d34d6b973dcde1af2927c5",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-          "start": 463431609,
-          "sizeBytes": 120183295,
-          "archiveSizeBytes": 583638107,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+          "start": 467435009,
+          "sizeBytes": 124240487,
+          "archiveSizeBytes": 591699265,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 664292934,
-          "fromSha256": "48d16d32b6fa6b30b0e9c396c27bd653ef00badb1275ec56af576c109f75d0f8",
-          "sha256": "ceda4ce19a15fa9740d088804d004aac4fbd19383fc8faa9355d096e01e4d491",
+          "fromSizeBytes": 684970294,
+          "fromSha256": "325225dee1c01d44420431010956cf7d6bd9b67a0009cc44df4512e9c065020d",
+          "sha256": "b4a66ba682d1afeeda4839aa332877847034e998e801834f1f0e3bb9995138a3",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-org21-delta.zip",
-            "start": 4101895,
-            "sizeBytes": 4687460,
-            "archiveSizeBytes": 8789705,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-burrito-delta.zip",
+            "start": 4070988,
+            "sizeBytes": 4052906,
+            "archiveSizeBytes": 8124059,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 8696,
-        "sha256": "3c11b45e1a0441d557d5df3dcea5349f3e9efdcebac950fb556e477840ef0d5f",
+        "sizeBytes": 8908,
+        "sha256": "c243e5a10c3d5d338297e5f92ccbfb8e671c94b85f085b990fd450413a8f3cb6",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-          "start": 583614967,
-          "sizeBytes": 8429,
-          "archiveSizeBytes": 583638107,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+          "start": 591675559,
+          "sizeBytes": 8641,
+          "archiveSizeBytes": 591699265,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 43460,
-        "sha256": "0d2a0225fbb5cd6a4d261ae741306b38e284092d928de8e2715f5d908a231941",
+        "sizeBytes": 44520,
+        "sha256": "0c70dd7689ba24f22fe05fdc75955cace065ff8b7da3e5c3d3c7a48bb61d9b98",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v61-org21/NOVA-DATA-v61-org21.zip",
-          "start": 583623459,
-          "sizeBytes": 14254,
-          "archiveSizeBytes": 583638107,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v62-burrito/NOVA-DATA-v62-burrito.zip",
+          "start": 591684263,
+          "sizeBytes": 14608,
+          "archiveSizeBytes": 591699265,
           "compression": 8
         }
       },
