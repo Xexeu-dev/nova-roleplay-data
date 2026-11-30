@@ -4519,9 +4519,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 124,
-      "publicationId": "8039ac4c-a30c-421d-96fb-4b5ff3559ecd",
-      "updatedAt": "2026-11-29T23:40:51.317101+00:00",
+      "dataVersion": 125,
+      "publicationId": "4c5d3522-a2d6-405f-bab5-8a86b77bfa5a",
+      "updatedAt": "2026-11-30T04:50:54.840Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16864,9 +16864,9 @@
         },
         {
           "path": "NovaPhoneRenderer.dll",
-          "sizeBytes": 477696,
-          "sha256": "42c3c25185a502ff4cc18d72c078860a78bf728cc925962053fbcfb80667ed46",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v122-lifecycle/42c3c25185a502ff4cc18d72c078860a78bf728cc925962053fbcfb80667ed46-NovaPhoneRenderer.dll"
+          "sizeBytes": 478208,
+          "sha256": "e25c1aae5f91aa27284e5dcfb07ade17f62cdc51ac45a52d2c2a03c477cf8d11",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v125-interface-unicode/e25c1aae5f91aa27284e5dcfb07ade17f62cdc51ac45a52d2c2a03c477cf8d11-NovaPhoneRenderer.dll"
         },
         {
           "path": "MoonLoader/lib/nova/phone_legacy.lua",
@@ -19512,9 +19512,9 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2381335998,
-      "publishedAt": "2026-11-29T23:40:51.317101+00:00",
-      "notes": "Org21: skins de lider, sublider, feminina e masculina atualizadas; demais modelos e integracoes preservados."
+      "totalBytes": 2381336510,
+      "publishedAt": "2026-11-30T04:50:54.840Z",
+      "notes": "Telefone e oficina no Windows: suporte a caminhos de instalação com acentos."
     }
   },
   "minimumGameBuild": 196,
