@@ -4501,9 +4501,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 128,
-      "publicationId": "9a4ca561-f880-4481-be6f-91352acae1f2",
-      "updatedAt": "2026-12-01T08:20:04.706Z",
+      "dataVersion": 129,
+      "publicationId": "277fd586-e89f-4056-b9f9-34e2e22a67e1",
+      "updatedAt": "2026-12-01T19:43:50.402Z",
       "distributionMode": "official",
       "files": [
         {
@@ -6748,9 +6748,9 @@
         },
         {
           "path": "models/particle.txd",
-          "sha256": "ff0746658a85492b25acf8e10d5266aa3cfac405259a551114c5a57bd3bc0039",
-          "sizeBytes": 4944,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v107-base-enviada/ff0746658a85492b25acf8e10d5266aa3cfac405259a551114c5a57bd3bc0039-particle.txd"
+          "sha256": "a745595f2624bc953b46044fea7343fbaad4d0d7cb57c32fe85309cfee251f13",
+          "sizeBytes": 70464,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v129-placas/a745595f2624bc953b46044fea7343fbaad4d0d7cb57c32fe85309cfee251f13-particle.txd"
         },
         {
           "path": "models/pcbtns.txd",
@@ -19500,9 +19500,9 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2398705688,
-      "publishedAt": "2026-12-01T08:20:04.706Z",
-      "notes": "Autopiloto com cruzeiro de 90 km/h. Camera do telefone: HUD oculto na foto, zoom persistente e VOIP. Carros de exposicao imoveis. Inclui o modo pessoal /liveon."
+      "totalBytes": 2398771208,
+      "publishedAt": "2026-12-01T19:43:50.402Z",
+      "notes": "Corre??o da fonte usada nos letreiros de rua no PC."
     }
   },
   "minimumGameBuild": 196,
