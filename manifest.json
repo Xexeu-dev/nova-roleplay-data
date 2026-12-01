@@ -4501,9 +4501,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 127,
-      "publicationId": "fb5041ae-74fb-4afa-925b-a5ab1ab37883",
-      "updatedAt": "2026-11-30T14:02:28.805826+00:00",
+      "dataVersion": 128,
+      "publicationId": "9a4ca561-f880-4481-be6f-91352acae1f2",
+      "updatedAt": "2026-12-01T08:20:04.706Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16306,9 +16306,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 29390,
-          "sha256": "c6d42d0f3feaba4a09225cd26fdf55141af41e1517e9d410c4eebfda9abc738a",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v122-lifecycle/c6d42d0f3feaba4a09225cd26fdf55141af41e1517e9d410c4eebfda9abc738a-NOVA-Phone.lua"
+          "sizeBytes": 35653,
+          "sha256": "a0d920083bdf2d9a4f30485b4f821fa7263c59ba93b736384c029f8128e7aa5d",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/a0d920083bdf2d9a4f30485b4f821fa7263c59ba93b736384c029f8128e7aa5d-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -16846,9 +16846,9 @@
         },
         {
           "path": "NovaPhoneRenderer.dll",
-          "sizeBytes": 478208,
-          "sha256": "e25c1aae5f91aa27284e5dcfb07ade17f62cdc51ac45a52d2c2a03c477cf8d11",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v125-interface-unicode/e25c1aae5f91aa27284e5dcfb07ade17f62cdc51ac45a52d2c2a03c477cf8d11-NovaPhoneRenderer.dll"
+          "sizeBytes": 496128,
+          "sha256": "58f6f072291e57a7367635bab1273180137ccfe550440f4dd557d208e959e3de",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/58f6f072291e57a7367635bab1273180137ccfe550440f4dd557d208e959e3de-NovaPhoneRenderer.dll"
         },
         {
           "path": "MoonLoader/lib/nova/phone_legacy.lua",
@@ -17716,9 +17716,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Hud.lua",
-          "sha256": "121843309d5fbfc1089770b7317a4e063df629572d158b28354ededd221c0729",
-          "sizeBytes": 8439,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v69-gfixer-jesko-skin62/121843309d5fbfc1089770b7317a4e063df629572d158b28354ededd221c0729-NOVA-Hud.lua"
+          "sha256": "3126510f8b975819e677404cb3ffd373ff9339d95b39f322cad6b3140764f69c",
+          "sizeBytes": 8858,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/3126510f8b975819e677404cb3ffd373ff9339d95b39f322cad6b3140764f69c-NOVA-Hud.lua"
         },
         {
           "path": "MoonLoader/resource/nova-hud/nova-n.png",
@@ -17914,9 +17914,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Navigation.lua",
-          "sizeBytes": 10632,
-          "sha256": "2a7fa3c21faab4168c498e7322300513c72cb5cfeac81896b60d21d86c882594",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v123-org26/2a7fa3c21faab4168c498e7322300513c72cb5cfeac81896b60d21d86c882594-NOVA-Navigation.lua"
+          "sizeBytes": 11150,
+          "sha256": "ea083353d6087f108d7492d51c791687b66f9f7ba25fc2b2ff992d8d8b7abeab",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/ea083353d6087f108d7492d51c791687b66f9f7ba25fc2b2ff992d8d8b7abeab-NOVA-Navigation.lua"
         },
         {
           "path": "MoonLoader/lib/NOVA-Workshop.lua",
@@ -18046,9 +18046,9 @@
         },
         {
           "path": "MoonLoader/zz-NOVA-ProtocolPrivacy.lua",
-          "sizeBytes": 3062,
-          "sha256": "eb0d7721f3f7008d0a0c50df6afb35db829610bec0f6d5ca30cd2fb7acfecf5e",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v123-org26/eb0d7721f3f7008d0a0c50df6afb35db829610bec0f6d5ca30cd2fb7acfecf5e-zz-NOVA-ProtocolPrivacy.lua"
+          "sizeBytes": 3094,
+          "sha256": "99dd2effb2db783ab1cfcd40e837500ef03607619a746abe5753e1c931a5b11c",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/99dd2effb2db783ab1cfcd40e837500ef03607619a746abe5753e1c931a5b11c-zz-NOVA-ProtocolPrivacy.lua"
         },
         {
           "path": "modloader/NOVA-VEICULOS/artict2/artict2.dff",
@@ -18361,6 +18361,12 @@
           "sizeBytes": 1751336,
           "sha256": "064faefe7eade2cb8713c6074b16bf96fbc155f4adb2016ccaee71b34fe86896",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v124-org21/064faefe7eade2cb8713c6074b16bf96fbc155f4adb2016ccaee71b34fe86896-dnb2.txd"
+        },
+        {
+          "path": "MoonLoader/resource/nova-phone/MinHook-LICENSE.txt",
+          "sizeBytes": 4365,
+          "sha256": "d5c2224982b0b95a16b098a561335fa93f3eaf4d0aa964b7843edb986df78dc8",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/d5c2224982b0b95a16b098a561335fa93f3eaf4d0aa964b7843edb986df78dc8-MinHook-LICENSE.txt"
         }
       ],
       "deletes": [
@@ -19494,9 +19500,9 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2398676171,
-      "publishedAt": "2026-11-30T14:02:28.805826+00:00",
-      "notes": "BMW R1200: pintura principal da carroceria e secundaria do vidro."
+      "totalBytes": 2398705688,
+      "publishedAt": "2026-12-01T08:20:04.706Z",
+      "notes": "Autopiloto com cruzeiro de 90 km/h. Camera do telefone: HUD oculto na foto, zoom persistente e VOIP. Carros de exposicao imoveis. Inclui o modo pessoal /liveon."
     }
   },
   "minimumGameBuild": 196,
