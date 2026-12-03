@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 64,
-  "updatedAt": "2026-12-02T02:53:12.977751+00:00",
+  "dataVersion": 65,
+  "updatedAt": "2026-12-03T01:28:01.300292+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -508,6 +508,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
       "sha256": "e6798b4dceadd376265292d19ddb8410dd01773852c4070173582a49ba645514",
       "sizeBytes": 595893776,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 65,
+      "fromVersion": 64,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+      "sha256": "824607935bc5daf55b07218cd29cc7161ac9a77002b78def6c745b2c1f4b6166",
+      "sizeBytes": 597884796,
       "deletes": []
     }
   ],
@@ -3640,51 +3649,27 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1066252288,
-      "sha256": "9f87470166da57461465b0b76d54ed598c0ea213e83da865cf557083453a38dd",
+      "sizeBytes": 1069760512,
+      "sha256": "6543e85f76f45cda6a10147a4b9420baac05a8819d1dadcec586af6d887ed4c5",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
         "start": 44,
-        "sizeBytes": 469483925,
-        "archiveSizeBytes": 595893776,
+        "sizeBytes": 470830916,
+        "archiveSizeBytes": 597884796,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "8e298b4a04538023cb5da2939584018d84555fb009a98c22355ca84159c292b6",
+        "fromSha256": "9f87470166da57461465b0b76d54ed598c0ea213e83da865cf557083453a38dd",
         "models": [
           {
-            "name": "sofyri.dff",
-            "sizeBytes": 2234368,
-            "sha256": "bff0d7c136d53845702ae5a04692d86de036dcff11a86c3c747406235aaf778a",
+            "name": "triboss.dff",
+            "sizeBytes": 3559424,
+            "sha256": "032f45900ab9dfdf9215c80d19df6b5455fc56e3e83806712c2bdb972b8e7e8f",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-org19-delta.zip",
-              "start": 47,
-              "sizeBytes": 1225769,
-              "archiveSizeBytes": 4270876,
-              "compression": 8
-            }
-          },
-          {
-            "name": "triadb.dff",
-            "sizeBytes": 870400,
-            "sha256": "01542ddeb23b0b0aada0ec5def13e5e321c4fd6edfd6a4d688c5a7c49ba98c53",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-org19-delta.zip",
-              "start": 1225863,
-              "sizeBytes": 441387,
-              "archiveSizeBytes": 4270876,
-              "compression": 8
-            }
-          },
-          {
-            "name": "wuzimu.dff",
-            "sizeBytes": 1556480,
-            "sha256": "7ce4865a25805a55029496dbb24cd3c00f8f67aa10804105ed2408634398ec61",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-org19-delta.zip",
-              "start": 1667297,
-              "sizeBytes": 490324,
-              "archiveSizeBytes": 4270876,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-org19-delta.zip",
+              "start": 48,
+              "sizeBytes": 1366987,
+              "archiveSizeBytes": 2010585,
               "compression": 8
             }
           }
@@ -4461,61 +4446,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 179238,
-      "sha256": "1806b896154dd15c69c853424ebe59579c11fb0dabe5cf92cca28e31f025f02f",
+      "sizeBytes": 180032,
+      "sha256": "866ce6143eb2640a53bc02016b7818ebd6f8343d467ff84fd5314698060fb7aa",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-        "start": 469484028,
-        "sizeBytes": 32354,
-        "archiveSizeBytes": 595893776,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+        "start": 470831019,
+        "sizeBytes": 32492,
+        "archiveSizeBytes": 597884796,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 721901044,
-      "sha256": "6ccd2fc896dd6c4520309185f1505700e5ee63ac9fbea8e568751e5a72c200ad",
+      "sizeBytes": 724533564,
+      "sha256": "143bc981e434d6999ab7fa96d973d9a8912193675517e658ddf258e59bac6db7",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-        "start": 469516445,
-        "sizeBytes": 126353280,
-        "archiveSizeBytes": 595893776,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+        "start": 470863574,
+        "sizeBytes": 126997060,
+        "archiveSizeBytes": 597884796,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 708837136,
-        "fromSha256": "bfe92565e28fd12dc3b63c81585fd2676cd29a2520d34d6b973dcde1af2927c5",
-        "sha256": "4718f75a72650022c9c5eead2d6e8a80532b81110d8b44fe4dd8b8425aeeaa27",
+        "fromSizeBytes": 721901044,
+        "fromSha256": "6ccd2fc896dd6c4520309185f1505700e5ee63ac9fbea8e568751e5a72c200ad",
+        "sha256": "8f1935cf9e89b066f45bfe5fa40854b6665873166982ea32f156189a69680c8d",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-org19-delta.zip",
-          "start": 2157684,
-          "sizeBytes": 2112902,
-          "archiveSizeBytes": 4270876,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-org19-delta.zip",
+          "start": 1367098,
+          "sizeBytes": 643322,
+          "archiveSizeBytes": 2010585,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 45040,
-      "sha256": "313c3545f4b129d070ed3e6d56335f2c6bef39012b04a98563074eca72500e18",
+      "sizeBytes": 45240,
+      "sha256": "c87b91bd1c42839e3c7ea075e2262cf52e546373f4673e14694da66363c1205d",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-        "start": 595878596,
-        "sizeBytes": 14786,
-        "archiveSizeBytes": 595893776,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+        "start": 597869545,
+        "sizeBytes": 14857,
+        "archiveSizeBytes": 597884796,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 9012,
-      "sha256": "38ac2616b231b8bb01cad16b8d267fb44ffe9ec14e1a929b998fc38e9c053615",
+      "sizeBytes": 9052,
+      "sha256": "2aed45985dd4284aa5e9cd0a95a3b16a6e6e7c518e4f688aebd1a2baa0bcb42b",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-        "start": 595869788,
-        "sizeBytes": 8745,
-        "archiveSizeBytes": 595893776,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+        "start": 597860697,
+        "sizeBytes": 8785,
+        "archiveSizeBytes": 597884796,
         "compression": 8
       }
     },
@@ -4534,9 +4519,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 130,
-      "publicationId": "1f362af3-01fd-437b-bc1c-12ade458316f",
-      "updatedAt": "2026-12-02T02:53:12.977751+00:00",
+      "dataVersion": 131,
+      "publicationId": "f4f36e15-d0fa-4631-ac10-7aabe0753911",
+      "updatedAt": "2026-12-03T01:28:01.300292+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -18436,6 +18421,18 @@
           "sizeBytes": 690128,
           "sha256": "3938bcea33929f6ae8676b2af043dca4d18d7c129adccc79cee66a9b0fafd84f",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v130-org19/3938bcea33929f6ae8676b2af043dca4d18d7c129adccc79cee66a9b0fafd84f-triadb.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/triboss.dff",
+          "sizeBytes": 3558871,
+          "sha256": "88432a7a2d1683fba6650e76c8d15b850e133f781e85392b93a28f428661ead2",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v131-org19-sub/88432a7a2d1683fba6650e76c8d15b850e133f781e85392b93a28f428661ead2-triboss.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/triboss.txd",
+          "sizeBytes": 880116,
+          "sha256": "129cb85495e7c9ea10b1c42095d200bb258eee069fd6ac4703d25a7c75b6d0c4",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v131-org19-sub/129cb85495e7c9ea10b1c42095d200bb258eee069fd6ac4703d25a7c75b6d0c4-triboss.txd"
         }
       ],
       "deletes": [
@@ -19569,16 +19566,16 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2407342254,
-      "publishedAt": "2026-12-02T02:53:12.977751+00:00",
-      "notes": "Org19: skins de lider, feminina e masculina atualizadas."
+      "totalBytes": 2411781241,
+      "publishedAt": "2026-12-03T01:28:01.300292+00:00",
+      "notes": "Org19: skin ByBeyby SkinRosa para sublider (120)."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 62,
+    "version": 63,
     "models": [
       {
         "name": "admiral.dff",
@@ -22411,66 +22408,78 @@
           "archiveSizeBytes": 4270876,
           "compression": 8
         }
+      },
+      {
+        "name": "triboss.dff",
+        "sizeBytes": 3559424,
+        "sha256": "032f45900ab9dfdf9215c80d19df6b5455fc56e3e83806712c2bdb972b8e7e8f",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-org19-delta.zip",
+          "start": 48,
+          "sizeBytes": 1366987,
+          "archiveSizeBytes": 2010585,
+          "compression": 8
+        }
       }
     ],
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 179238,
-        "sha256": "1806b896154dd15c69c853424ebe59579c11fb0dabe5cf92cca28e31f025f02f",
+        "sizeBytes": 180032,
+        "sha256": "866ce6143eb2640a53bc02016b7818ebd6f8343d467ff84fd5314698060fb7aa",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-          "start": 469484028,
-          "sizeBytes": 32354,
-          "archiveSizeBytes": 595893776,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+          "start": 470831019,
+          "sizeBytes": 32492,
+          "archiveSizeBytes": 597884796,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 721901044,
-        "sha256": "6ccd2fc896dd6c4520309185f1505700e5ee63ac9fbea8e568751e5a72c200ad",
+        "sizeBytes": 724533564,
+        "sha256": "143bc981e434d6999ab7fa96d973d9a8912193675517e658ddf258e59bac6db7",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-          "start": 469516445,
-          "sizeBytes": 126353280,
-          "archiveSizeBytes": 595893776,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+          "start": 470863574,
+          "sizeBytes": 126997060,
+          "archiveSizeBytes": 597884796,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 708837136,
-          "fromSha256": "bfe92565e28fd12dc3b63c81585fd2676cd29a2520d34d6b973dcde1af2927c5",
-          "sha256": "4718f75a72650022c9c5eead2d6e8a80532b81110d8b44fe4dd8b8425aeeaa27",
+          "fromSizeBytes": 721901044,
+          "fromSha256": "6ccd2fc896dd6c4520309185f1505700e5ee63ac9fbea8e568751e5a72c200ad",
+          "sha256": "8f1935cf9e89b066f45bfe5fa40854b6665873166982ea32f156189a69680c8d",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-org19-delta.zip",
-            "start": 2157684,
-            "sizeBytes": 2112902,
-            "archiveSizeBytes": 4270876,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-org19-delta.zip",
+            "start": 1367098,
+            "sizeBytes": 643322,
+            "archiveSizeBytes": 2010585,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 9012,
-        "sha256": "38ac2616b231b8bb01cad16b8d267fb44ffe9ec14e1a929b998fc38e9c053615",
+        "sizeBytes": 9052,
+        "sha256": "2aed45985dd4284aa5e9cd0a95a3b16a6e6e7c518e4f688aebd1a2baa0bcb42b",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-          "start": 595869788,
-          "sizeBytes": 8745,
-          "archiveSizeBytes": 595893776,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+          "start": 597860697,
+          "sizeBytes": 8785,
+          "archiveSizeBytes": 597884796,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 45040,
-        "sha256": "313c3545f4b129d070ed3e6d56335f2c6bef39012b04a98563074eca72500e18",
+        "sizeBytes": 45240,
+        "sha256": "c87b91bd1c42839e3c7ea075e2262cf52e546373f4673e14694da66363c1205d",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v64-org19/NOVA-DATA-v64-org19.zip",
-          "start": 595878596,
-          "sizeBytes": 14786,
-          "archiveSizeBytes": 595893776,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+          "start": 597869545,
+          "sizeBytes": 14857,
+          "archiveSizeBytes": 597884796,
           "compression": 8
         }
       },
