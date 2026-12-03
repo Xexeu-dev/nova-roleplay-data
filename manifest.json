@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 65,
-  "updatedAt": "2026-12-03T07:47:32.474Z",
+  "updatedAt": "2026-12-03T09:01:03.955Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4519,9 +4519,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 132,
-      "publicationId": "9009909b-93e7-48f8-b670-421ac938e48b",
-      "updatedAt": "2026-12-03T07:47:32.474Z",
+      "dataVersion": 133,
+      "publicationId": "fe022d0f-a9bc-43ac-ae7d-d5e3c2928903",
+      "updatedAt": "2026-12-03T09:01:03.955Z",
       "distributionMode": "official",
       "files": [
         {
@@ -17236,9 +17236,9 @@
         },
         {
           "path": "MoonLoader/lib/NOVA-VehiclePhysicsCore.lua",
-          "sha256": "c0dcf56482c6bc118969dfaeb90a361f09c574de32fa98f4a1ecabca1682b452",
-          "sizeBytes": 21739,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/c0dcf56482c6bc118969dfaeb90a361f09c574de32fa98f4a1ecabca1682b452-NOVA-VehiclePhysicsCore.lua"
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v133-approved-r1-ram/31640db6f1b1099dfbdf799661cf4ea1ea8e25b526278b76eed1699a801539d9-NOVA-VehiclePhysicsCore.lua",
+          "sha256": "31640db6f1b1099dfbdf799661cf4ea1ea8e25b526278b76eed1699a801539d9",
+          "sizeBytes": 23316
         },
         {
           "path": "MoonLoader/lib/NOVA-VehicleProfiles.lua",
@@ -19578,9 +19578,9 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2411786337,
-      "publishedAt": "2026-12-03T07:47:32.474Z",
-      "notes": "Frenagem da R1, estabilidade da RAM, autopiloto em curvas, colisao do hospital e sincronizacao de motores."
+      "totalBytes": 2411787914,
+      "publishedAt": "2026-12-03T09:01:03.955Z",
+      "notes": "Fisica da R1 e RAM aprovada em teste: frenagem da moto, direcao da RAM e massa de27000kg."
     }
   },
   "minimumGameBuild": 196,
