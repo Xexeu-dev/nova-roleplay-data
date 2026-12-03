@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 65,
-  "updatedAt": "2026-12-03T01:28:01.300292+00:00",
+  "updatedAt": "2026-12-03T07:47:32.474Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4519,9 +4519,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 131,
-      "publicationId": "f4f36e15-d0fa-4631-ac10-7aabe0753911",
-      "updatedAt": "2026-12-03T01:28:01.300292+00:00",
+      "dataVersion": 132,
+      "publicationId": "9009909b-93e7-48f8-b670-421ac938e48b",
+      "updatedAt": "2026-12-03T07:47:32.474Z",
       "distributionMode": "official",
       "files": [
         {
@@ -17236,9 +17236,9 @@
         },
         {
           "path": "MoonLoader/lib/NOVA-VehiclePhysicsCore.lua",
-          "sizeBytes": 18754,
-          "sha256": "284e5dac3e42701974a863b09dcff7efea23e8267636c9c7448a25b33e56a2bd",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v118-org14-vehicles/284e5dac3e42701974a863b09dcff7efea23e8267636c9c7448a25b33e56a2bd-NOVA-VehiclePhysicsCore.lua"
+          "sha256": "c0dcf56482c6bc118969dfaeb90a361f09c574de32fa98f4a1ecabca1682b452",
+          "sizeBytes": 21739,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/c0dcf56482c6bc118969dfaeb90a361f09c574de32fa98f4a1ecabca1682b452-NOVA-VehiclePhysicsCore.lua"
         },
         {
           "path": "MoonLoader/lib/NOVA-VehicleProfiles.lua",
@@ -17932,9 +17932,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Navigation.lua",
-          "sizeBytes": 11150,
-          "sha256": "ea083353d6087f108d7492d51c791687b66f9f7ba25fc2b2ff992d8d8b7abeab",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/ea083353d6087f108d7492d51c791687b66f9f7ba25fc2b2ff992d8d8b7abeab-NOVA-Navigation.lua"
+          "sha256": "a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5",
+          "sizeBytes": 11386,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5-NOVA-Navigation.lua"
         },
         {
           "path": "MoonLoader/lib/NOVA-Workshop.lua",
@@ -18034,9 +18034,9 @@
         },
         {
           "path": "MoonLoader/lib/NOVA-CustomWorkshop.lua",
-          "sizeBytes": 10949,
-          "sha256": "8991a713c0768e318a392cee3cd66f173185267ab449dead40bc6c8220fe20cb",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v118-org14-vehicles/8991a713c0768e318a392cee3cd66f173185267ab449dead40bc6c8220fe20cb-NOVA-CustomWorkshop.lua"
+          "sha256": "326fc4a9a9ee615cae90a3d33a17fdc0b9cf57b70fbd8489ef5526abc467eda0",
+          "sizeBytes": 9986,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/326fc4a9a9ee615cae90a3d33a17fdc0b9cf57b70fbd8489ef5526abc467eda0-NOVA-CustomWorkshop.lua"
         },
         {
           "path": "MoonLoader/lib/NOVA-CustomBodyCatalog.lua",
@@ -18058,9 +18058,9 @@
         },
         {
           "path": "MoonLoader/NOVA-FloorReady.lua",
-          "sizeBytes": 1738,
-          "sha256": "23d5cdc314e4f093ceeffa8cb73edb7b20c77ad222f8b0af03f3ec47d353ec4d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v102-floor-vehicle/NOVA-FloorReady.lua"
+          "sha256": "26faefb5848549944d5e0117bb4a9bd17b45f9fcfd78415bed19c6f71efbfafd",
+          "sizeBytes": 2039,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/26faefb5848549944d5e0117bb4a9bd17b45f9fcfd78415bed19c6f71efbfafd-NOVA-FloorReady.lua"
         },
         {
           "path": "MoonLoader/zz-NOVA-ProtocolPrivacy.lua",
@@ -18433,6 +18433,18 @@
           "sizeBytes": 880116,
           "sha256": "129cb85495e7c9ea10b1c42095d200bb258eee069fd6ac4703d25a7c75b6d0c4",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v131-org19-sub/129cb85495e7c9ea10b1c42095d200bb258eee069fd6ac4703d25a7c75b6d0c4-triboss.txd"
+        },
+        {
+          "path": "MoonLoader/lib/NOVA-PilotSpeed.lua",
+          "sha256": "ed0b510fccbcd7856f79db7f956e351d4208364fbffd6ee9149d7a5284f12c61",
+          "sizeBytes": 1673,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/ed0b510fccbcd7856f79db7f956e351d4208364fbffd6ee9149d7a5284f12c61-NOVA-PilotSpeed.lua"
+        },
+        {
+          "path": "MoonLoader/NOVA-InjuryCamera.lua",
+          "sha256": "82c3a85f018322be5ddd260e49f6a8865a3db6ff0701a6d5c06b1d82d28dc428",
+          "sizeBytes": 864,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/82c3a85f018322be5ddd260e49f6a8865a3db6ff0701a6d5c06b1d82d28dc428-NOVA-InjuryCamera.lua"
         }
       ],
       "deletes": [
@@ -19566,9 +19578,9 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd"
       ],
       "mods": [],
-      "totalBytes": 2411781241,
-      "publishedAt": "2026-12-03T01:28:01.300292+00:00",
-      "notes": "Org19: skin ByBeyby SkinRosa para sublider (120)."
+      "totalBytes": 2411786337,
+      "publishedAt": "2026-12-03T07:47:32.474Z",
+      "notes": "Frenagem da R1, estabilidade da RAM, autopiloto em curvas, colisao do hospital e sincronizacao de motores."
     }
   },
   "minimumGameBuild": 196,
