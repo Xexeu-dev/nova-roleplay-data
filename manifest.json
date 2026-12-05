@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 65,
-  "updatedAt": "2026-12-03T09:01:03.955Z",
+  "dataVersion": 66,
+  "updatedAt": "2026-12-05T18:56:52.100194+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -517,6 +517,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
       "sha256": "824607935bc5daf55b07218cd29cc7161ac9a77002b78def6c745b2c1f4b6166",
       "sizeBytes": 597884796,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 66,
+      "fromVersion": 65,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+      "sha256": "317020ffa69a5baa8b9134d8211c1e19917752d10973b3155705c2457b8d72bd",
+      "sizeBytes": 605053474,
       "deletes": []
     }
   ],
@@ -3649,27 +3658,27 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1069760512,
-      "sha256": "6543e85f76f45cda6a10147a4b9420baac05a8819d1dadcec586af6d887ed4c5",
+      "sizeBytes": 1083146240,
+      "sha256": "e1ea25bce6b34e31c941226a13f80c9d28be6582bef8dcc812ff66a43bbc27cb",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
         "start": 44,
-        "sizeBytes": 470830916,
-        "archiveSizeBytes": 597884796,
+        "sizeBytes": 477913184,
+        "archiveSizeBytes": 605053474,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "9f87470166da57461465b0b76d54ed598c0ea213e83da865cf557083453a38dd",
+        "fromSha256": "6543e85f76f45cda6a10147a4b9420baac05a8819d1dadcec586af6d887ed4c5",
         "models": [
           {
-            "name": "triboss.dff",
-            "sizeBytes": 3559424,
-            "sha256": "032f45900ab9dfdf9215c80d19df6b5455fc56e3e83806712c2bdb972b8e7e8f",
+            "name": "willard.dff",
+            "sizeBytes": 13594624,
+            "sha256": "d9c10fcd230935377a8a364a5b2c621e709bc93d0338885bc73b273267d5dec9",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-org19-delta.zip",
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-SW4-delta.zip",
               "start": 48,
-              "sizeBytes": 1366987,
-              "archiveSizeBytes": 2010585,
+              "sizeBytes": 7161724,
+              "archiveSizeBytes": 7247384,
               "compression": 8
             }
           }
@@ -4446,61 +4455,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 180032,
-      "sha256": "866ce6143eb2640a53bc02016b7818ebd6f8343d467ff84fd5314698060fb7aa",
+      "sizeBytes": 180446,
+      "sha256": "adf5bcd7cc9fa324fd7b41b2dd749ff09eeefd8fb81a187ec25484a82082d45c",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-        "start": 470831019,
-        "sizeBytes": 32492,
-        "archiveSizeBytes": 597884796,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+        "start": 477913287,
+        "sizeBytes": 32579,
+        "archiveSizeBytes": 605053474,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 724533564,
-      "sha256": "143bc981e434d6999ab7fa96d973d9a8912193675517e658ddf258e59bac6db7",
+      "sizeBytes": 724798558,
+      "sha256": "b945cd7d78180bd596bc60c069fd45bea30f5dcb2339a39b1a99c034a081ee47",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-        "start": 470863574,
-        "sizeBytes": 126997060,
-        "archiveSizeBytes": 597884796,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+        "start": 477945929,
+        "sizeBytes": 127083334,
+        "archiveSizeBytes": 605053474,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 721901044,
-        "fromSha256": "6ccd2fc896dd6c4520309185f1505700e5ee63ac9fbea8e568751e5a72c200ad",
-        "sha256": "8f1935cf9e89b066f45bfe5fa40854b6665873166982ea32f156189a69680c8d",
+        "fromSizeBytes": 724533564,
+        "fromSha256": "143bc981e434d6999ab7fa96d973d9a8912193675517e658ddf258e59bac6db7",
+        "sha256": "45be28007c3e57a2fdf281622f2a6623b69c5e358e9866e551c5ef25ddbe9e28",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-org19-delta.zip",
-          "start": 1367098,
-          "sizeBytes": 643322,
-          "archiveSizeBytes": 2010585,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-SW4-delta.zip",
+          "start": 7161835,
+          "sizeBytes": 85384,
+          "archiveSizeBytes": 7247384,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 45240,
-      "sha256": "c87b91bd1c42839e3c7ea075e2262cf52e546373f4673e14694da66363c1205d",
+      "sizeBytes": 45340,
+      "sha256": "49acce4c14c8b555af0b5f48b32597ba13f362be7dbfcbadeafe1ec77036b91c",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-        "start": 597869545,
-        "sizeBytes": 14857,
-        "archiveSizeBytes": 597884796,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+        "start": 605029326,
+        "sizeBytes": 14888,
+        "archiveSizeBytes": 605053474,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 9052,
-      "sha256": "2aed45985dd4284aa5e9cd0a95a3b16a6e6e7c518e4f688aebd1a2baa0bcb42b",
+      "sizeBytes": 9072,
+      "sha256": "268c6b6465849b634c02352487220dc090d84ff38e9a2def3deec62d279dd441",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-        "start": 597860697,
-        "sizeBytes": 8785,
-        "archiveSizeBytes": 597884796,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+        "start": 605044277,
+        "sizeBytes": 8803,
+        "archiveSizeBytes": 605053474,
         "compression": 8
       }
     },
@@ -4519,9 +4528,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 133,
-      "publicationId": "fe022d0f-a9bc-43ac-ae7d-d5e3c2928903",
-      "updatedAt": "2026-12-03T09:01:03.955Z",
+      "dataVersion": 134,
+      "publicationId": "579f7c4f-c246-48f2-b028-eccd8f6321c7",
+      "updatedAt": "2026-12-05T18:56:52.100194+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -8425,18 +8434,6 @@
           "sizeBytes": 135672,
           "sha256": "be8ea7b55ebf5ffc91e1e63d5020f5f6c86fc498aebe1271c2d03396e7f98000",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/be8ea7b55ebf5ffc91e1e63d5020f5f6c86fc498aebe1271c2d03396e7f98000-wayfarer.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/willard.dff",
-          "sizeBytes": 258171,
-          "sha256": "305f8421b77b6703a1414184132ec90ccf056de333b783fe09fa0d67bbffdbf0",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/305f8421b77b6703a1414184132ec90ccf056de333b783fe09fa0d67bbffdbf0-willard.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/willard.txd",
-          "sizeBytes": 137032,
-          "sha256": "6b38edbbf7aad5fce75fdeda6fde3dcf6d2cdd5b55a534968b08b53f43428470",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/6b38edbbf7aad5fce75fdeda6fde3dcf6d2cdd5b55a534968b08b53f43428470-willard.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/yankee.dff",
@@ -18445,6 +18442,24 @@
           "sha256": "82c3a85f018322be5ddd260e49f6a8865a3db6ff0701a6d5c06b1d82d28dc428",
           "sizeBytes": 864,
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/82c3a85f018322be5ddd260e49f6a8865a3db6ff0701a6d5c06b1d82d28dc428-NOVA-InjuryCamera.lua"
+        },
+        {
+          "path": "modloader/NOVA-VEICULOS/willard/willard.dff",
+          "sizeBytes": 13593446,
+          "sha256": "463a11d2be9e34fb89e70d398b52ce39d501679e2dedd14ce1be71bd848c0cba",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v134-sw4-willard/463a11d2be9e34fb89e70d398b52ce39d501679e2dedd14ce1be71bd848c0cba-willard.dff"
+        },
+        {
+          "path": "modloader/NOVA-VEICULOS/willard/willard.txd",
+          "sizeBytes": 64944,
+          "sha256": "8d7595afdd5d8a3653c2fec23dd62a7fae34758043e5ea5c289cef05f0dc3a54",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v134-sw4-willard/8d7595afdd5d8a3653c2fec23dd62a7fae34758043e5ea5c289cef05f0dc3a54-willard.txd"
+        },
+        {
+          "path": "CREDITOS-MODS/sw4/creditos.txt",
+          "sizeBytes": 227,
+          "sha256": "119056b82018d25a3c4b5b4186edcae50e1e75365296852edbd770164d5bbeef",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v134-sw4-willard/119056b82018d25a3c4b5b4186edcae50e1e75365296852edbd770164d5bbeef-creditos.txt"
         }
       ],
       "deletes": [
@@ -19575,19 +19590,21 @@
         "modloader/NOVA-MAPA-NEGRO/radar96.txd",
         "modloader/NOVA-MAPA-NEGRO/radar97.txd",
         "modloader/NOVA-MAPA-NEGRO/radar98.txd",
-        "modloader/NOVA-MAPA-NEGRO/radar99.txd"
+        "modloader/NOVA-MAPA-NEGRO/radar99.txd",
+        "modloader/NOVA-PLACAS/willard.dff",
+        "modloader/NOVA-PLACAS/willard.txd"
       ],
       "mods": [],
-      "totalBytes": 2411787914,
-      "publishedAt": "2026-12-03T09:01:03.955Z",
-      "notes": "Fisica da R1 e RAM aprovada em teste: frenagem da moto, direcao da RAM e massa de27000kg."
+      "totalBytes": 2425051328,
+      "publishedAt": "2026-12-05T18:56:52.100194+00:00",
+      "notes": "Toyota SW4 2022 substitui Willard529; modelo e texturas normalizados."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 63,
+    "version": 64,
     "models": [
       {
         "name": "admiral.dff",
@@ -21907,13 +21924,13 @@
       },
       {
         "name": "willard.dff",
-        "sizeBytes": 208896,
-        "sha256": "f1aabf1b8b2a12002267cc2ccf08861284fcf8ab15b5bd055bde8bca249d0b5b",
+        "sizeBytes": 13594624,
+        "sha256": "d9c10fcd230935377a8a364a5b2c621e709bc93d0338885bc73b273267d5dec9",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 207118456,
-          "sizeBytes": 78078,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-SW4-delta.zip",
+          "start": 48,
+          "sizeBytes": 7161724,
+          "archiveSizeBytes": 7247384,
           "compression": 8
         }
       },
@@ -22437,61 +22454,61 @@
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 180032,
-        "sha256": "866ce6143eb2640a53bc02016b7818ebd6f8343d467ff84fd5314698060fb7aa",
+        "sizeBytes": 180446,
+        "sha256": "adf5bcd7cc9fa324fd7b41b2dd749ff09eeefd8fb81a187ec25484a82082d45c",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-          "start": 470831019,
-          "sizeBytes": 32492,
-          "archiveSizeBytes": 597884796,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+          "start": 477913287,
+          "sizeBytes": 32579,
+          "archiveSizeBytes": 605053474,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 724533564,
-        "sha256": "143bc981e434d6999ab7fa96d973d9a8912193675517e658ddf258e59bac6db7",
+        "sizeBytes": 724798558,
+        "sha256": "b945cd7d78180bd596bc60c069fd45bea30f5dcb2339a39b1a99c034a081ee47",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-          "start": 470863574,
-          "sizeBytes": 126997060,
-          "archiveSizeBytes": 597884796,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+          "start": 477945929,
+          "sizeBytes": 127083334,
+          "archiveSizeBytes": 605053474,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 721901044,
-          "fromSha256": "6ccd2fc896dd6c4520309185f1505700e5ee63ac9fbea8e568751e5a72c200ad",
-          "sha256": "8f1935cf9e89b066f45bfe5fa40854b6665873166982ea32f156189a69680c8d",
+          "fromSizeBytes": 724533564,
+          "fromSha256": "143bc981e434d6999ab7fa96d973d9a8912193675517e658ddf258e59bac6db7",
+          "sha256": "45be28007c3e57a2fdf281622f2a6623b69c5e358e9866e551c5ef25ddbe9e28",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-org19-delta.zip",
-            "start": 1367098,
-            "sizeBytes": 643322,
-            "archiveSizeBytes": 2010585,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-SW4-delta.zip",
+            "start": 7161835,
+            "sizeBytes": 85384,
+            "archiveSizeBytes": 7247384,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 9052,
-        "sha256": "2aed45985dd4284aa5e9cd0a95a3b16a6e6e7c518e4f688aebd1a2baa0bcb42b",
+        "sizeBytes": 9072,
+        "sha256": "268c6b6465849b634c02352487220dc090d84ff38e9a2def3deec62d279dd441",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-          "start": 597860697,
-          "sizeBytes": 8785,
-          "archiveSizeBytes": 597884796,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+          "start": 605044277,
+          "sizeBytes": 8803,
+          "archiveSizeBytes": 605053474,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 45240,
-        "sha256": "c87b91bd1c42839e3c7ea075e2262cf52e546373f4673e14694da66363c1205d",
+        "sizeBytes": 45340,
+        "sha256": "49acce4c14c8b555af0b5f48b32597ba13f362be7dbfcbadeafe1ec77036b91c",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v65-org19-sub/NOVA-DATA-v65-org19-sub.zip",
-          "start": 597869545,
-          "sizeBytes": 14857,
-          "archiveSizeBytes": 597884796,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v66-sw4-willard/NOVA-DATA-v66-SW4.zip",
+          "start": 605029326,
+          "sizeBytes": 14888,
+          "archiveSizeBytes": 605053474,
           "compression": 8
         }
       },
