@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 66,
-  "updatedAt": "2026-12-06T03:24:43.203Z",
+  "updatedAt": "2026-12-06T10:01:08.241Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4528,7 +4528,7 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 135,
+      "dataVersion": 136,
       "publicationId": "579f7c4f-c246-48f2-b028-eccd8f6321c7",
       "updatedAt": "2026-12-05T18:56:52.100194+00:00",
       "distributionMode": "official",
@@ -16321,9 +16321,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 35653,
-          "sha256": "a0d920083bdf2d9a4f30485b4f821fa7263c59ba93b736384c029f8128e7aa5d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/a0d920083bdf2d9a4f30485b4f821fa7263c59ba93b736384c029f8128e7aa5d-NOVA-Phone.lua"
+          "sizeBytes": 35788,
+          "sha256": "d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v136-notices-dec06/d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -18466,6 +18466,12 @@
           "sizeBytes": 1272,
           "sha256": "b5ea357d6c9b4284cee347caa47c1365d1cdc323c38ec243548a5960b68f626e",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v135-startup-dec06/b5ea357d6c9b4284cee347caa47c1365d1cdc323c38ec243548a5960b68f626e-NOVA-FastConnectCore.lua"
+        },
+        {
+          "path": "MoonLoader/lib/NOVA-Notices.lua",
+          "sizeBytes": 2185,
+          "sha256": "aefa76f9a8da7c0af813c9c25586394228d1a079330b9e2be21481054316e552",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v136-notices-dec06/aefa76f9a8da7c0af813c9c25586394228d1a079330b9e2be21481054316e552-NOVA-Notices.lua"
         }
       ],
       "deletes": [
@@ -19602,7 +19608,7 @@
         "CLEO/UltraFastConnect.cs"
       ],
       "mods": [],
-      "totalBytes": 2425054189,
+      "totalBytes": 2425056509,
       "publishedAt": "2026-12-05T18:56:52.100194+00:00",
       "notes": "Toyota SW4 2022 substitui Willard529; modelo e texturas normalizados."
     }
