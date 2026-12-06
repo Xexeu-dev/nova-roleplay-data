@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 66,
-  "updatedAt": "2026-12-05T18:56:52.100194+00:00",
+  "updatedAt": "2026-12-06T03:24:43.203Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4528,7 +4528,7 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 134,
+      "dataVersion": 135,
       "publicationId": "579f7c4f-c246-48f2-b028-eccd8f6321c7",
       "updatedAt": "2026-12-05T18:56:52.100194+00:00",
       "distributionMode": "official",
@@ -17305,9 +17305,9 @@
         },
         {
           "path": "NovaDisplay.asi",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v99-workshop-spatial/246a10a9a89e41f77dfec5eaed5905a530512826acdce48aeba3f52068519fae-NovaDisplay.asi",
-          "sha256": "246a10a9a89e41f77dfec5eaed5905a530512826acdce48aeba3f52068519fae",
-          "sizeBytes": 33792
+          "sizeBytes": 34816,
+          "sha256": "939693f424d54cd4b098e41888a9999850972c09fdf5c073533edfc66d00d45a",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v135-startup-dec06/939693f424d54cd4b098e41888a9999850972c09fdf5c073533edfc66d00d45a-NovaDisplay.asi"
         },
         {
           "path": "modloader/NOVA-SKINS/wfyst.dff",
@@ -18120,12 +18120,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v107-base-enviada/d081b03a0d8634641b28aa7544d24289b96d9f7f178144f1a9e10bcbcbb56c4f-fonts.dat"
         },
         {
-          "path": "CLEO/UltraFastConnect.cs",
-          "sizeBytes": 1121,
-          "sha256": "449becbbd5252d58f72a1bc23a18cf5aa10a8b989feb7aa70f9e855a2f5e55e2",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v108-fastconnect/449becbbd5252d58f72a1bc23a18cf5aa10a8b989feb7aa70f9e855a2f5e55e2-UltraFastConnect.cs"
-        },
-        {
           "path": "modloader/NOVA-SKINS/vwmycr.dff",
           "sizeBytes": 1571547,
           "sha256": "b984a6e9df53e6fed952890676654b680b232e827b50812712ef8aaf9b38b252",
@@ -18460,6 +18454,18 @@
           "sizeBytes": 227,
           "sha256": "119056b82018d25a3c4b5b4186edcae50e1e75365296852edbd770164d5bbeef",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v134-sw4-willard/119056b82018d25a3c4b5b4186edcae50e1e75365296852edbd770164d5bbeef-creditos.txt"
+        },
+        {
+          "path": "MoonLoader/NOVA-FastConnect.lua",
+          "sizeBytes": 1686,
+          "sha256": "93e96c8785db3201c63774d3fea20278c7550831cd6837bba5556d3f6c768007",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v135-startup-dec06/93e96c8785db3201c63774d3fea20278c7550831cd6837bba5556d3f6c768007-NOVA-FastConnect.lua"
+        },
+        {
+          "path": "MoonLoader/lib/NOVA-FastConnectCore.lua",
+          "sizeBytes": 1272,
+          "sha256": "b5ea357d6c9b4284cee347caa47c1365d1cdc323c38ec243548a5960b68f626e",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v135-startup-dec06/b5ea357d6c9b4284cee347caa47c1365d1cdc323c38ec243548a5960b68f626e-NOVA-FastConnectCore.lua"
         }
       ],
       "deletes": [
@@ -19592,10 +19598,11 @@
         "modloader/NOVA-MAPA-NEGRO/radar98.txd",
         "modloader/NOVA-MAPA-NEGRO/radar99.txd",
         "modloader/NOVA-PLACAS/willard.dff",
-        "modloader/NOVA-PLACAS/willard.txd"
+        "modloader/NOVA-PLACAS/willard.txd",
+        "CLEO/UltraFastConnect.cs"
       ],
       "mods": [],
-      "totalBytes": 2425051328,
+      "totalBytes": 2425054189,
       "publishedAt": "2026-12-05T18:56:52.100194+00:00",
       "notes": "Toyota SW4 2022 substitui Willard529; modelo e texturas normalizados."
     }
