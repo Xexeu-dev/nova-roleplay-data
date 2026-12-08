@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 68,
-  "updatedAt": "2026-12-07T00:34:36.623129+00:00",
+  "dataVersion": 69,
+  "updatedAt": "2026-12-08T15:36:44.198Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -544,6 +544,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
       "sha256": "6388c910e012cde7ead4da5cb9e76a24d28c54aa90aee2a6ab9a2213ecd88b89",
       "sizeBytes": 611248962,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 69,
+      "fromVersion": 68,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+      "sha256": "1017f350a9e95b19bedda28bb2c25b25977d0af89b6b2514eacc974e181c770f",
+      "sizeBytes": 631795764,
       "deletes": []
     }
   ],
@@ -3676,27 +3685,27 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1096527872,
-      "sha256": "7becfc67cc15c4962fb259bf7367a0154261591421f493552f4765f50acdb3f9",
+      "sizeBytes": 1103800320,
+      "sha256": "778e51fe6c591ae72ac1eba025ff8afe59dc7d0fa5e5a8d715a38312f41feba9",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
         "start": 44,
-        "sizeBytes": 481686419,
-        "archiveSizeBytes": 611248962,
+        "sizeBytes": 503402568,
+        "archiveSizeBytes": 631795764,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "2989a0adf71f85721451a13992d379573ef96443c459c6831ff94c9117b21b5d",
+        "fromSha256": "7becfc67cc15c4962fb259bf7367a0154261591421f493552f4765f50acdb3f9",
         "models": [
           {
-            "name": "maffb.dff",
-            "sizeBytes": 3182592,
-            "sha256": "39a9637930cf6436f6d20d12caf6004bf8a7f4b02a1313114fc5297fb30057e5",
+            "name": "yankee.dff",
+            "sizeBytes": 7444480,
+            "sha256": "b5ee62bf966b3f7a64254cca21f9a762045ef07e41119ea3f83139037481cfbd",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-elements-sub-delta.zip",
-              "start": 46,
-              "sizeBytes": 796532,
-              "archiveSizeBytes": 1688224,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-MAN-Yankee-delta.zip",
+              "start": 645659,
+              "sizeBytes": 2639824,
+              "archiveSizeBytes": 3285663,
               "compression": 8
             }
           }
@@ -4473,61 +4482,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 183230,
-      "sha256": "ccbe4465b322c38b1d51d1479b89a38ec379378dae7ac558ef84abcb17d16bf3",
+      "sizeBytes": 185198,
+      "sha256": "485cf63c3fe581563f2dff986ce39af9b120c24b1741efcef50415190b2b60f3",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-        "start": 481686522,
-        "sizeBytes": 33031,
-        "archiveSizeBytes": 611248962,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+        "start": 503402687,
+        "sizeBytes": 31872,
+        "archiveSizeBytes": 631795764,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 734208976,
-      "sha256": "f45faa16a88c3820b12d8e8f45b5a63a2ece36ceadcb3a67cee93e83616e4b6e",
+      "sizeBytes": 741293926,
+      "sha256": "24f4a9d99b3a0de7e8d4349dd12cc9b4284a44290dfeb850458d14d028a73b93",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-        "start": 481719616,
-        "sizeBytes": 129504764,
-        "archiveSizeBytes": 611248962,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+        "start": 503434638,
+        "sizeBytes": 128336172,
+        "archiveSizeBytes": 631795764,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 731232410,
-        "fromSha256": "514e48bf3139be6563817272d219cd240395a136435f647cd5a7e4cb06ce4d49",
-        "sha256": "76c889bb898f38e3adf1b98a77ac7fe1d3765d28c822ad5b14215885e5822446",
+        "fromSizeBytes": 734208976,
+        "fromSha256": "f45faa16a88c3820b12d8e8f45b5a63a2ece36ceadcb3a67cee93e83616e4b6e",
+        "sha256": "7ee2441f26314528620d5dbb6d35fac0c17f0ed90feafcf707425dfa0f552f89",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-elements-sub-delta.zip",
-          "start": 796641,
-          "sizeBytes": 891420,
-          "archiveSizeBytes": 1688224,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-MAN-Yankee-delta.zip",
+          "start": 63,
+          "sizeBytes": 645533,
+          "archiveSizeBytes": 3285663,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 46040,
-      "sha256": "9e17ba03d6fe5b78a8af0d61b5132d1a1895e22367ef5bea487d18d62737c237",
+      "sizeBytes": 46500,
+      "sha256": "7e72e9c63f97466b66bd8e26ab672774b0936b9b1667f45e0a11805c8cf51bce",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-        "start": 611233448,
-        "sizeBytes": 15120,
-        "archiveSizeBytes": 611248962,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+        "start": 631770889,
+        "sizeBytes": 15275,
+        "archiveSizeBytes": 631795764,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 9212,
-      "sha256": "adf05f3943dc5a1c02736abe491aa2458b893979a2ed7a0c2cc41e2c6be4fe18",
+      "sizeBytes": 9304,
+      "sha256": "edd7a413c61f641b432704b99de90b389438ff5aebee1382c8a90c545525e308",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-        "start": 611224443,
-        "sizeBytes": 8942,
-        "archiveSizeBytes": 611248962,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+        "start": 631786243,
+        "sizeBytes": 9111,
+        "archiveSizeBytes": 631795764,
         "compression": 8
       }
     },
@@ -4546,9 +4555,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 138,
-      "publicationId": "71877c79-0635-461f-a6b5-3fc5be53bc98",
-      "updatedAt": "2026-12-07T00:34:36.623129+00:00",
+      "dataVersion": 139,
+      "publicationId": "1da899f7-87d7-4e50-9567-b7be3c2affe6",
+      "updatedAt": "2026-12-08T15:36:44.198Z",
       "distributionMode": "official",
       "files": [
         {
@@ -8452,18 +8461,6 @@
           "sizeBytes": 135672,
           "sha256": "be8ea7b55ebf5ffc91e1e63d5020f5f6c86fc498aebe1271c2d03396e7f98000",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/be8ea7b55ebf5ffc91e1e63d5020f5f6c86fc498aebe1271c2d03396e7f98000-wayfarer.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/yankee.dff",
-          "sizeBytes": 198696,
-          "sha256": "b01e1a8fe4df614e4d27bd4a70a114a41b4d194bd08940bd6ce64db034cc79d2",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/b01e1a8fe4df614e4d27bd4a70a114a41b4d194bd08940bd6ce64db034cc79d2-yankee.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/yankee.txd",
-          "sizeBytes": 139412,
-          "sha256": "c36e53f627a0e73f8e4e5e9fa9b061dea694233284b07a752b032c07dcaa8404",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/c36e53f627a0e73f8e4e5e9fa9b061dea694233284b07a752b032c07dcaa8404-yankee.txd"
         },
         {
           "path": "modloader/NOVA-RODAS-HQ/hq_wheels_by_alexey.txd",
@@ -18538,6 +18535,24 @@
           "sizeBytes": 4465832,
           "sha256": "865cbf9f6c7fa9226257802fbdbfa1eba21483315c8a8489ee468855a8bac854",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v138-elements-sub/865cbf9f6c7fa9226257802fbdbfa1eba21483315c8a8489ee468855a8bac854-maffb.txd"
+        },
+        {
+          "path": "modloader/NOVA-VEICULOS/yankee/yankee.dff",
+          "sizeBytes": 7443478,
+          "sha256": "75e067edf2ae5d3275d789922dcd464c6798e7a0f941986449a32caa5778b0ab",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v139-man-yankee/75e067edf2ae5d3275d789922dcd464c6798e7a0f941986449a32caa5778b0ab-yankee.dff"
+        },
+        {
+          "path": "modloader/NOVA-VEICULOS/yankee/yankee.txd",
+          "sizeBytes": 5389912,
+          "sha256": "fe139fc22eb08b068bd9c69f290449aacf6562346d8ec01df9bb179d5269c27b",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v139-man-yankee/fe139fc22eb08b068bd9c69f290449aacf6562346d8ec01df9bb179d5269c27b-yankee.txd"
+        },
+        {
+          "path": "CREDITOS-MODS/man-tgl/creditos.txt",
+          "sizeBytes": 313,
+          "sha256": "3821518116957dadb357331b34e71ccaad6998ce79011bd83174806570c5a238",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v139-man-yankee/3821518116957dadb357331b34e71ccaad6998ce79011bd83174806570c5a238-creditos.txt"
         }
       ],
       "deletes": [
@@ -19671,19 +19686,21 @@
         "modloader/NOVA-MAPA-NEGRO/radar99.txd",
         "modloader/NOVA-PLACAS/willard.dff",
         "modloader/NOVA-PLACAS/willard.txd",
-        "CLEO/UltraFastConnect.cs"
+        "CLEO/UltraFastConnect.cs",
+        "modloader/NOVA-PLACAS/yankee.dff",
+        "modloader/NOVA-PLACAS/yankee.txd"
       ],
       "mods": [],
-      "totalBytes": 2446701172,
-      "publishedAt": "2026-12-07T00:34:36.623129+00:00",
-      "notes": "ELEMENTS: skin do sublider 112 com as sete texturas originais e branco autorizado na mascara e nos dentes; outros mods preservados."
+      "totalBytes": 2459196767,
+      "publishedAt": "2026-12-08T15:36:44.198Z",
+      "notes": "MAN TGL substitui Yankee456, com texturas privadas e geometria original. Outros mods preservados."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 66,
+    "version": 67,
     "models": [
       {
         "name": "admiral.dff",
@@ -22039,13 +22056,13 @@
       },
       {
         "name": "yankee.dff",
-        "sizeBytes": 172032,
-        "sha256": "9a35e5a07e34fa918833bef179c27a620561739f345a8de67fa69fae22d793ae",
+        "sizeBytes": 7444480,
+        "sha256": "b5ee62bf966b3f7a64254cca21f9a762045ef07e41119ea3f83139037481cfbd",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 207253839,
-          "sizeBytes": 58005,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-MAN-Yankee-delta.zip",
+          "start": 645659,
+          "sizeBytes": 2639824,
+          "archiveSizeBytes": 3285663,
           "compression": 8
         }
       },
@@ -22581,61 +22598,61 @@
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 183230,
-        "sha256": "ccbe4465b322c38b1d51d1479b89a38ec379378dae7ac558ef84abcb17d16bf3",
+        "sizeBytes": 185198,
+        "sha256": "485cf63c3fe581563f2dff986ce39af9b120c24b1741efcef50415190b2b60f3",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-          "start": 481686522,
-          "sizeBytes": 33031,
-          "archiveSizeBytes": 611248962,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+          "start": 503402687,
+          "sizeBytes": 31872,
+          "archiveSizeBytes": 631795764,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 734208976,
-        "sha256": "f45faa16a88c3820b12d8e8f45b5a63a2ece36ceadcb3a67cee93e83616e4b6e",
+        "sizeBytes": 741293926,
+        "sha256": "24f4a9d99b3a0de7e8d4349dd12cc9b4284a44290dfeb850458d14d028a73b93",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-          "start": 481719616,
-          "sizeBytes": 129504764,
-          "archiveSizeBytes": 611248962,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+          "start": 503434638,
+          "sizeBytes": 128336172,
+          "archiveSizeBytes": 631795764,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 731232410,
-          "fromSha256": "514e48bf3139be6563817272d219cd240395a136435f647cd5a7e4cb06ce4d49",
-          "sha256": "76c889bb898f38e3adf1b98a77ac7fe1d3765d28c822ad5b14215885e5822446",
+          "fromSizeBytes": 734208976,
+          "fromSha256": "f45faa16a88c3820b12d8e8f45b5a63a2ece36ceadcb3a67cee93e83616e4b6e",
+          "sha256": "7ee2441f26314528620d5dbb6d35fac0c17f0ed90feafcf707425dfa0f552f89",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-elements-sub-delta.zip",
-            "start": 796641,
-            "sizeBytes": 891420,
-            "archiveSizeBytes": 1688224,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-MAN-Yankee-delta.zip",
+            "start": 63,
+            "sizeBytes": 645533,
+            "archiveSizeBytes": 3285663,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 9212,
-        "sha256": "adf05f3943dc5a1c02736abe491aa2458b893979a2ed7a0c2cc41e2c6be4fe18",
+        "sizeBytes": 9304,
+        "sha256": "edd7a413c61f641b432704b99de90b389438ff5aebee1382c8a90c545525e308",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-          "start": 611224443,
-          "sizeBytes": 8942,
-          "archiveSizeBytes": 611248962,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+          "start": 631786243,
+          "sizeBytes": 9111,
+          "archiveSizeBytes": 631795764,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 46040,
-        "sha256": "9e17ba03d6fe5b78a8af0d61b5132d1a1895e22367ef5bea487d18d62737c237",
+        "sizeBytes": 46500,
+        "sha256": "7e72e9c63f97466b66bd8e26ab672774b0936b9b1667f45e0a11805c8cf51bce",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v68-elements-sub/NOVA-DATA-v68-elements-sub.zip",
-          "start": 611233448,
-          "sizeBytes": 15120,
-          "archiveSizeBytes": 611248962,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v69-man-yankee/NOVA-DATA-v69-MAN-Yankee.zip",
+          "start": 631770889,
+          "sizeBytes": 15275,
+          "archiveSizeBytes": 631795764,
           "compression": 8
         }
       },
