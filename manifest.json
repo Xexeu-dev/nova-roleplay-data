@@ -4564,9 +4564,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 141,
-      "publicationId": "afe03b5a-5ec6-4956-a782-f7b1e007557a",
-      "updatedAt": "2026-12-09T03:47:36.676Z",
+      "dataVersion": 142,
+      "publicationId": "dc820a93-8d7a-4f28-bbfa-5a2844df1fd9",
+      "updatedAt": "2026-12-09T05:10:22.557Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16465,9 +16465,9 @@
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 8484864,
-          "sha256": "13676425ef50b92521c32bb83e9b30935965b56d8bbd001cc0fcce960acef9c3",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v141-rota/13676425ef50b92521c32bb83e9b30935965b56d8bbd001cc0fcce960acef9c3-custom.img"
+          "sizeBytes": 8548352,
+          "sha256": "72dde8596ff6a3898c31c0f5bc94ed28788c6a104eeefc1d4b31c41484714b8d",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v142-rota-entry-fix/72dde8596ff6a3898c31c0f5bc94ed28788c6a104eeefc1d4b31c41484714b8d-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -19708,9 +19708,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2505882045,
-      "publishedAt": "2026-12-09T03:47:36.676Z",
-      "notes": "Base ROTA com interior, heliponto e texturas. Modelos exclusivos sem alterar a praia ou as mansoes."
+      "totalBytes": 2505945533,
+      "publishedAt": "2026-12-09T05:10:22.557Z",
+      "notes": "Corrige crash de inicializacao e carregamento da ROTA. Modelos e colisoes validados em duas aberturas reais do jogo; mapa aprovado preservado."
     }
   },
   "minimumGameBuild": 196,
