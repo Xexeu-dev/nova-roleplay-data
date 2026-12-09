@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 70,
-  "updatedAt": "2026-12-08T17:35:02.387Z",
+  "dataVersion": 71,
+  "updatedAt": "2026-12-09T23:21:19.795Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -562,6 +562,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
       "sha256": "47e4d1ad17380e144e5960dd5b9a400a5333647e4887627ad73e31049d410baa",
       "sizeBytes": 635452285,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 71,
+      "fromVersion": 70,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+      "sha256": "564ae60db6a8acae2c4e1432b10594dc827506186201bf1a0ce2200b7f858a3f",
+      "sizeBytes": 641211301,
       "deletes": []
     }
   ],
@@ -1576,13 +1585,13 @@
     },
     {
       "path": "data/handling.cfg",
-      "sizeBytes": 64380,
-      "sha256": "22255dfc8533a037bb135bbe78db2892ec1d741a11761f97485a39ab6afe37e3",
+      "sizeBytes": 64346,
+      "sha256": "16dbf3dab2fd7524b68531deba8e1bd283bec033db14b960b4932daf5d9af22d",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v54-nov27-corrections/NOVA-DATA-v54-nov27-corrections.zip",
-        "start": 549596723,
-        "sizeBytes": 16973,
-        "archiveSizeBytes": 552717149,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+        "start": 641177326,
+        "sizeBytes": 16729,
+        "archiveSizeBytes": 641211301,
         "compression": 8
       }
     },
@@ -3502,13 +3511,13 @@
     },
     {
       "path": "SAMP/handling.cfg",
-      "sizeBytes": 64532,
-      "sha256": "a8a106d4f36ebd974b971fd5c49a856533f370f33e939f2b60898f39f75556bc",
+      "sizeBytes": 64498,
+      "sha256": "2a9af19a8ccd141606786108c925846b4b1b6cd9d607419a764e53e1d714409f",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v12-sync-0ae4ee9e/NOVA-DATA-v12-sync.zip",
-        "start": 2878650,
-        "sizeBytes": 15360,
-        "archiveSizeBytes": 2894718,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+        "start": 641194118,
+        "sizeBytes": 16647,
+        "archiveSizeBytes": 641211301,
         "compression": 8
       }
     },
@@ -3694,27 +3703,27 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1111169024,
-      "sha256": "18de706458128e69df60c172f43bbe0a985ac492c3d42777ce2c54316dd762ec",
+      "sizeBytes": 1122473984,
+      "sha256": "d8abd3c7f453dbe1dd49bae4b86cb3dbcb246f08676da81b122e50dde895fd6a",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
         "start": 44,
-        "sizeBytes": 506664144,
-        "archiveSizeBytes": 635452285,
+        "sizeBytes": 511468897,
+        "archiveSizeBytes": 641211301,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "778e51fe6c591ae72ac1eba025ff8afe59dc7d0fa5e5a8d715a38312f41feba9",
+        "fromSha256": "18de706458128e69df60c172f43bbe0a985ac492c3d42777ce2c54316dd762ec",
         "models": [
           {
-            "name": "topfun.dff",
-            "sizeBytes": 7499776,
-            "sha256": "72b458dbe287a33240e1c90f117ff3bd4b8a7783916efc0c3fdcc844d8cd475a",
+            "name": "savanna.dff",
+            "sizeBytes": 11810816,
+            "sha256": "e105f2ad66e7c21ce9684e6de33b77e5a868a967cdb65c341bd02f02c63c63a2",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-Mercado-Van-delta.zip",
-              "start": 47,
-              "sizeBytes": 3329544,
-              "archiveSizeBytes": 3723573,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-G63-6x6-delta.zip",
+              "start": 48,
+              "sizeBytes": 5001369,
+              "archiveSizeBytes": 5918087,
               "compression": 8
             }
           }
@@ -4491,61 +4500,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 186518,
-      "sha256": "a1cbab90611d493ef455522583fcec8c347496cd6eb970cf847a466800995a67",
+      "sizeBytes": 189361,
+      "sha256": "3bfd662fdf2f29b2bcd2e70f35ab54975584b722da4795810f56a9cad25fe65e",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-        "start": 506664263,
-        "sizeBytes": 32104,
-        "archiveSizeBytes": 635452285,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+        "start": 511469016,
+        "sizeBytes": 32581,
+        "archiveSizeBytes": 641211301,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 744964176,
-      "sha256": "4f4a03c59911aedb9fa943d7b3162cbed15dadeda1212e8af6c721d1335f110f",
+      "sizeBytes": 751017726,
+      "sha256": "978d12da04c793a511355c58e932ad8d3a0bf84a963baa8dd16f60e6b1161ef1",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-        "start": 506696446,
-        "sizeBytes": 128730730,
-        "archiveSizeBytes": 635452285,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+        "start": 511501676,
+        "sizeBytes": 129650556,
+        "archiveSizeBytes": 641211301,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 741293926,
-        "fromSha256": "24f4a9d99b3a0de7e8d4349dd12cc9b4284a44290dfeb850458d14d028a73b93",
-        "sha256": "534715e3a1f080b2725c3bde00695dbe752d51668cdb6232543b04cc6bc02751",
+        "fromSizeBytes": 744964176,
+        "fromSha256": "4f4a03c59911aedb9fa943d7b3162cbed15dadeda1212e8af6c721d1335f110f",
+        "sha256": "bc75635558513266dfe5eb65015b745e4b09fe55d7613c12cd248ce2f4b4b5aa",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-Mercado-Van-delta.zip",
-          "start": 3329670,
-          "sizeBytes": 393723,
-          "archiveSizeBytes": 3723573,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-G63-6x6-delta.zip",
+          "start": 5001496,
+          "sizeBytes": 916410,
+          "archiveSizeBytes": 5918087,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 46800,
-      "sha256": "85fba33c5bfff2c7b986bc1bc9e62c5800a759294194491c8d864e4375ce383c",
+      "sizeBytes": 47460,
+      "sha256": "d8f31bad8afc2314347ff17d64d5c7dc918d1c320bfc2de4f9abaf9a5ba7c645",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-        "start": 635427255,
-        "sizeBytes": 15370,
-        "archiveSizeBytes": 635452285,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+        "start": 641152311,
+        "sizeBytes": 15572,
+        "archiveSizeBytes": 641211301,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 9364,
-      "sha256": "5a4ff15f19f0c94c6bd11f50cfa86c019d739cc5f1bd4b8ab1b331239b618b16",
+      "sizeBytes": 9496,
+      "sha256": "d7840bfd5fa21052e69f7199d3eda7321e9754691eebc0d6b4e55335a1a484e9",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-        "start": 635442704,
-        "sizeBytes": 9171,
-        "archiveSizeBytes": 635452285,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+        "start": 641167962,
+        "sizeBytes": 9301,
+        "archiveSizeBytes": 641211301,
         "compression": 8
       }
     },
@@ -4564,9 +4573,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 143,
-      "publicationId": "fbcba64d-0d75-432f-98eb-c911f537e634",
-      "updatedAt": "2026-12-09T16:02:37.147Z",
+      "dataVersion": 144,
+      "publicationId": "fdd172a2-4786-4757-a3ef-40cad8d5fa20",
+      "updatedAt": "2026-12-09T23:21:19.795Z",
       "distributionMode": "official",
       "files": [
         {
@@ -5212,12 +5221,6 @@
           "sizeBytes": 3776,
           "sha256": "391881940700b84d9d4a263374a9543e04ec816f3f76f54fdbcabe533f094c01",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/391881940700b84d9d4a263374a9543e04ec816f3f76f54fdbcabe533f094c01-gta.dat"
-        },
-        {
-          "path": "data/handling.cfg",
-          "sizeBytes": 64380,
-          "sha256": "22255dfc8533a037bb135bbe78db2892ec1d741a11761f97485a39ab6afe37e3",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v106-nov27-corrections/22255dfc8533a037bb135bbe78db2892ec1d741a11761f97485a39ab6afe37e3-handling.cfg"
         },
         {
           "path": "data/handling.lsc",
@@ -17574,18 +17577,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v53-stafford-stability-b84940fd/aead7a05b2fa990e34e844f317d84c73879817e322f9e0a35febfcade784844f-ryder2.txd"
         },
         {
-          "path": "modloader/NOVA-VEICULOS/savanna/savanna.dff",
-          "sizeBytes": 503808,
-          "sha256": "d6d076602a0b95544c2220f5105f0dab2e4d5e511f9f9a1b82c95c4ea93e0549",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v57-native-hud-wheels-8a2cf618/d6d076602a0b95544c2220f5105f0dab2e4d5e511f9f9a1b82c95c4ea93e0549-savanna.dff"
-        },
-        {
-          "path": "modloader/NOVA-VEICULOS/savanna/savanna.txd",
-          "sha256": "5f1394e72111a00f79fecf057f3cf81ca629c1e685b7c014e1f19318300691d6",
-          "sizeBytes": 166392,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v53-stafford-stability-b84940fd/5f1394e72111a00f79fecf057f3cf81ca629c1e685b7c014e1f19318300691d6-savanna.txd"
-        },
-        {
           "path": "modloader/NOVA-VEICULOS/sentinel/sentinel.dff",
           "sizeBytes": 12410880,
           "sha256": "a181e56d6abf964169de603e7864f96b178091fb42b3cb83a09ed2aec919862c",
@@ -18568,6 +18559,30 @@
           "sizeBytes": 267,
           "sha256": "2c7ce5a649ae96fcb56cfaa3672ade317d45f66985be189818e236bf7b360225",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v140-mercado-van/2c7ce5a649ae96fcb56cfaa3672ade317d45f66985be189818e236bf7b360225-creditos.txt"
+        },
+        {
+          "path": "modloader/NOVA-VEICULOS/savanna/savanna.dff",
+          "sizeBytes": 11810143,
+          "sha256": "14d03e3d4d0c862e7b3aede9a208a6fd542f7c590785d7b38ff16087fef6c70f",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v144-g63-6x6/14d03e3d4d0c862e7b3aede9a208a6fd542f7c590785d7b38ff16087fef6c70f-savanna.dff"
+        },
+        {
+          "path": "modloader/NOVA-VEICULOS/savanna/savanna.txd",
+          "sizeBytes": 1520276,
+          "sha256": "704d4d5c28c859c0a279025d48dab6e81fc015036123d18f72cccf8a255fcfab",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v144-g63-6x6/704d4d5c28c859c0a279025d48dab6e81fc015036123d18f72cccf8a255fcfab-savanna.txd"
+        },
+        {
+          "path": "CREDITOS-MODS/g63-6x6/creditos.txt",
+          "sizeBytes": 241,
+          "sha256": "6f28d40ccfd6f328bdff736785c4fc97564765c28a639073766b25fda31ce715",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v144-g63-6x6/6f28d40ccfd6f328bdff736785c4fc97564765c28a639073766b25fda31ce715-creditos.txt"
+        },
+        {
+          "path": "data/handling.cfg",
+          "sizeBytes": 64346,
+          "sha256": "16dbf3dab2fd7524b68531deba8e1bd283bec033db14b960b4932daf5d9af22d",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v144-g63-6x6/16dbf3dab2fd7524b68531deba8e1bd283bec033db14b960b4932daf5d9af22d-handling.cfg"
         }
       ],
       "deletes": [
@@ -19708,16 +19723,16 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2507053596,
-      "publishedAt": "2026-12-09T16:02:37.147Z",
-      "notes": "Base BOPE com paredes pretas e cinzas, piso de madeira e modelos validados no jogo. Apenas dois arquivos Windows; demais mapas e Data Android preservados."
+      "totalBytes": 2519714022,
+      "publishedAt": "2026-12-09T23:21:19.795Z",
+      "notes": "Mercedes-Benz G63 AMG 6x6 substitui Savanna567; fisica revisada, outros veiculos preservados."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 68,
+    "version": 69,
     "models": [
       {
         "name": "admiral.dff",
@@ -21401,13 +21416,13 @@
       },
       {
         "name": "savanna.dff",
-        "sha256": "5f16d3dc7afff2fee5bca1fb45feab80b532960659197bb607c7c60a277df6d3",
-        "sizeBytes": 505856,
+        "sizeBytes": 11810816,
+        "sha256": "e105f2ad66e7c21ce9684e6de33b77e5a868a967cdb65c341bd02f02c63c63a2",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v35-wheels-3fdce9f9/NOVA-MODELS-v35-wheels.zip",
-          "start": 155567545,
-          "sizeBytes": 218083,
-          "archiveSizeBytes": 201748617,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-G63-6x6-delta.zip",
+          "start": 48,
+          "sizeBytes": 5001369,
+          "archiveSizeBytes": 5918087,
           "compression": 8
         }
       },
@@ -22615,73 +22630,73 @@
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 186518,
-        "sha256": "a1cbab90611d493ef455522583fcec8c347496cd6eb970cf847a466800995a67",
+        "sizeBytes": 189361,
+        "sha256": "3bfd662fdf2f29b2bcd2e70f35ab54975584b722da4795810f56a9cad25fe65e",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-          "start": 506664263,
-          "sizeBytes": 32104,
-          "archiveSizeBytes": 635452285,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+          "start": 511469016,
+          "sizeBytes": 32581,
+          "archiveSizeBytes": 641211301,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 744964176,
-        "sha256": "4f4a03c59911aedb9fa943d7b3162cbed15dadeda1212e8af6c721d1335f110f",
+        "sizeBytes": 751017726,
+        "sha256": "978d12da04c793a511355c58e932ad8d3a0bf84a963baa8dd16f60e6b1161ef1",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-          "start": 506696446,
-          "sizeBytes": 128730730,
-          "archiveSizeBytes": 635452285,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+          "start": 511501676,
+          "sizeBytes": 129650556,
+          "archiveSizeBytes": 641211301,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 741293926,
-          "fromSha256": "24f4a9d99b3a0de7e8d4349dd12cc9b4284a44290dfeb850458d14d028a73b93",
-          "sha256": "534715e3a1f080b2725c3bde00695dbe752d51668cdb6232543b04cc6bc02751",
+          "fromSizeBytes": 744964176,
+          "fromSha256": "4f4a03c59911aedb9fa943d7b3162cbed15dadeda1212e8af6c721d1335f110f",
+          "sha256": "bc75635558513266dfe5eb65015b745e4b09fe55d7613c12cd248ce2f4b4b5aa",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-Mercado-Van-delta.zip",
-            "start": 3329670,
-            "sizeBytes": 393723,
-            "archiveSizeBytes": 3723573,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-G63-6x6-delta.zip",
+            "start": 5001496,
+            "sizeBytes": 916410,
+            "archiveSizeBytes": 5918087,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 9364,
-        "sha256": "5a4ff15f19f0c94c6bd11f50cfa86c019d739cc5f1bd4b8ab1b331239b618b16",
+        "sizeBytes": 9496,
+        "sha256": "d7840bfd5fa21052e69f7199d3eda7321e9754691eebc0d6b4e55335a1a484e9",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-          "start": 635442704,
-          "sizeBytes": 9171,
-          "archiveSizeBytes": 635452285,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+          "start": 641167962,
+          "sizeBytes": 9301,
+          "archiveSizeBytes": 641211301,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 46800,
-        "sha256": "85fba33c5bfff2c7b986bc1bc9e62c5800a759294194491c8d864e4375ce383c",
+        "sizeBytes": 47460,
+        "sha256": "d8f31bad8afc2314347ff17d64d5c7dc918d1c320bfc2de4f9abaf9a5ba7c645",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v70-mercado-van/NOVA-DATA-v70-Mercado-Van.zip",
-          "start": 635427255,
-          "sizeBytes": 15370,
-          "archiveSizeBytes": 635452285,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+          "start": 641152311,
+          "sizeBytes": 15572,
+          "archiveSizeBytes": 641211301,
           "compression": 8
         }
       },
       {
         "path": "data/handling.cfg",
-        "sizeBytes": 64380,
-        "sha256": "22255dfc8533a037bb135bbe78db2892ec1d741a11761f97485a39ab6afe37e3",
+        "sizeBytes": 64346,
+        "sha256": "16dbf3dab2fd7524b68531deba8e1bd283bec033db14b960b4932daf5d9af22d",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v52-nov27-corrections/NOVA-MODS-v52-nov27-corrections.zip",
-          "start": 150224201,
-          "sizeBytes": 16973,
-          "archiveSizeBytes": 153344945,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v71-g63-6x6/NOVA-DATA-v71-G63-6x6.zip",
+          "start": 641177326,
+          "sizeBytes": 16729,
+          "archiveSizeBytes": 641211301,
           "compression": 8
         }
       },
