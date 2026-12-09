@@ -4564,9 +4564,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 140,
-      "publicationId": "ba73d7af-b035-49bb-89e7-92b4f7026928",
-      "updatedAt": "2026-12-08T17:35:02.387Z",
+      "dataVersion": 141,
+      "publicationId": "afe03b5a-5ec6-4956-a782-f7b1e007557a",
+      "updatedAt": "2026-12-09T03:47:36.676Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16459,15 +16459,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v98-living-door/b678243697c144573e0e89de4cfea78d3c4b0c2bd3ac506abd3c35238490e0cf-CUSTOM.ide",
-          "sha256": "b678243697c144573e0e89de4cfea78d3c4b0c2bd3ac506abd3c35238490e0cf",
-          "sizeBytes": 352
+          "sizeBytes": 446,
+          "sha256": "4527f5696004676bea911ac8142cc5ed1e614a3df5db032451a04a1d93c11ef3",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v141-rota/4527f5696004676bea911ac8142cc5ed1e614a3df5db032451a04a1d93c11ef3-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v98-living-door/908d3703d69fec4de80225220c7012e6bbea4153ce23330e187586a9f8d33234-custom.img",
-          "sha256": "908d3703d69fec4de80225220c7012e6bbea4153ce23330e187586a9f8d33234",
-          "sizeBytes": 5885952
+          "sizeBytes": 8484864,
+          "sha256": "13676425ef50b92521c32bb83e9b30935965b56d8bbd001cc0fcce960acef9c3",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v141-rota/13676425ef50b92521c32bb83e9b30935965b56d8bbd001cc0fcce960acef9c3-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -19708,9 +19708,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2503283039,
-      "publishedAt": "2026-12-08T17:35:02.387Z",
-      "notes": "Van do Mercado Livre substitui Topfun459, com texturas privadas e pintura fornecida. Outros mods preservados."
+      "totalBytes": 2505882045,
+      "publishedAt": "2026-12-09T03:47:36.676Z",
+      "notes": "Base ROTA com interior, heliponto e texturas. Modelos exclusivos sem alterar a praia ou as mansoes."
     }
   },
   "minimumGameBuild": 196,
