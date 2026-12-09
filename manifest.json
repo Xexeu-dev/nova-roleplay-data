@@ -4564,9 +4564,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 142,
-      "publicationId": "dc820a93-8d7a-4f28-bbfa-5a2844df1fd9",
-      "updatedAt": "2026-12-09T05:10:22.557Z",
+      "dataVersion": 143,
+      "publicationId": "fbcba64d-0d75-432f-98eb-c911f537e634",
+      "updatedAt": "2026-12-09T16:02:37.147Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16459,15 +16459,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "sizeBytes": 446,
-          "sha256": "4527f5696004676bea911ac8142cc5ed1e614a3df5db032451a04a1d93c11ef3",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v141-rota/4527f5696004676bea911ac8142cc5ed1e614a3df5db032451a04a1d93c11ef3-CUSTOM.ide"
+          "sizeBytes": 541,
+          "sha256": "90d82e8a887a29303fcfff44370b2ac4425f192c59170cf0af6668908ab3d53e",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v143-bope/90d82e8a887a29303fcfff44370b2ac4425f192c59170cf0af6668908ab3d53e-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 8548352,
-          "sha256": "72dde8596ff6a3898c31c0f5bc94ed28788c6a104eeefc1d4b31c41484714b8d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v142-rota-entry-fix/72dde8596ff6a3898c31c0f5bc94ed28788c6a104eeefc1d4b31c41484714b8d-custom.img"
+          "sizeBytes": 9656320,
+          "sha256": "402a14df5f02efbbf144528f8f556afa29861a3b1ac3d42d9916335c90fe980c",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v143-bope/402a14df5f02efbbf144528f8f556afa29861a3b1ac3d42d9916335c90fe980c-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -19708,9 +19708,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2505945533,
-      "publishedAt": "2026-12-09T05:10:22.557Z",
-      "notes": "Corrige crash de inicializacao e carregamento da ROTA. Modelos e colisoes validados em duas aberturas reais do jogo; mapa aprovado preservado."
+      "totalBytes": 2507053596,
+      "publishedAt": "2026-12-09T16:02:37.147Z",
+      "notes": "Base BOPE com paredes pretas e cinzas, piso de madeira e modelos validados no jogo. Apenas dois arquivos Windows; demais mapas e Data Android preservados."
     }
   },
   "minimumGameBuild": 196,
