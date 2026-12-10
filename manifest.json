@@ -4591,9 +4591,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 146,
-      "publicationId": "8d753b1b-36f1-481f-b558-3859ae20aa98",
-      "updatedAt": "2026-12-10T11:36:51.072Z",
+      "dataVersion": 147,
+      "publicationId": "ced3c72d-8331-46a8-a1c4-81c41d0d3fe7",
+      "updatedAt": "2026-12-10T14:23:14.518Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16480,15 +16480,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "sizeBytes": 541,
-          "sha256": "90d82e8a887a29303fcfff44370b2ac4425f192c59170cf0af6668908ab3d53e",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v143-bope/90d82e8a887a29303fcfff44370b2ac4425f192c59170cf0af6668908ab3d53e-CUSTOM.ide"
+          "sizeBytes": 787,
+          "sha256": "a75d21d01d1ea5e78419e92ffd654b28c83700df6265a6e84e8af65223a189cc",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/a75d21d01d1ea5e78419e92ffd654b28c83700df6265a6e84e8af65223a189cc-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 9656320,
-          "sha256": "402a14df5f02efbbf144528f8f556afa29861a3b1ac3d42d9916335c90fe980c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v143-bope/402a14df5f02efbbf144528f8f556afa29861a3b1ac3d42d9916335c90fe980c-custom.img"
+          "sizeBytes": 10530816,
+          "sha256": "f4dc2c77fb9a453c6edd01357ce213de7787f594188fddc5b08f92338f680a45",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/f4dc2c77fb9a453c6edd01357ce213de7787f594188fddc5b08f92338f680a45-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -17938,9 +17938,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v98-living-door/dbbfc3607a0bc9c3dd6a9ba36de2e56509ccd80a13fc781c82b0ea54d7f1de29-NOVA-Mansao.lua",
-          "sha256": "dbbfc3607a0bc9c3dd6a9ba36de2e56509ccd80a13fc781c82b0ea54d7f1de29",
-          "sizeBytes": 1431
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b-NOVA-Mansao.lua",
+          "sha256": "0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b",
+          "sizeBytes": 2038
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -19741,9 +19741,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2519714024,
-      "publishedAt": "2026-12-10T11:36:51.072Z",
-      "notes": "G63 6x6: velocidade180km/h, estabilidade traseira preservada; somente Savanna567."
+      "totalBytes": 2520589373,
+      "publishedAt": "2026-12-10T14:23:14.518Z",
+      "notes": "Mansao STYLE_k: modelos, texturas e colisao preservando as demais casas, mapas e veiculos."
     }
   },
   "minimumGameBuild": 196,
