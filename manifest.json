@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 72,
-  "updatedAt": "2026-12-10T11:33:49.523Z",
+  "dataVersion": 73,
+  "updatedAt": "2026-12-10T11:36:51.072Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -580,6 +580,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v72-g63-stability/NOVA-G63-stability-v72.zip",
       "sha256": "03d3b10db20117fe78c0f806d3deaa4cb8f7890589e75917862560203a041fbe",
       "sizeBytes": 30329,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 73,
+      "fromVersion": 72,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v73-g63-180/NOVA-G63-180-v73.zip",
+      "sha256": "dddfccfe14744721e637d4443e436d3b29794e41aa2fae517fc2a54f92dbc19a",
+      "sizeBytes": 30333,
       "deletes": []
     }
   ],
@@ -1595,12 +1604,12 @@
     {
       "path": "data/handling.cfg",
       "sizeBytes": 64348,
-      "sha256": "b3cff23637766bc875ae7f15a9060dc57c5312bb51bd5790d8385bf58708de39",
+      "sha256": "8423a9774714ec372df3762a5ae67c9cd1770dc31f0bf49e47d531e7d5b6304e",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v72-g63-stability/NOVA-G63-stability-v72.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v73-g63-180/NOVA-G63-180-v73.zip",
         "start": 47,
-        "sizeBytes": 15099,
-        "archiveSizeBytes": 30329,
+        "sizeBytes": 15101,
+        "archiveSizeBytes": 30333,
         "compression": 8
       }
     },
@@ -3521,12 +3530,12 @@
     {
       "path": "SAMP/handling.cfg",
       "sizeBytes": 64500,
-      "sha256": "381a18b8da08528887a2fcd0a09873d3756caf4220b2d62b5307f28b7f44be01",
+      "sha256": "39c343de51d980554542ef2701085a9bea9b6ba7b0f63d5196d4f10210f2b14e",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v72-g63-stability/NOVA-G63-stability-v72.zip",
-        "start": 15193,
-        "sizeBytes": 14988,
-        "archiveSizeBytes": 30329,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v73-g63-180/NOVA-G63-180-v73.zip",
+        "start": 15195,
+        "sizeBytes": 14990,
+        "archiveSizeBytes": 30333,
         "compression": 8
       }
     },
@@ -4582,9 +4591,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 145,
-      "publicationId": "93863d55-5eb4-4ca8-8f9b-3b960f2e87db",
-      "updatedAt": "2026-12-10T11:33:49.523Z",
+      "dataVersion": 146,
+      "publicationId": "8d753b1b-36f1-481f-b558-3859ae20aa98",
+      "updatedAt": "2026-12-10T11:36:51.072Z",
       "distributionMode": "official",
       "files": [
         {
@@ -18590,8 +18599,8 @@
         {
           "path": "data/handling.cfg",
           "sizeBytes": 64348,
-          "sha256": "b3cff23637766bc875ae7f15a9060dc57c5312bb51bd5790d8385bf58708de39",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v72-g63-stability/b3cff23637766bc875ae7f15a9060dc57c5312bb51bd5790d8385bf58708de39-handling.cfg"
+          "sha256": "8423a9774714ec372df3762a5ae67c9cd1770dc31f0bf49e47d531e7d5b6304e",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v73-g63-180/8423a9774714ec372df3762a5ae67c9cd1770dc31f0bf49e47d531e7d5b6304e-handling.cfg"
         }
       ],
       "deletes": [
@@ -19733,15 +19742,15 @@
       ],
       "mods": [],
       "totalBytes": 2519714024,
-      "publishedAt": "2026-12-10T11:33:49.523Z",
-      "notes": "G63 6x6: aderencia traseira e amortecimento revistos; somente Savanna567."
+      "publishedAt": "2026-12-10T11:36:51.072Z",
+      "notes": "G63 6x6: velocidade180km/h, estabilidade traseira preservada; somente Savanna567."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 70,
+    "version": 71,
     "models": [
       {
         "name": "admiral.dff",
@@ -22700,12 +22709,12 @@
       {
         "path": "data/handling.cfg",
         "sizeBytes": 64348,
-        "sha256": "b3cff23637766bc875ae7f15a9060dc57c5312bb51bd5790d8385bf58708de39",
+        "sha256": "8423a9774714ec372df3762a5ae67c9cd1770dc31f0bf49e47d531e7d5b6304e",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v72-g63-stability/NOVA-G63-stability-v72.zip",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v73-g63-180/NOVA-G63-180-v73.zip",
           "start": 47,
-          "sizeBytes": 15099,
-          "archiveSizeBytes": 30329,
+          "sizeBytes": 15101,
+          "archiveSizeBytes": 30333,
           "compression": 8
         }
       },
