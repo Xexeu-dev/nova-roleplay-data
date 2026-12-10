@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 73,
-  "updatedAt": "2026-12-10T11:36:51.072Z",
+  "updatedAt": "2026-12-10T18:16:34.971Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4591,9 +4591,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 147,
-      "publicationId": "ced3c72d-8331-46a8-a1c4-81c41d0d3fe7",
-      "updatedAt": "2026-12-10T14:23:14.518Z",
+      "dataVersion": 148,
+      "publicationId": "59bf904c-3537-4133-84af-4ffdf7edb0c0",
+      "updatedAt": "2026-12-10T18:16:34.971Z",
       "distributionMode": "official",
       "files": [
         {
@@ -7156,9 +7156,9 @@
         },
         {
           "path": "modloader.asi",
-          "sizeBytes": 699392,
-          "sha256": "257168cc0d34029653192aa891ac1020d74cd0dd2d02b87e6b3bd6db8f1d2422",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/257168cc0d34029653192aa891ac1020d74cd0dd2d02b87e6b3bd6db8f1d2422-modloader.asi"
+          "sha256": "64924c98bdd76b480db2a71a3cda7297620e78307f2cf3b9fe433d80807faa26",
+          "sizeBytes": 673280,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/64924c98bdd76b480db2a71a3cda7297620e78307f2cf3b9fe433d80807faa26-modloader.asi"
         },
         {
           "path": "modloader/.data/config.ini",
@@ -7180,63 +7180,63 @@
         },
         {
           "path": "modloader/.data/plugins/gta3/std.asi.dll",
-          "sizeBytes": 298496,
-          "sha256": "bba90e3277f3f493f3da72309383b9ac782ca0b4325805009f4a3ca11c2a0f3e",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/bba90e3277f3f493f3da72309383b9ac782ca0b4325805009f4a3ca11c2a0f3e-std.asi.dll"
+          "sha256": "f3217d82ac6f036ea6ad7d059cdd2e0b693210f44de55b62cd1c0285864d9c10",
+          "sizeBytes": 292864,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/f3217d82ac6f036ea6ad7d059cdd2e0b693210f44de55b62cd1c0285864d9c10-std.asi.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.bank.dll",
-          "sizeBytes": 293888,
-          "sha256": "abddfe1f653ed406107eb314072a117173ab821f9f233545e1ba11748c2fd315",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/abddfe1f653ed406107eb314072a117173ab821f9f233545e1ba11748c2fd315-std.bank.dll"
+          "sha256": "cace891a95b87e4a0fb5c886acc69c992cc64fbed495140bf839e4e4655922b1",
+          "sizeBytes": 269312,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/cace891a95b87e4a0fb5c886acc69c992cc64fbed495140bf839e4e4655922b1-std.bank.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.data.dll",
-          "sizeBytes": 3527680,
-          "sha256": "5eabc8cc52967293f061175d40a7537babae8a7e753ccbd6b15ba11ec646fe88",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/5eabc8cc52967293f061175d40a7537babae8a7e753ccbd6b15ba11ec646fe88-std.data.dll"
+          "sha256": "8f11cf187ee86e82b6de233ef29feb1d13e3049ce8960e7a2f7549c51774ba13",
+          "sizeBytes": 3436544,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/8f11cf187ee86e82b6de233ef29feb1d13e3049ce8960e7a2f7549c51774ba13-std.data.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.fx.dll",
-          "sizeBytes": 399872,
-          "sha256": "3f34e574296d230d5da38a10f3f8983754d4d5ba2ea1606548a4b84675a76385",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/3f34e574296d230d5da38a10f3f8983754d4d5ba2ea1606548a4b84675a76385-std.fx.dll"
+          "sha256": "49a178cf6250c7f3aced363438000f1db9d8a5787b55225896965bcb6c618f75",
+          "sizeBytes": 353280,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/49a178cf6250c7f3aced363438000f1db9d8a5787b55225896965bcb6c618f75-std.fx.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.movies.dll",
-          "sizeBytes": 174080,
-          "sha256": "6b146fba86c8210637e66259b3e3a8a1de59df724239c24ef366b24804403ba9",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/6b146fba86c8210637e66259b3e3a8a1de59df724239c24ef366b24804403ba9-std.movies.dll"
+          "sha256": "92269636092b8af2c61dbdd9907f9e704745203f5c8b966fd3f2a141e5045e62",
+          "sizeBytes": 157696,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/92269636092b8af2c61dbdd9907f9e704745203f5c8b966fd3f2a141e5045e62-std.movies.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.scm.dll",
-          "sizeBytes": 174080,
-          "sha256": "4e1004c96af35c089a2e6df40ef903d7d28c813ba90535876f41a525d95d6cd1",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/4e1004c96af35c089a2e6df40ef903d7d28c813ba90535876f41a525d95d6cd1-std.scm.dll"
+          "sha256": "a24381e1c782f45f69e4bf53811cea22a0b021fe049a72ba106d0396fe4be1c9",
+          "sizeBytes": 155648,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/a24381e1c782f45f69e4bf53811cea22a0b021fe049a72ba106d0396fe4be1c9-std.scm.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.sprites.dll",
-          "sizeBytes": 482304,
-          "sha256": "4bc1043b00b086f1a785fd780e755cf48ca5d10bce89af342f1d3202cbd5f9b5",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/4bc1043b00b086f1a785fd780e755cf48ca5d10bce89af342f1d3202cbd5f9b5-std.sprites.dll"
+          "sha256": "dc4b337e01792abe63eda4c3a893dc38a83ab304f2730b98353e944557277893",
+          "sizeBytes": 452096,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/dc4b337e01792abe63eda4c3a893dc38a83ab304f2730b98353e944557277893-std.sprites.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.stream.dll",
-          "sizeBytes": 591360,
-          "sha256": "24783781ba191c8671a42e95a8f4428f07e40cc9117db7bc8f84c8224fc2c2a5",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/24783781ba191c8671a42e95a8f4428f07e40cc9117db7bc8f84c8224fc2c2a5-std.stream.dll"
+          "sha256": "b65afd93c4be2a3d6f4b996a1479a8107cff430938adf0e42336521b395ad196",
+          "sizeBytes": 539136,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/b65afd93c4be2a3d6f4b996a1479a8107cff430938adf0e42336521b395ad196-std.stream.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.text.dll",
-          "sizeBytes": 206336,
-          "sha256": "9dee51b660e5fa8b47910e0b69ef597cb7a96ba10b1a2d33c643760502f9f866",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/9dee51b660e5fa8b47910e0b69ef597cb7a96ba10b1a2d33c643760502f9f866-std.text.dll"
+          "sha256": "b44987532eebb4f99e65ba4e5c776ee46a33c80ff8611902dbb7e4ecb5dc6cb8",
+          "sizeBytes": 187904,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/b44987532eebb4f99e65ba4e5c776ee46a33c80ff8611902dbb7e4ecb5dc6cb8-std.text.dll"
         },
         {
           "path": "modloader/.data/plugins/gta3/std.tracks.dll",
-          "sizeBytes": 212992,
-          "sha256": "a220569ec2ab4ce9aebbb4203e3cd9a17691ab27d58bbf493b3fdd7294376acd",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/a220569ec2ab4ce9aebbb4203e3cd9a17691ab27d58bbf493b3fdd7294376acd-std.tracks.dll"
+          "sha256": "5d9080075b77d872146318573f97f1de757b32a54aa02600cb33e89c7ba5a052",
+          "sizeBytes": 190464,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v148-runtime-compatibility/5d9080075b77d872146318573f97f1de757b32a54aa02600cb33e89c7ba5a052-std.tracks.dll"
         },
         {
           "path": "modloader/.data/plugins/plugins.ini",
@@ -19741,9 +19741,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2520589373,
-      "publishedAt": "2026-12-10T14:23:14.518Z",
-      "notes": "Mansao STYLE_k: modelos, texturas e colisao preservando as demais casas, mapas e veiculos."
+      "totalBytes": 2520237117,
+      "publishedAt": "2026-12-10T18:16:34.971Z",
+      "notes": "Compatibilidade da Data personalizada: Mod Loader0.3.10; correcao de DLLs do Windows e inicializacao. Cenario, efeitos e modelos preservados."
     }
   },
   "minimumGameBuild": 196,
