@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 151,
-      "publicationId": "0f80209a-2df9-4994-86d7-202de78ecf7d",
-      "updatedAt": "2026-12-11T04:35:51.575Z",
+      "dataVersion": 152,
+      "publicationId": "22a54304-1a90-484c-a9ef-bc8338002d8f",
+      "updatedAt": "2026-12-11T07:29:34.730Z",
       "distributionMode": "official",
       "files": [
         {
@@ -17977,9 +17977,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b-NOVA-Mansao.lua",
-          "sha256": "0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b",
-          "sizeBytes": 2038
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v152-exercito-custom/d871f38fb74f3afcd6ceacaa85b056e04e0908596cbe975221aece2c9c564d9d-NOVA-Mansao.lua",
+          "sha256": "d871f38fb74f3afcd6ceacaa85b056e04e0908596cbe975221aece2c9c564d9d",
+          "sizeBytes": 2937
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20122,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2721511717,
-      "publishedAt": "2026-12-11T04:35:51.575Z",
-      "notes": "Base do Exercito: modelos, texturas, colisao e terreno, preservando mapas e demais mods."
+      "totalBytes": 2721512616,
+      "publishedAt": "2026-12-11T07:29:34.730Z",
+      "notes": "Corrige liberacao da base do Exercito em Data personalizada, mantendo modelos e arquivos pessoais."
     }
   },
   "minimumGameBuild": 196,
