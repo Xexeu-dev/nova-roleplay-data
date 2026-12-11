@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 152,
-      "publicationId": "22a54304-1a90-484c-a9ef-bc8338002d8f",
-      "updatedAt": "2026-12-11T07:29:34.730Z",
+      "dataVersion": 153,
+      "publicationId": "2d2816c3-a847-4e69-9461-ae2d26009b68",
+      "updatedAt": "2026-12-11T08:06:29.750Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16393,9 +16393,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 35788,
-          "sha256": "d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v136-notices-dec06/d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4-NOVA-Phone.lua"
+          "sizeBytes": 36685,
+          "sha256": "2366c7b94d49d7774ef180644cc6e911805f873f5db5099079f1e159b48d7027",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/2366c7b94d49d7774ef180644cc6e911805f873f5db5099079f1e159b48d7027-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -17347,9 +17347,9 @@
         },
         {
           "path": "MoonLoader/NOVA-AudioRecovery.lua",
-          "sha256": "97ebde654fbf973bcbda7358857c4e05f9b3e79349f7ab0a0e7593c6fc25b44f",
-          "sizeBytes": 3048,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v61-audio-recovery/97ebde654fbf973bcbda7358857c4e05f9b3e79349f7ab0a0e7593c6fc25b44f-NOVA-AudioRecovery.lua"
+          "sha256": "3b6b160f0b94bffda0cec86281355026ba86c0f5ecefd0bb86f5136cb30607e8",
+          "sizeBytes": 3247,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/3b6b160f0b94bffda0cec86281355026ba86c0f5ecefd0bb86f5136cb30607e8-NOVA-AudioRecovery.lua"
         },
         {
           "path": "MoonLoader/NOVA-VehicleAudio.lua",
@@ -17791,9 +17791,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Hud.lua",
-          "sha256": "3126510f8b975819e677404cb3ffd373ff9339d95b39f322cad6b3140764f69c",
-          "sizeBytes": 8858,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/3126510f8b975819e677404cb3ffd373ff9339d95b39f322cad6b3140764f69c-NOVA-Hud.lua"
+          "sha256": "a42c2bdbb9f2feb59184b22a9012090921c1d0d8c648ee98fa561296f9ef77f5",
+          "sizeBytes": 9035,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/a42c2bdbb9f2feb59184b22a9012090921c1d0d8c648ee98fa561296f9ef77f5-NOVA-Hud.lua"
         },
         {
           "path": "MoonLoader/resource/nova-hud/nova-n.png",
@@ -17989,9 +17989,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Navigation.lua",
-          "sha256": "a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5",
-          "sizeBytes": 11386,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5-NOVA-Navigation.lua"
+          "sha256": "85834c9c42db90c6834edaf416c6c1ecaf6b9b83c4623daef0e7d7e8caf5e835",
+          "sizeBytes": 11563,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/85834c9c42db90c6834edaf416c6c1ecaf6b9b83c4623daef0e7d7e8caf5e835-NOVA-Navigation.lua"
         },
         {
           "path": "MoonLoader/lib/NOVA-Workshop.lua",
@@ -20122,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2721512616,
-      "publishedAt": "2026-12-11T07:29:34.730Z",
-      "notes": "Corrige liberacao da base do Exercito em Data personalizada, mantendo modelos e arquivos pessoais."
+      "totalBytes": 2721514066,
+      "publishedAt": "2026-12-11T08:06:29.752Z",
+      "notes": "Corrige captura de teclado pela HUD, recuperacao de controles, encerramento de tarefas do telefone e repeticao da recuperacao de audio. Preserva modelos e mapas."
     }
   },
   "minimumGameBuild": 196,
