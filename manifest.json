@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 76,
-  "updatedAt": "2026-12-11T12:21:38.950Z",
+  "updatedAt": "2026-12-11T14:15:19.835Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 156,
-      "publicationId": "4c97cf00-8b15-48ad-a726-09d40c5ed3a7",
-      "updatedAt": "2026-12-11T12:21:38.950Z",
+      "dataVersion": 157,
+      "publicationId": "6ce11059-f4b9-46da-9269-f0eccbee4005",
+      "updatedAt": "2026-12-11T14:15:19.835Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16525,9 +16525,9 @@
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 31739904,
-          "sha256": "e12a0a65cfb44b90ab8d4583a4bdeb56ef1b50270decdce41fec387d609ce905",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v155-exercito-simbolos-tetos/e12a0a65cfb44b90ab8d4583a4bdeb56ef1b50270decdce41fec387d609ce905-custom.img"
+          "sizeBytes": 31694848,
+          "sha256": "75c9de7d9e937cfa5f8f1c52567fae14cc260c9467802ffb8317764e5aa1eafa",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v157-exercito-materiais/75c9de7d9e937cfa5f8f1c52567fae14cc260c9467802ffb8317764e5aa1eafa-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -20122,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2725739972,
-      "publishedAt": "2026-12-11T12:21:38.950Z",
-      "notes": "Precarrega os modelos da base assincronamente e confirma carregamento antes de ativar os objetos no servidor."
+      "totalBytes": 2725694916,
+      "publishedAt": "2026-12-11T14:15:19.835Z",
+      "notes": "Base do Exercito: corrige tabelas de materiais nos 29 modelos. Preserva a geometria, texturas, colisoes e alteracoes do mapeamento."
     }
   },
   "minimumGameBuild": 196,
