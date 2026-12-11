@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 150,
-      "publicationId": "00d0e442-56a3-4b2d-83fd-dc1cd55de830",
-      "updatedAt": "2026-12-11T01:30:27.852793+00:00",
+      "dataVersion": 151,
+      "publicationId": "0f80209a-2df9-4994-86d7-202de78ecf7d",
+      "updatedAt": "2026-12-11T04:35:51.575Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16519,15 +16519,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "sizeBytes": 787,
-          "sha256": "a75d21d01d1ea5e78419e92ffd654b28c83700df6265a6e84e8af65223a189cc",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/a75d21d01d1ea5e78419e92ffd654b28c83700df6265a6e84e8af65223a189cc-CUSTOM.ide"
+          "sizeBytes": 2124,
+          "sha256": "79908b4cc580a88329e16f5e45a321c7d29daccb2164977f6ffd3421b98f5313",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v151-exercito/79908b4cc580a88329e16f5e45a321c7d29daccb2164977f6ffd3421b98f5313-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 10530816,
-          "sha256": "f4dc2c77fb9a453c6edd01357ce213de7787f594188fddc5b08f92338f680a45",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/f4dc2c77fb9a453c6edd01357ce213de7787f594188fddc5b08f92338f680a45-custom.img"
+          "sizeBytes": 27514880,
+          "sha256": "8dcf6bc3d9c025f5802deb29ec72322896c7a9c52ec27a8d78b7e53cfd7443f8",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v151-exercito/8dcf6bc3d9c025f5802deb29ec72322896c7a9c52ec27a8d78b7e53cfd7443f8-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -18976,6 +18976,12 @@
           "sizeBytes": 866688,
           "sha256": "350e6b1b9c5b2881b4f651c7447b7ad79447e1d71e31fe12efe763775a5a8497",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v150-skins/350e6b1b9c5b2881b4f651c7447b7ad79447e1d71e31fe12efe763775a5a8497-bmyap.txd"
+        },
+        {
+          "path": "MoonLoader/NOVA-Exercito.lua",
+          "sizeBytes": 511,
+          "sha256": "b5109920026199f0262684e424f2723f71e9c9a998355dc1a339d111ab349456",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v151-exercito/b5109920026199f0262684e424f2723f71e9c9a998355dc1a339d111ab349456-NOVA-Exercito.lua"
         }
       ],
       "deletes": [
@@ -20116,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2704525805,
-      "publishedAt": "2026-12-11T01:30:27.852793+00:00",
-      "notes": "Kingpin e Gordao Nike nas lojas masculinas; carros, outras skins e runtime PC149 preservados."
+      "totalBytes": 2721511717,
+      "publishedAt": "2026-12-11T04:35:51.575Z",
+      "notes": "Base do Exercito: modelos, texturas, colisao e terreno, preservando mapas e demais mods."
     }
   },
   "minimumGameBuild": 196,
