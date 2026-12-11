@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 76,
-  "updatedAt": "2026-12-11T09:26:30.337Z",
+  "updatedAt": "2026-12-11T12:21:38.950Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 155,
-      "publicationId": "1c254b21-bca4-4751-adcf-ea92de679af7",
-      "updatedAt": "2026-12-11T09:26:30.337Z",
+      "dataVersion": 156,
+      "publicationId": "4c97cf00-8b15-48ad-a726-09d40c5ed3a7",
+      "updatedAt": "2026-12-11T12:21:38.950Z",
       "distributionMode": "official",
       "files": [
         {
@@ -17977,9 +17977,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v152-exercito-custom/d871f38fb74f3afcd6ceacaa85b056e04e0908596cbe975221aece2c9c564d9d-NOVA-Mansao.lua",
-          "sha256": "d871f38fb74f3afcd6ceacaa85b056e04e0908596cbe975221aece2c9c564d9d",
-          "sizeBytes": 2937
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v156-exercito-preload/5acd11acc24b4c03b961fcd4781c2149e17becc8e05aad25a42a613f0f44b048-NOVA-Mansao.lua",
+          "sha256": "5acd11acc24b4c03b961fcd4781c2149e17becc8e05aad25a42a613f0f44b048",
+          "sizeBytes": 3652
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20122,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2725739257,
-      "publishedAt": "2026-12-11T09:26:30.337Z",
-      "notes": "Base do Exercito: bandeira oficial do Brasil, brasao oficial e tetos visiveis por baixo. Posicoes e remocoes preservadas."
+      "totalBytes": 2725739972,
+      "publishedAt": "2026-12-11T12:21:38.950Z",
+      "notes": "Precarrega os modelos da base assincronamente e confirma carregamento antes de ativar os objetos no servidor."
     }
   },
   "minimumGameBuild": 196,
