@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 76,
-  "updatedAt": "2026-12-11T14:53:09.509Z",
+  "updatedAt": "2026-12-11T23:44:58.453Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 159,
-      "publicationId": "2978e0fd-8e14-468d-a705-8258275132e0",
-      "updatedAt": "2026-12-11T14:53:09.509Z",
+      "dataVersion": 160,
+      "publicationId": "198b89a9-dad8-42e9-a5b9-cb134569fbb8",
+      "updatedAt": "2026-12-11T23:44:58.453Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16519,15 +16519,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "sizeBytes": 2124,
-          "sha256": "79908b4cc580a88329e16f5e45a321c7d29daccb2164977f6ffd3421b98f5313",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v151-exercito/79908b4cc580a88329e16f5e45a321c7d29daccb2164977f6ffd3421b98f5313-CUSTOM.ide"
+          "sizeBytes": 2144,
+          "sha256": "cd29457f3f7e48a40f77ad2c6d8eae90d987af7920ff6862e9326662c6a5fa58",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v160-base-lkboss/cd29457f3f7e48a40f77ad2c6d8eae90d987af7920ff6862e9326662c6a5fa58-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 31694848,
-          "sha256": "75c9de7d9e937cfa5f8f1c52567fae14cc260c9467802ffb8317764e5aa1eafa",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v157-exercito-materiais/75c9de7d9e937cfa5f8f1c52567fae14cc260c9467802ffb8317764e5aa1eafa-custom.img"
+          "sizeBytes": 33826816,
+          "sha256": "83a0149f43ff1820ca85d2a6f08b56b17a7a64633945a03783529c4fd0341c41",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v160-base-lkboss/83a0149f43ff1820ca85d2a6f08b56b17a7a64633945a03783529c4fd0341c41-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -17977,9 +17977,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b-NOVA-Mansao.lua",
-          "sha256": "0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b",
-          "sizeBytes": 2038
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v160-base-lkboss/37b3326c922b5e672cee856f40f29411f23f9c67acd2742220d89f36cbef6e34-NOVA-Mansao.lua",
+          "sha256": "37b3326c922b5e672cee856f40f29411f23f9c67acd2742220d89f36cbef6e34",
+          "sizeBytes": 3391
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20117,9 +20117,9 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2725691341,
-      "publishedAt": "2026-12-11T14:53:09.509Z",
-      "notes": "Restaura scripts do MoonLoader da v90 e encerra a pre-carga da base do Exercito desativada."
+      "totalBytes": 2727824682,
+      "publishedAt": "2026-12-11T23:44:58.453Z",
+      "notes": "Base Aerea Militar LKboss: modelos, colisoes, interior e placas do mapeamento atual."
     }
   },
   "minimumGameBuild": 196,
