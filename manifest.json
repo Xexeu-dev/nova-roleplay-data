@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 76,
-  "updatedAt": "2026-12-11T02:04:33.696862+00:00",
+  "updatedAt": "2026-12-11T09:26:30.337Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 154,
-      "publicationId": "a9dd97ad-a748-410c-b726-0d7c434bfc02",
-      "updatedAt": "2026-12-11T08:49:59.620Z",
+      "dataVersion": 155,
+      "publicationId": "1c254b21-bca4-4751-adcf-ea92de679af7",
+      "updatedAt": "2026-12-11T09:26:30.337Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16525,9 +16525,9 @@
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 27514880,
-          "sha256": "8dcf6bc3d9c025f5802deb29ec72322896c7a9c52ec27a8d78b7e53cfd7443f8",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v151-exercito/8dcf6bc3d9c025f5802deb29ec72322896c7a9c52ec27a8d78b7e53cfd7443f8-custom.img"
+          "sizeBytes": 31739904,
+          "sha256": "e12a0a65cfb44b90ab8d4583a4bdeb56ef1b50270decdce41fec387d609ce905",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v155-exercito-simbolos-tetos/e12a0a65cfb44b90ab8d4583a4bdeb56ef1b50270decdce41fec387d609ce905-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -20122,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2721514233,
-      "publishedAt": "2026-12-11T08:49:59.781Z",
-      "notes": "Corrige espera pela colisao no teleporte para modelos customizados. Validado no GTA local com a base do Exercito."
+      "totalBytes": 2725739257,
+      "publishedAt": "2026-12-11T09:26:30.337Z",
+      "notes": "Base do Exercito: bandeira oficial do Brasil, brasao oficial e tetos visiveis por baixo. Posicoes e remocoes preservadas."
     }
   },
   "minimumGameBuild": 196,
