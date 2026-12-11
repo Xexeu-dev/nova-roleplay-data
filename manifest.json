@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 153,
-      "publicationId": "2d2816c3-a847-4e69-9461-ae2d26009b68",
-      "updatedAt": "2026-12-11T08:06:29.750Z",
+      "dataVersion": 154,
+      "publicationId": "a9dd97ad-a748-410c-b726-0d7c434bfc02",
+      "updatedAt": "2026-12-11T08:49:59.620Z",
       "distributionMode": "official",
       "files": [
         {
@@ -18115,9 +18115,9 @@
         },
         {
           "path": "MoonLoader/NOVA-FloorReady.lua",
-          "sha256": "26faefb5848549944d5e0117bb4a9bd17b45f9fcfd78415bed19c6f71efbfafd",
-          "sizeBytes": 2039,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/26faefb5848549944d5e0117bb4a9bd17b45f9fcfd78415bed19c6f71efbfafd-NOVA-FloorReady.lua"
+          "sha256": "7d06a943be2d6aebaad461a7ee17240dc0b765d745e9d99546f0dd696a4dd53f",
+          "sizeBytes": 2206,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v154-floor-confirmation/7d06a943be2d6aebaad461a7ee17240dc0b765d745e9d99546f0dd696a4dd53f-NOVA-FloorReady.lua"
         },
         {
           "path": "MoonLoader/zz-NOVA-ProtocolPrivacy.lua",
@@ -20122,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2721514066,
-      "publishedAt": "2026-12-11T08:06:29.752Z",
-      "notes": "Corrige captura de teclado pela HUD, recuperacao de controles, encerramento de tarefas do telefone e repeticao da recuperacao de audio. Preserva modelos e mapas."
+      "totalBytes": 2721514233,
+      "publishedAt": "2026-12-11T08:49:59.781Z",
+      "notes": "Corrige espera pela colisao no teleporte para modelos customizados. Validado no GTA local com a base do Exercito."
     }
   },
   "minimumGameBuild": 196,
