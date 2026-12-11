@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 76,
-  "updatedAt": "2026-12-11T14:28:45.954Z",
+  "updatedAt": "2026-12-11T14:53:09.509Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 158,
-      "publicationId": "89c80da7-290e-40de-8465-55b4bb5fded1",
-      "updatedAt": "2026-12-11T14:28:45.954Z",
+      "dataVersion": 159,
+      "publicationId": "2978e0fd-8e14-468d-a705-8258275132e0",
+      "updatedAt": "2026-12-11T14:53:09.509Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16393,9 +16393,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 36685,
-          "sha256": "2366c7b94d49d7774ef180644cc6e911805f873f5db5099079f1e159b48d7027",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/2366c7b94d49d7774ef180644cc6e911805f873f5db5099079f1e159b48d7027-NOVA-Phone.lua"
+          "sizeBytes": 35788,
+          "sha256": "d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v136-notices-dec06/d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -17347,9 +17347,9 @@
         },
         {
           "path": "MoonLoader/NOVA-AudioRecovery.lua",
-          "sha256": "3b6b160f0b94bffda0cec86281355026ba86c0f5ecefd0bb86f5136cb30607e8",
-          "sizeBytes": 3247,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/3b6b160f0b94bffda0cec86281355026ba86c0f5ecefd0bb86f5136cb30607e8-NOVA-AudioRecovery.lua"
+          "sha256": "97ebde654fbf973bcbda7358857c4e05f9b3e79349f7ab0a0e7593c6fc25b44f",
+          "sizeBytes": 3048,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v61-audio-recovery/97ebde654fbf973bcbda7358857c4e05f9b3e79349f7ab0a0e7593c6fc25b44f-NOVA-AudioRecovery.lua"
         },
         {
           "path": "MoonLoader/NOVA-VehicleAudio.lua",
@@ -17791,9 +17791,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Hud.lua",
-          "sha256": "a42c2bdbb9f2feb59184b22a9012090921c1d0d8c648ee98fa561296f9ef77f5",
-          "sizeBytes": 9035,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/a42c2bdbb9f2feb59184b22a9012090921c1d0d8c648ee98fa561296f9ef77f5-NOVA-Hud.lua"
+          "sha256": "3126510f8b975819e677404cb3ffd373ff9339d95b39f322cad6b3140764f69c",
+          "sizeBytes": 8858,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v128-liveon/3126510f8b975819e677404cb3ffd373ff9339d95b39f322cad6b3140764f69c-NOVA-Hud.lua"
         },
         {
           "path": "MoonLoader/resource/nova-hud/nova-n.png",
@@ -17977,9 +17977,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v158-exercito-carregamento/51101e6304ed55abc6e55a9845f684ec580bd2f6e0faa88f996a8a5961c8cc71-NOVA-Mansao.lua",
-          "sha256": "51101e6304ed55abc6e55a9845f684ec580bd2f6e0faa88f996a8a5961c8cc71",
-          "sizeBytes": 4304
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v147-style-mansion/0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b-NOVA-Mansao.lua",
+          "sha256": "0c60986313c80af739726b89ad8e1cd26fffba5abb5eea6bbe0b9c6bfc09552b",
+          "sizeBytes": 2038
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -17989,9 +17989,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Navigation.lua",
-          "sha256": "85834c9c42db90c6834edaf416c6c1ecaf6b9b83c4623daef0e7d7e8caf5e835",
-          "sizeBytes": 11563,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v153-input-lifecycle/85834c9c42db90c6834edaf416c6c1ecaf6b9b83c4623daef0e7d7e8caf5e835-NOVA-Navigation.lua"
+          "sha256": "a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5",
+          "sizeBytes": 11386,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5-NOVA-Navigation.lua"
         },
         {
           "path": "MoonLoader/lib/NOVA-Workshop.lua",
@@ -18976,12 +18976,6 @@
           "sizeBytes": 866688,
           "sha256": "350e6b1b9c5b2881b4f651c7447b7ad79447e1d71e31fe12efe763775a5a8497",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v150-skins/350e6b1b9c5b2881b4f651c7447b7ad79447e1d71e31fe12efe763775a5a8497-bmyap.txd"
-        },
-        {
-          "path": "MoonLoader/NOVA-Exercito.lua",
-          "sizeBytes": 511,
-          "sha256": "b5109920026199f0262684e424f2723f71e9c9a998355dc1a339d111ab349456",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v151-exercito/b5109920026199f0262684e424f2723f71e9c9a998355dc1a339d111ab349456-NOVA-Exercito.lua"
         }
       ],
       "deletes": [
@@ -20119,12 +20113,13 @@
         "modloader/NOVA-PLACAS/yankee.dff",
         "modloader/NOVA-PLACAS/yankee.txd",
         "modloader/NOVA-PLACAS/topfun.dff",
-        "modloader/NOVA-PLACAS/topfun.txd"
+        "modloader/NOVA-PLACAS/topfun.txd",
+        "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2725695568,
-      "publishedAt": "2026-12-11T14:28:45.954Z",
-      "notes": "Carregamento da base: limita a pre-carga e encerra consultas de modelos apos a ativacao; preserva todas as construcoes e colisoes."
+      "totalBytes": 2725691341,
+      "publishedAt": "2026-12-11T14:53:09.509Z",
+      "notes": "Restaura scripts do MoonLoader da v90 e encerra a pre-carga da base do Exercito desativada."
     }
   },
   "minimumGameBuild": 196,
