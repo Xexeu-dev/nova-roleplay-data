@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 76,
-  "updatedAt": "2026-12-11T14:15:19.835Z",
+  "updatedAt": "2026-12-11T14:28:45.954Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4630,9 +4630,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 157,
-      "publicationId": "6ce11059-f4b9-46da-9269-f0eccbee4005",
-      "updatedAt": "2026-12-11T14:15:19.835Z",
+      "dataVersion": 158,
+      "publicationId": "89c80da7-290e-40de-8465-55b4bb5fded1",
+      "updatedAt": "2026-12-11T14:28:45.954Z",
       "distributionMode": "official",
       "files": [
         {
@@ -17977,9 +17977,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v156-exercito-preload/5acd11acc24b4c03b961fcd4781c2149e17becc8e05aad25a42a613f0f44b048-NOVA-Mansao.lua",
-          "sha256": "5acd11acc24b4c03b961fcd4781c2149e17becc8e05aad25a42a613f0f44b048",
-          "sizeBytes": 3652
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v158-exercito-carregamento/51101e6304ed55abc6e55a9845f684ec580bd2f6e0faa88f996a8a5961c8cc71-NOVA-Mansao.lua",
+          "sha256": "51101e6304ed55abc6e55a9845f684ec580bd2f6e0faa88f996a8a5961c8cc71",
+          "sizeBytes": 4304
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20122,9 +20122,9 @@
         "modloader/NOVA-PLACAS/topfun.txd"
       ],
       "mods": [],
-      "totalBytes": 2725694916,
-      "publishedAt": "2026-12-11T14:15:19.835Z",
-      "notes": "Base do Exercito: corrige tabelas de materiais nos 29 modelos. Preserva a geometria, texturas, colisoes e alteracoes do mapeamento."
+      "totalBytes": 2725695568,
+      "publishedAt": "2026-12-11T14:28:45.954Z",
+      "notes": "Carregamento da base: limita a pre-carga e encerra consultas de modelos apos a ativacao; preserva todas as construcoes e colisoes."
     }
   },
   "minimumGameBuild": 196,
