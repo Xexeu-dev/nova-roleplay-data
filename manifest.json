@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 75,
-  "updatedAt": "2026-12-11T01:30:27.852793+00:00",
+  "dataVersion": 76,
+  "updatedAt": "2026-12-11T02:04:33.696862+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -607,6 +607,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-DATA-v75-skins.zip",
       "sha256": "1b3cfa3a404466455a015869c8580064177cfbacf5edb21be27cc608f96735a9",
       "sizeBytes": 701328396,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 76,
+      "fromVersion": 75,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v76-samp-textures/NOVA-DATA-v76-textures.zip",
+      "sha256": "873d2eecb445e146c6dffd6dfc708ac3332d26dff3400d9b6725fbcf98bf1650",
+      "sizeBytes": 19788230,
       "deletes": []
     }
   ],
@@ -4188,13 +4197,13 @@
     },
     {
       "path": "texdb/samp/samp.etc.dat",
-      "sizeBytes": 33528152,
-      "sha256": "8f6e85dff73223b4baac035ae5eb2cc8f18dde679a47984967dd287c4389180f",
+      "sizeBytes": 36064888,
+      "sha256": "d8222e87569503332f68e51fb1bf563f86b019e9ab1702e84b669f36e7713848",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v1/nova-data-base-v1.zip",
-        "start": 326029161,
-        "sizeBytes": 9392254,
-        "archiveSizeBytes": 361532214,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v76-samp-textures/NOVA-DATA-v76-textures.zip",
+        "start": 53,
+        "sizeBytes": 9973808,
+        "archiveSizeBytes": 19788230,
         "compression": 8
       }
     },
@@ -4213,12 +4222,12 @@
     {
       "path": "texdb/samp/samp.etc.toc",
       "sizeBytes": 6176,
-      "sha256": "525465ab96474a9fad6ff1d16ce45b27b6b1ebfcc6d2df6ba7f04a4dafae623a",
+      "sha256": "7af5c94060971a303802e255a24cfbef529c9f3f1a2bc7799d86a5f11e96f1ba",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v1/nova-data-base-v1.zip",
-        "start": 335425229,
-        "sizeBytes": 3346,
-        "archiveSizeBytes": 361532214,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v76-samp-textures/NOVA-DATA-v76-textures.zip",
+        "start": 9973914,
+        "sizeBytes": 3425,
+        "archiveSizeBytes": 19788230,
         "compression": 8
       }
     },
@@ -4272,13 +4281,13 @@
     },
     {
       "path": "texdb/samp/samp.unc.dat",
-      "sizeBytes": 33150952,
-      "sha256": "d4a39c9aba926e50475a37d7a56b1eea911891830e0b9b32eeaa4df91888d795",
+      "sizeBytes": 35687688,
+      "sha256": "57fd0a83b7bc4a2cdcfd342e8fd61ff6eb230e8035138094f9abfaad9b531d37",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v1/nova-data-base-v1.zip",
-        "start": 343152482,
-        "sizeBytes": 9235714,
-        "archiveSizeBytes": 361532214,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v76-samp-textures/NOVA-DATA-v76-textures.zip",
+        "start": 9977392,
+        "sizeBytes": 9807079,
+        "archiveSizeBytes": 19788230,
         "compression": 8
       }
     },
@@ -4297,12 +4306,12 @@
     {
       "path": "texdb/samp/samp.unc.toc",
       "sizeBytes": 6156,
-      "sha256": "f289177c396ea79f114a4d011f349728e1e853fcb93714871aad70c717c9a3c4",
+      "sha256": "0a8efea1f0a49984d5f4528b55fbcd1af0c888c5fc4a9132056a85720ca752a3",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v1/nova-data-base-v1.zip",
-        "start": 352392183,
-        "sizeBytes": 3325,
-        "archiveSizeBytes": 361532214,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v76-samp-textures/NOVA-DATA-v76-textures.zip",
+        "start": 19784524,
+        "sizeBytes": 3408,
+        "archiveSizeBytes": 19788230,
         "compression": 8
       }
     },
