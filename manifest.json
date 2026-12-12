@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 78,
-  "updatedAt": "2026-12-12T10:51:22.486941+00:00",
+  "dataVersion": 79,
+  "updatedAt": "2026-12-12T13:17:54.454620+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 162,
-      "publicationId": "4b5b81d8-5df7-4419-a941-4dc917fb2a83",
-      "updatedAt": "2026-12-12T10:51:22.486941+00:00",
+      "dataVersion": 163,
+      "publicationId": "f6b034d2-5954-4a6b-9a23-b9b87e277b92",
+      "updatedAt": "2026-12-12T13:17:54.454620+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -16615,9 +16615,9 @@
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 53571584,
-          "sha256": "7547484e1b01891bb5fc6eaa752b0f4c42bf1d724a3af33a488811117c0bbc91",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v162-alcatraz/7547484e1b01891bb5fc6eaa752b0f4c42bf1d724a3af33a488811117c0bbc91-custom.img"
+          "sizeBytes": 54427648,
+          "sha256": "a9ca137a6ec7ba96e114a0dd76cbe238f1bf86c391496b86530c1a1944bf3d8d",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v163-alcatraz/a9ca137a6ec7ba96e114a0dd76cbe238f1bf86c391496b86530c1a1944bf3d8d-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -20308,11 +20308,11 @@
       "notes": "Alcatraz com interior, fabrica de placas, escada de resgate e colisoes."
     }
   },
-  "minimumGameBuild": 196,
+  "minimumGameBuild": 302,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 75,
+    "version": 76,
     "models": [
       {
         "name": "admiral.dff",
@@ -23460,25 +23460,25 @@
       },
       {
         "name": "eb26_enfermaria.dff",
-        "sizeBytes": 2602744,
-        "sha256": "65e3a9c983c5dae14f8e7230898bc4c809caf374bd39fb276b6402d41a308329",
+        "sizeBytes": 3252564,
+        "sha256": "65db95873502d24eaff6fa7585e05bc3ef67a6153a2e4d1854e9cd0726d490da",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-          "start": 163205510,
-          "sizeBytes": 571233,
-          "archiveSizeBytes": 167005902,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-col-v79/NOVA-ALCATRAZ-COL-v79.zip",
+          "start": 56,
+          "sizeBytes": 805942,
+          "archiveSizeBytes": 1053934,
           "compression": 8
         }
       },
       {
         "name": "eb26_refeitorio.dff",
-        "sizeBytes": 1168328,
-        "sha256": "eafe2d760565a14588e252a7b3d83c3aefa0e9bfed86800072fb3eb5d991e439",
+        "sizeBytes": 1350448,
+        "sha256": "6153ec6641d8c39450d60445e47bc7f5c6f733f41073d98186f0e0e6c4872c66",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-          "start": 163776799,
-          "sizeBytes": 166844,
-          "archiveSizeBytes": 167005902,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-col-v79/NOVA-ALCATRAZ-COL-v79.zip",
+          "start": 806054,
+          "sizeBytes": 247714,
+          "archiveSizeBytes": 1053934,
           "compression": 8
         }
       }
