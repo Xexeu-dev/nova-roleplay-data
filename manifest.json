@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 77,
-  "updatedAt": "2026-12-12T00:43:45.791268+00:00",
+  "dataVersion": 78,
+  "updatedAt": "2026-12-12T10:51:22.486941+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -625,6 +625,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
       "sha256": "2b7c564bdd8b7a8ce602aeff44e566f16c4716168b1c69e65a7e58fb06ca9c05",
       "sizeBytes": 710050324,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 78,
+      "fromVersion": 77,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+      "sha256": "4dc1aacc2d4ce817ddd753ed9a151eac2519e7f9b63a8421bc86db434b9c5652",
+      "sizeBytes": 167005902,
       "deletes": []
     }
   ],
@@ -4638,61 +4647,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 221621,
-      "sha256": "8391c51f079b2f53cec0b8cb00b030459fff33cff90c17d0dd423563fe80d312",
+      "sizeBytes": 223151,
+      "sha256": "f2a52cb8a3ef14489a54c9abeb1fe77ef914b5e6f1eb16ece5943ba30e6f499f",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
-        "start": 556623516,
-        "sizeBytes": 39359,
-        "archiveSizeBytes": 710050324,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+        "start": 59,
+        "sizeBytes": 42747,
+        "archiveSizeBytes": 167005902,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 863673854,
-      "sha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
+      "sizeBytes": 874509422,
+      "sha256": "5c029a5b686ae023e7d6136e737bb20534dace1be356df4afc3c99ec431e82ec",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
-        "start": 556692006,
-        "sizeBytes": 153357924,
-        "archiveSizeBytes": 710050324,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+        "start": 42869,
+        "sizeBytes": 163133168,
+        "archiveSizeBytes": 167005902,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 841773244,
-        "fromSha256": "7c24f9800dc17b8293bb99f19dbe4a32a0e70a9e8aecd95068171cb5197acba6",
-        "sha256": "8faea6e71a3fc30a4625cb916c34fd8b22016710afb060efe722bef5f343baa4",
+        "fromSizeBytes": 863673854,
+        "fromSha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
+        "sha256": "02e51b5d8ced843f5568f8d3d22be5c6b450dd2e013e04f126876e1ecc03f034",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-          "start": 4132348,
-          "sizeBytes": 4770680,
-          "archiveSizeBytes": 8903634,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+          "start": 163943701,
+          "sizeBytes": 3061649,
+          "archiveSizeBytes": 167005902,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 55620,
-      "sha256": "294ea8edac528fee81d6fb9f4a52d66abe4181b883d6b1749ee1ae9bc42fe447",
+      "sizeBytes": 55980,
+      "sha256": "cac9570a5c3d8b706e751f1a1a730e3a96a505b9cd94bca244a4d530e99247b5",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
-        "start": 556673799,
-        "sizeBytes": 18144,
-        "archiveSizeBytes": 710050324,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+        "start": 163187036,
+        "sizeBytes": 18418,
+        "archiveSizeBytes": 167005902,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 11128,
-      "sha256": "4416268c14ee9c859f5be63f1d9b52b9706becee3704b4be38c287741f19945f",
+      "sizeBytes": 11200,
+      "sha256": "80306c48364b30cf1e4f407fa9820a3dc4e691dc1634df83c838795039bac7b9",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
-        "start": 556662938,
-        "sizeBytes": 10798,
-        "archiveSizeBytes": 710050324,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+        "start": 163176100,
+        "sizeBytes": 10873,
+        "archiveSizeBytes": 167005902,
         "compression": 8
       }
     },
@@ -4711,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 161,
-      "publicationId": "d6820a90-9b98-4ec9-8e47-520852ccd38f",
-      "updatedAt": "2026-12-12T00:43:45.791268+00:00",
+      "dataVersion": 162,
+      "publicationId": "4b5b81d8-5df7-4419-a941-4dc917fb2a83",
+      "updatedAt": "2026-12-12T10:51:22.486941+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -16600,15 +16609,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "sizeBytes": 2144,
-          "sha256": "cd29457f3f7e48a40f77ad2c6d8eae90d987af7920ff6862e9326662c6a5fa58",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v160-base-lkboss/cd29457f3f7e48a40f77ad2c6d8eae90d987af7920ff6862e9326662c6a5fa58-CUSTOM.ide"
+          "sizeBytes": 2166,
+          "sha256": "9ea6a9b259a253549e53931821b8f4c6dbed76bccc4a5085c2c65f5d9394af35",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v162-alcatraz/9ea6a9b259a253549e53931821b8f4c6dbed76bccc4a5085c2c65f5d9394af35-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 33826816,
-          "sha256": "83a0149f43ff1820ca85d2a6f08b56b17a7a64633945a03783529c4fd0341c41",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v160-base-lkboss/83a0149f43ff1820ca85d2a6f08b56b17a7a64633945a03783529c4fd0341c41-custom.img"
+          "sizeBytes": 53571584,
+          "sha256": "7547484e1b01891bb5fc6eaa752b0f4c42bf1d724a3af33a488811117c0bbc91",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v162-alcatraz/7547484e1b01891bb5fc6eaa752b0f4c42bf1d724a3af33a488811117c0bbc91-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -18058,9 +18067,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v160-base-lkboss/37b3326c922b5e672cee856f40f29411f23f9c67acd2742220d89f36cbef6e34-NOVA-Mansao.lua",
-          "sha256": "37b3326c922b5e672cee856f40f29411f23f9c67acd2742220d89f36cbef6e34",
-          "sizeBytes": 3391
+          "sha256": "1c5fc53c7a3fa59c463c77a5424f7bb56a4445a010f0d6c006086cd7332021eb",
+          "sizeBytes": 4020,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v162-alcatraz/1c5fc53c7a3fa59c463c77a5424f7bb56a4445a010f0d6c006086cd7332021eb-NOVA-Mansao.lua"
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20294,16 +20303,16 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2762780681,
-      "publishedAt": "2026-12-12T00:43:45.791268+00:00",
-      "notes": "Oito skins civis, seis masculinas e duas femininas. Sem substituir mods ou skins reservadas. Base LKboss e runtime PC160 preservados."
+      "totalBytes": 2782526100,
+      "publishedAt": "2026-12-12T10:51:22.486941+00:00",
+      "notes": "Alcatraz com interior, fabrica de placas, escada de resgate e colisoes."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 74,
+    "version": 75,
     "models": [
       {
         "name": "admiral.dff",
@@ -23448,66 +23457,90 @@
           "archiveSizeBytes": 8903634,
           "compression": 8
         }
+      },
+      {
+        "name": "eb26_enfermaria.dff",
+        "sizeBytes": 2602744,
+        "sha256": "65e3a9c983c5dae14f8e7230898bc4c809caf374bd39fb276b6402d41a308329",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+          "start": 163205510,
+          "sizeBytes": 571233,
+          "archiveSizeBytes": 167005902,
+          "compression": 8
+        }
+      },
+      {
+        "name": "eb26_refeitorio.dff",
+        "sizeBytes": 1168328,
+        "sha256": "eafe2d760565a14588e252a7b3d83c3aefa0e9bfed86800072fb3eb5d991e439",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+          "start": 163776799,
+          "sizeBytes": 166844,
+          "archiveSizeBytes": 167005902,
+          "compression": 8
+        }
       }
     ],
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 221621,
-        "sha256": "8391c51f079b2f53cec0b8cb00b030459fff33cff90c17d0dd423563fe80d312",
+        "sizeBytes": 223151,
+        "sha256": "f2a52cb8a3ef14489a54c9abeb1fe77ef914b5e6f1eb16ece5943ba30e6f499f",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
-          "start": 4132258,
-          "sizeBytes": 39359,
-          "archiveSizeBytes": 157559511,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+          "start": 59,
+          "sizeBytes": 42747,
+          "archiveSizeBytes": 167005902,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 863673854,
-        "sha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
+        "sizeBytes": 874509422,
+        "sha256": "5c029a5b686ae023e7d6136e737bb20534dace1be356df4afc3c99ec431e82ec",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
-          "start": 4200748,
-          "sizeBytes": 153357924,
-          "archiveSizeBytes": 157559511,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+          "start": 42869,
+          "sizeBytes": 163133168,
+          "archiveSizeBytes": 167005902,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 841773244,
-          "fromSha256": "7c24f9800dc17b8293bb99f19dbe4a32a0e70a9e8aecd95068171cb5197acba6",
-          "sha256": "8faea6e71a3fc30a4625cb916c34fd8b22016710afb060efe722bef5f343baa4",
+          "fromSizeBytes": 863673854,
+          "fromSha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
+          "sha256": "02e51b5d8ced843f5568f8d3d22be5c6b450dd2e013e04f126876e1ecc03f034",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-            "start": 4132348,
-            "sizeBytes": 4770680,
-            "archiveSizeBytes": 8903634,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+            "start": 163943701,
+            "sizeBytes": 3061649,
+            "archiveSizeBytes": 167005902,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 11128,
-        "sha256": "4416268c14ee9c859f5be63f1d9b52b9706becee3704b4be38c287741f19945f",
+        "sizeBytes": 11200,
+        "sha256": "80306c48364b30cf1e4f407fa9820a3dc4e691dc1634df83c838795039bac7b9",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
-          "start": 4171680,
-          "sizeBytes": 10798,
-          "archiveSizeBytes": 157559511,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+          "start": 163176100,
+          "sizeBytes": 10873,
+          "archiveSizeBytes": 167005902,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 55620,
-        "sha256": "294ea8edac528fee81d6fb9f4a52d66abe4181b883d6b1749ee1ae9bc42fe447",
+        "sizeBytes": 55980,
+        "sha256": "cac9570a5c3d8b706e751f1a1a730e3a96a505b9cd94bca244a4d530e99247b5",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
-          "start": 4182541,
-          "sizeBytes": 18144,
-          "archiveSizeBytes": 157559511,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
+          "start": 163187036,
+          "sizeBytes": 18418,
+          "archiveSizeBytes": 167005902,
           "compression": 8
         }
       },
