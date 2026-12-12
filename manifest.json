@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 164,
+      "dataVersion": 165,
       "publicationId": "f6b034d2-5954-4a6b-9a23-b9b87e277b92",
-      "updatedAt": "2026-12-12T16:18:28.499Z",
+      "updatedAt": "2026-12-12T16:58:46.490693+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -16610,14 +16610,14 @@
         {
           "path": "SAMP/CUSTOM.ide",
           "sizeBytes": 2166,
-          "sha256": "9ea6a9b259a253549e53931821b8f4c6dbed76bccc4a5085c2c65f5d9394af35",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v162-alcatraz/9ea6a9b259a253549e53931821b8f4c6dbed76bccc4a5085c2c65f5d9394af35-CUSTOM.ide"
+          "sha256": "a6ed9a2d5e7a77c92b75b1506b5af8bae5c72640c4d8e6461c68325ecf956d51",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v165-alcatraz-tiles/a6ed9a2d5e7a77c92b75b1506b5af8bae5c72640c4d8e6461c68325ecf956d51-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 54505472,
-          "sha256": "05d99741d9ca90a47bf6d3e1d39418bbe633c183589651170fb7b9769aa22d2f",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v164-alcatraz-collision/05d99741d9ca90a47bf6d3e1d39418bbe633c183589651170fb7b9769aa22d2f-custom.img"
+          "sizeBytes": 54738944,
+          "sha256": "63543aa58c705c32c6ad70e861628428699f415f5a7d9a0a2c3ac27e313ddb11",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v165-alcatraz-tiles/63543aa58c705c32c6ad70e861628428699f415f5a7d9a0a2c3ac27e313ddb11-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -18067,9 +18067,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "sha256": "1c5fc53c7a3fa59c463c77a5424f7bb56a4445a010f0d6c006086cd7332021eb",
+          "sha256": "399d80698391743f0d3aff503e339ebc849f7d244b22105e75dbd28916e22ae6",
           "sizeBytes": 4020,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v162-alcatraz/1c5fc53c7a3fa59c463c77a5424f7bb56a4445a010f0d6c006086cd7332021eb-NOVA-Mansao.lua"
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v165-alcatraz-tiles/399d80698391743f0d3aff503e339ebc849f7d244b22105e75dbd28916e22ae6-NOVA-Mansao.lua"
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20312,7 +20312,7 @@
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 77,
+    "version": 78,
     "models": [
       {
         "name": "admiral.dff",
@@ -23460,13 +23460,13 @@
       },
       {
         "name": "eb26_enfermaria.dff",
-        "sizeBytes": 3254272,
-        "sha256": "3bac014f1641c7f7a1a06da039042a0d1af83a0cbd7dda6e5137be73a87865c4",
+        "sizeBytes": 182272,
+        "sha256": "c60b391778592c75660d4a34e2a3dbb3aa0b3c52cdca3eeebfeb333a1473a57a",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v77-sector-fix/NOVA-MODS-v77-model-sector-fix.zip",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
           "start": 49,
-          "sizeBytes": 808054,
-          "archiveSizeBytes": 1058697,
+          "sizeBytes": 72275,
+          "archiveSizeBytes": 1029633,
           "compression": 8
         }
       },
@@ -23479,6 +23479,66 @@
           "start": 808152,
           "sizeBytes": 250393,
           "archiveSizeBytes": 1058697,
+          "compression": 8
+        }
+      },
+      {
+        "name": "eb26_direcao.dff",
+        "sizeBytes": 772096,
+        "sha256": "17e847a619b6f4a123a5a3203ac2d37ba0f2f1a215b54417687257be176b371e",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
+          "start": 72370,
+          "sizeBytes": 205584,
+          "archiveSizeBytes": 1029633,
+          "compression": 8
+        }
+      },
+      {
+        "name": "eb26_paraquedismo.dff",
+        "sizeBytes": 294912,
+        "sha256": "d3cd5d88d9569d58d024a0532eb699a9ddaa944789db688295c94cd7c5dde5dc",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
+          "start": 278005,
+          "sizeBytes": 82473,
+          "archiveSizeBytes": 1029633,
+          "compression": 8
+        }
+      },
+      {
+        "name": "eb26_obstaculos.dff",
+        "sizeBytes": 208896,
+        "sha256": "820189834ba748de98ab9a1736452dbfc0911f6bc3ed1eb8c9bd43c3c51bc733",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
+          "start": 360527,
+          "sizeBytes": 92231,
+          "archiveSizeBytes": 1029633,
+          "compression": 8
+        }
+      },
+      {
+        "name": "eb26_taf.dff",
+        "sizeBytes": 1200128,
+        "sha256": "b1b23da4a75807f92ee118c75c138b86b98faef063557719577d97419ed72188",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
+          "start": 452800,
+          "sizeBytes": 294868,
+          "archiveSizeBytes": 1029633,
+          "compression": 8
+        }
+      },
+      {
+        "name": "eb26_tiros.dff",
+        "sizeBytes": 1073152,
+        "sha256": "3ad17547c97b871f0196f3ca1a14798530887f2b6f1d96f362e40c9ef4a87248",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
+          "start": 747712,
+          "sizeBytes": 281522,
+          "archiveSizeBytes": 1029633,
           "compression": 8
         }
       }
@@ -23668,6 +23728,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-12T14:42:26.014Z"
+    "updatedAt": "2026-12-12T16:58:46.488304+00:00"
   }
 }
