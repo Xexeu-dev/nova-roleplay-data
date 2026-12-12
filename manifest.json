@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 76,
-  "updatedAt": "2026-12-11T23:44:58.453Z",
+  "dataVersion": 77,
+  "updatedAt": "2026-12-12T00:43:45.791268+00:00",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -616,6 +616,15 @@
       "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v76-samp-textures/NOVA-DATA-v76-textures.zip",
       "sha256": "873d2eecb445e146c6dffd6dfc708ac3332d26dff3400d9b6725fbcf98bf1650",
       "sizeBytes": 19788230,
+      "deletes": []
+    },
+    {
+      "kind": "package",
+      "version": 77,
+      "fromVersion": 76,
+      "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
+      "sha256": "2b7c564bdd8b7a8ce602aeff44e566f16c4716168b1c69e65a7e58fb06ca9c05",
+      "sizeBytes": 710050324,
       "deletes": []
     }
   ],
@@ -3748,39 +3757,111 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1261150208,
-      "sha256": "87af84c9aaeb813a537e6dfe29e21feeccc590d1a618fd241393f063d196a22a",
+      "sizeBytes": 1270497280,
+      "sha256": "6fdd6b4685f5d93d7883ba253db02db3fd7fd14caf942eed2442d422129ecbd0",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-DATA-v75-skins.zip",
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
         "start": 44,
-        "sizeBytes": 552672450,
-        "archiveSizeBytes": 701328396,
+        "sizeBytes": 556623413,
+        "archiveSizeBytes": 710050324,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "f411f804cc1330e97f661c805ff45f2ac881c341d4b48bb3116cf0513c0f87d6",
+        "fromSha256": "87af84c9aaeb813a537e6dfe29e21feeccc590d1a618fd241393f063d196a22a",
         "models": [
           {
-            "name": "bmyap.dff",
-            "sizeBytes": 2478080,
-            "sha256": "25d9eb6755cdc9bf904cbf787425ee3c478dda4507c151ac3f0c470a4f7f6ae7",
+            "name": "dwmolc1.dff",
+            "sizeBytes": 1138688,
+            "sha256": "2093e4dc921b08be0cd7df251ca87f2e2b10812c61ad33019fde733061b7d846",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-skins-v75-delta.zip",
-              "start": 46,
-              "sizeBytes": 587055,
-              "archiveSizeBytes": 1313879,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 48,
+              "sizeBytes": 628761,
+              "archiveSizeBytes": 8903634,
               "compression": 8
             }
           },
           {
-            "name": "male01.dff",
-            "sizeBytes": 92160,
-            "sha256": "8d18f5b0bc2f982d99b91fcc512b97fef377326c7fa9b8ee8903e784ba2a4e1a",
+            "name": "dwmylc1.dff",
+            "sizeBytes": 575488,
+            "sha256": "446a55f8b84c06ba35093a396c9e62d56ac09fbb0ddfde5b73ac79650ee80e0c",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-skins-v75-delta.zip",
-              "start": 587148,
-              "sizeBytes": 46447,
-              "archiveSizeBytes": 1313879,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 628857,
+              "sizeBytes": 261304,
+              "archiveSizeBytes": 8903634,
+              "compression": 8
+            }
+          },
+          {
+            "name": "hfost.dff",
+            "sizeBytes": 835584,
+            "sha256": "b75b1d251bb7801dec4d018386312f154b6076cbf78c10299e4a33250a4a85f6",
+            "source": {
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 890207,
+              "sizeBytes": 396231,
+              "archiveSizeBytes": 8903634,
+              "compression": 8
+            }
+          },
+          {
+            "name": "hfyst.dff",
+            "sizeBytes": 2234368,
+            "sha256": "ed1539613d98f040156519275bebfa7220f532c7e3f2583ae94f6d5aa46b9331",
+            "source": {
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 1286484,
+              "sizeBytes": 1036235,
+              "archiveSizeBytes": 8903634,
+              "compression": 8
+            }
+          },
+          {
+            "name": "hmogar.dff",
+            "sizeBytes": 3559424,
+            "sha256": "c91ac72a4a02590b7803001ab7baf78ad62be9182ced62dba2c7797bc2b9ddf9",
+            "source": {
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 2322766,
+              "sizeBytes": 1217674,
+              "archiveSizeBytes": 8903634,
+              "compression": 8
+            }
+          },
+          {
+            "name": "wmybmx.dff",
+            "sizeBytes": 899072,
+            "sha256": "f6eafb8bebadd236806519a481e00bc309052b0860f4db0d29bdc4b1297e7430",
+            "source": {
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 3540487,
+              "sizeBytes": 379613,
+              "archiveSizeBytes": 8903634,
+              "compression": 8
+            }
+          },
+          {
+            "name": "wmycon.dff",
+            "sizeBytes": 231424,
+            "sha256": "33a676f300624f400d4938007d53dcc1a54e0e3dbdf70ce7e9aee2a9c0ff0003",
+            "source": {
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 3920147,
+              "sizeBytes": 111783,
+              "archiveSizeBytes": 8903634,
+              "compression": 8
+            }
+          },
+          {
+            "name": "wmydrug.dff",
+            "sizeBytes": 210944,
+            "sha256": "90f918d7cba516d9d87c8ea37a4b561d3c32211c96c3e01e0a83c0e9c0c2d051",
+            "source": {
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "start": 4031978,
+              "sizeBytes": 100307,
+              "archiveSizeBytes": 8903634,
               "compression": 8
             }
           }
@@ -4557,61 +4638,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 218183,
-      "sha256": "159b34115f37b9d7973effab248eabc9f5b17c7358a8b7d796cf1cb5b93c28ea",
+      "sizeBytes": 221621,
+      "sha256": "8391c51f079b2f53cec0b8cb00b030459fff33cff90c17d0dd423563fe80d312",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-DATA-v75-skins.zip",
-        "start": 552672553,
-        "sizeBytes": 38789,
-        "archiveSizeBytes": 701328396,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
+        "start": 556623516,
+        "sizeBytes": 39359,
+        "archiveSizeBytes": 710050324,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 841773244,
-      "sha256": "7c24f9800dc17b8293bb99f19dbe4a32a0e70a9e8aecd95068171cb5197acba6",
+      "sizeBytes": 863673854,
+      "sha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-DATA-v75-skins.zip",
-        "start": 552740016,
-        "sizeBytes": 148587986,
-        "archiveSizeBytes": 701328396,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
+        "start": 556692006,
+        "sizeBytes": 153357924,
+        "archiveSizeBytes": 710050324,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 838004786,
-        "fromSha256": "5877431303910bafff26dc1fc766ffd61963ea96ffb3de6c973a17bbcf892a23",
-        "sha256": "3e9a06e27afdeebdadd8645fe317c87b341b931d0a2e7851813fb8ffd7e5836c",
+        "fromSizeBytes": 841773244,
+        "fromSha256": "7c24f9800dc17b8293bb99f19dbe4a32a0e70a9e8aecd95068171cb5197acba6",
+        "sha256": "8faea6e71a3fc30a4625cb916c34fd8b22016710afb060efe722bef5f343baa4",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-skins-v75-delta.zip",
-          "start": 633658,
-          "sizeBytes": 679995,
-          "archiveSizeBytes": 1313879,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 4132348,
+          "sizeBytes": 4770680,
+          "archiveSizeBytes": 8903634,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 54760,
-      "sha256": "bd9f2ab347a6eb401f31c7c0988497d4789f228f856f7ada18015c030b5f9370",
+      "sizeBytes": 55620,
+      "sha256": "294ea8edac528fee81d6fb9f4a52d66abe4181b883d6b1749ee1ae9bc42fe447",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-DATA-v75-skins.zip",
-        "start": 552722093,
-        "sizeBytes": 17860,
-        "archiveSizeBytes": 701328396,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
+        "start": 556673799,
+        "sizeBytes": 18144,
+        "archiveSizeBytes": 710050324,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 10956,
-      "sha256": "ae647a175ed4ad140fc38b84ea5f0509a7704926c3e620f9c7f731932192aa55",
+      "sizeBytes": 11128,
+      "sha256": "4416268c14ee9c859f5be63f1d9b52b9706becee3704b4be38c287741f19945f",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-DATA-v75-skins.zip",
-        "start": 552711405,
-        "sizeBytes": 10625,
-        "archiveSizeBytes": 701328396,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
+        "start": 556662938,
+        "sizeBytes": 10798,
+        "archiveSizeBytes": 710050324,
         "compression": 8
       }
     },
@@ -4630,9 +4711,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 160,
-      "publicationId": "198b89a9-dad8-42e9-a5b9-cb134569fbb8",
-      "updatedAt": "2026-12-11T23:44:58.453Z",
+      "dataVersion": 161,
+      "publicationId": "d6820a90-9b98-4ec9-8e47-520852ccd38f",
+      "updatedAt": "2026-12-12T00:43:45.791268+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -18976,6 +19057,102 @@
           "sizeBytes": 866688,
           "sha256": "350e6b1b9c5b2881b4f651c7447b7ad79447e1d71e31fe12efe763775a5a8497",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v150-skins/350e6b1b9c5b2881b4f651c7447b7ad79447e1d71e31fe12efe763775a5a8497-bmyap.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hfost.dff",
+          "sizeBytes": 834072,
+          "sha256": "d2199bb0fee17c5bfd99c9941bab56aa4e4f711ba899bf74bece961134a25931",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/d2199bb0fee17c5bfd99c9941bab56aa4e4f711ba899bf74bece961134a25931-hfost.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hfost.txd",
+          "sizeBytes": 2098572,
+          "sha256": "9fd86d681d9bc73dd9bfc29c9fcae44690fbf3fcf1b06afc10d32b7a3d73b8d9",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/9fd86d681d9bc73dd9bfc29c9fcae44690fbf3fcf1b06afc10d32b7a3d73b8d9-hfost.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmybmx.dff",
+          "sizeBytes": 898516,
+          "sha256": "8ed0f4ca781bf098c5311dfdd7eb6b168b8a9a87cd13ba113e07c6bdddde5f1a",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/8ed0f4ca781bf098c5311dfdd7eb6b168b8a9a87cd13ba113e07c6bdddde5f1a-wmybmx.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmybmx.txd",
+          "sizeBytes": 2098572,
+          "sha256": "e3dcb660977328ed36c0e66c8c2ce4530fd52e95fd409a4934d58ad2388415bb",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/e3dcb660977328ed36c0e66c8c2ce4530fd52e95fd409a4934d58ad2388415bb-wmybmx.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmycon.dff",
+          "sizeBytes": 230358,
+          "sha256": "944419d48fa6048a2331f20c930e6c6f219b33ccd7f26beafa9e8128135048cc",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/944419d48fa6048a2331f20c930e6c6f219b33ccd7f26beafa9e8128135048cc-wmycon.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmycon.txd",
+          "sizeBytes": 4719016,
+          "sha256": "c372f816950991d0555f4d23919be8fc4b8d0727b5ed463cd8adb7f7a93d1aaf",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/c372f816950991d0555f4d23919be8fc4b8d0727b5ed463cd8adb7f7a93d1aaf-wmycon.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmydrug.dff",
+          "sizeBytes": 208946,
+          "sha256": "6d85091a3f06e1d1cf8b0a09dad002381e56cc7cf6292903ffa6ff9b1b87d3ef",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/6d85091a3f06e1d1cf8b0a09dad002381e56cc7cf6292903ffa6ff9b1b87d3ef-wmydrug.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmydrug.txd",
+          "sizeBytes": 4719016,
+          "sha256": "661a730d1e7e9959cd24e504f9c4e3e607f24555ec7042c2967fde3f71118d4f",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/661a730d1e7e9959cd24e504f9c4e3e607f24555ec7042c2967fde3f71118d4f-wmydrug.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/dwmolc1.dff",
+          "sizeBytes": 1137084,
+          "sha256": "60994dac62674378ecc947a96728df026e32294f02a7b432c0f8b5fc15dd1be1",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/60994dac62674378ecc947a96728df026e32294f02a7b432c0f8b5fc15dd1be1-dwmolc1.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/dwmolc1.txd",
+          "sizeBytes": 8913832,
+          "sha256": "b75a52d7539d6804e9568c4afbbcab5e4bc17d766a0bcb386c09557150f1ea9d",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/b75a52d7539d6804e9568c4afbbcab5e4bc17d766a0bcb386c09557150f1ea9d-dwmolc1.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hfyst.dff",
+          "sizeBytes": 2233535,
+          "sha256": "01ba0cbfc8550a2f35091d29d063de060a8358edfc94def0b06b1b75851eecdf",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/01ba0cbfc8550a2f35091d29d063de060a8358edfc94def0b06b1b75851eecdf-hfyst.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hfyst.txd",
+          "sizeBytes": 1159296,
+          "sha256": "3b0d926551278a454db9f85089209a11199741866477f1cbfce4c3784d776ec6",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/3b0d926551278a454db9f85089209a11199741866477f1cbfce4c3784d776ec6-hfyst.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/dwmylc1.dff",
+          "sizeBytes": 573833,
+          "sha256": "baf0884e38bc138e80b834a0d460a45b480ad3020f686af182d0b30c468438e6",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/baf0884e38bc138e80b834a0d460a45b480ad3020f686af182d0b30c468438e6-dwmylc1.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/dwmylc1.txd",
+          "sizeBytes": 909696,
+          "sha256": "83d8d7728625902e9f14b062e1c0351fd63e0130491d1e5249e3d1de7348a676",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/83d8d7728625902e9f14b062e1c0351fd63e0130491d1e5249e3d1de7348a676-dwmylc1.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hmogar.dff",
+          "sizeBytes": 3558055,
+          "sha256": "aaa7b94a16d00b1c90f208fd1f5771d67b36b1ca35890f1edeb11e81e15979d5",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/aaa7b94a16d00b1c90f208fd1f5771d67b36b1ca35890f1edeb11e81e15979d5-hmogar.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hmogar.txd",
+          "sizeBytes": 663600,
+          "sha256": "8caca65397f586fa5589d5a7b93bee114853f5e36f16b7b32bb6b14097ab0ba5",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v161-skins/8caca65397f586fa5589d5a7b93bee114853f5e36f16b7b32bb6b14097ab0ba5-hmogar.txd"
         }
       ],
       "deletes": [
@@ -20117,16 +20294,16 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2727824682,
-      "publishedAt": "2026-12-11T23:44:58.453Z",
-      "notes": "Base Aerea Militar LKboss: modelos, colisoes, interior e placas do mapeamento atual."
+      "totalBytes": 2762780681,
+      "publishedAt": "2026-12-12T00:43:45.791268+00:00",
+      "notes": "Oito skins civis, seis masculinas e duas femininas. Sem substituir mods ou skins reservadas. Base LKboss e runtime PC160 preservados."
     }
   },
   "minimumGameBuild": 196,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 73,
+    "version": 74,
     "models": [
       {
         "name": "admiral.dff",
@@ -23175,66 +23352,162 @@
           "archiveSizeBytes": 1313879,
           "compression": 8
         }
+      },
+      {
+        "name": "hfost.dff",
+        "sizeBytes": 835584,
+        "sha256": "b75b1d251bb7801dec4d018386312f154b6076cbf78c10299e4a33250a4a85f6",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 890207,
+          "sizeBytes": 396231,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wmybmx.dff",
+        "sizeBytes": 899072,
+        "sha256": "f6eafb8bebadd236806519a481e00bc309052b0860f4db0d29bdc4b1297e7430",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 3540487,
+          "sizeBytes": 379613,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wmycon.dff",
+        "sizeBytes": 231424,
+        "sha256": "33a676f300624f400d4938007d53dcc1a54e0e3dbdf70ce7e9aee2a9c0ff0003",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 3920147,
+          "sizeBytes": 111783,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wmydrug.dff",
+        "sizeBytes": 210944,
+        "sha256": "90f918d7cba516d9d87c8ea37a4b561d3c32211c96c3e01e0a83c0e9c0c2d051",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 4031978,
+          "sizeBytes": 100307,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
+      },
+      {
+        "name": "dwmolc1.dff",
+        "sizeBytes": 1138688,
+        "sha256": "2093e4dc921b08be0cd7df251ca87f2e2b10812c61ad33019fde733061b7d846",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 48,
+          "sizeBytes": 628761,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
+      },
+      {
+        "name": "hfyst.dff",
+        "sizeBytes": 2234368,
+        "sha256": "ed1539613d98f040156519275bebfa7220f532c7e3f2583ae94f6d5aa46b9331",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 1286484,
+          "sizeBytes": 1036235,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
+      },
+      {
+        "name": "dwmylc1.dff",
+        "sizeBytes": 575488,
+        "sha256": "446a55f8b84c06ba35093a396c9e62d56ac09fbb0ddfde5b73ac79650ee80e0c",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 628857,
+          "sizeBytes": 261304,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
+      },
+      {
+        "name": "hmogar.dff",
+        "sizeBytes": 3559424,
+        "sha256": "c91ac72a4a02590b7803001ab7baf78ad62be9182ced62dba2c7797bc2b9ddf9",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+          "start": 2322766,
+          "sizeBytes": 1217674,
+          "archiveSizeBytes": 8903634,
+          "compression": 8
+        }
       }
     ],
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 218183,
-        "sha256": "159b34115f37b9d7973effab248eabc9f5b17c7358a8b7d796cf1cb5b93c28ea",
+        "sizeBytes": 221621,
+        "sha256": "8391c51f079b2f53cec0b8cb00b030459fff33cff90c17d0dd423563fe80d312",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v73-skins/NOVA-MODS-v73-skins.zip",
-          "start": 633628,
-          "sizeBytes": 38789,
-          "archiveSizeBytes": 149289536,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
+          "start": 4132258,
+          "sizeBytes": 39359,
+          "archiveSizeBytes": 157559511,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 841773244,
-        "sha256": "7c24f9800dc17b8293bb99f19dbe4a32a0e70a9e8aecd95068171cb5197acba6",
+        "sizeBytes": 863673854,
+        "sha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v73-skins/NOVA-MODS-v73-skins.zip",
-          "start": 701091,
-          "sizeBytes": 148587986,
-          "archiveSizeBytes": 149289536,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
+          "start": 4200748,
+          "sizeBytes": 153357924,
+          "archiveSizeBytes": 157559511,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 838004786,
-          "fromSha256": "5877431303910bafff26dc1fc766ffd61963ea96ffb3de6c973a17bbcf892a23",
-          "sha256": "3e9a06e27afdeebdadd8645fe317c87b341b931d0a2e7851813fb8ffd7e5836c",
+          "fromSizeBytes": 841773244,
+          "fromSha256": "7c24f9800dc17b8293bb99f19dbe4a32a0e70a9e8aecd95068171cb5197acba6",
+          "sha256": "8faea6e71a3fc30a4625cb916c34fd8b22016710afb060efe722bef5f343baa4",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v75-skins/NOVA-skins-v75-delta.zip",
-            "start": 633658,
-            "sizeBytes": 679995,
-            "archiveSizeBytes": 1313879,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+            "start": 4132348,
+            "sizeBytes": 4770680,
+            "archiveSizeBytes": 8903634,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 10956,
-        "sha256": "ae647a175ed4ad140fc38b84ea5f0509a7704926c3e620f9c7f731932192aa55",
+        "sizeBytes": 11128,
+        "sha256": "4416268c14ee9c859f5be63f1d9b52b9706becee3704b4be38c287741f19945f",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v73-skins/NOVA-MODS-v73-skins.zip",
-          "start": 672480,
-          "sizeBytes": 10625,
-          "archiveSizeBytes": 149289536,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
+          "start": 4171680,
+          "sizeBytes": 10798,
+          "archiveSizeBytes": 157559511,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 54760,
-        "sha256": "bd9f2ab347a6eb401f31c7c0988497d4789f228f856f7ada18015c030b5f9370",
+        "sizeBytes": 55620,
+        "sha256": "294ea8edac528fee81d6fb9f4a52d66abe4181b883d6b1749ee1ae9bc42fe447",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v73-skins/NOVA-MODS-v73-skins.zip",
-          "start": 683168,
-          "sizeBytes": 17860,
-          "archiveSizeBytes": 149289536,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v74-skins/NOVA-MODS-v74-skins.zip",
+          "start": 4182541,
+          "sizeBytes": 18144,
+          "archiveSizeBytes": 157559511,
           "compression": 8
         }
       },
