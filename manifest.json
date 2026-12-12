@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 163,
+      "dataVersion": 164,
       "publicationId": "f6b034d2-5954-4a6b-9a23-b9b87e277b92",
-      "updatedAt": "2026-12-12T13:17:54.454620+00:00",
+      "updatedAt": "2026-12-12T16:18:28.499Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16615,9 +16615,9 @@
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 54427648,
-          "sha256": "a9ca137a6ec7ba96e114a0dd76cbe238f1bf86c391496b86530c1a1944bf3d8d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v163-alcatraz/a9ca137a6ec7ba96e114a0dd76cbe238f1bf86c391496b86530c1a1944bf3d8d-custom.img"
+          "sizeBytes": 54505472,
+          "sha256": "05d99741d9ca90a47bf6d3e1d39418bbe633c183589651170fb7b9769aa22d2f",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v164-alcatraz-collision/05d99741d9ca90a47bf6d3e1d39418bbe633c183589651170fb7b9769aa22d2f-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
