@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 79,
-  "updatedAt": "2026-12-12T18:57:36.196Z",
+  "updatedAt": "2026-12-12T23:56:44.751Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 167,
+      "dataVersion": 168,
       "publicationId": "f6b034d2-5954-4a6b-9a23-b9b87e277b92",
-      "updatedAt": "2026-12-12T18:57:36.196Z",
+      "updatedAt": "2026-12-12T23:56:44.751Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16610,14 +16610,14 @@
         {
           "path": "SAMP/CUSTOM.ide",
           "sizeBytes": 2166,
-          "sha256": "a88a22decae6353db779961fa4f5493ae19086005ef4a59499b96b0afe3a56b4",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v166-alcatraz-exact-collision/a88a22decae6353db779961fa4f5493ae19086005ef4a59499b96b0afe3a56b4-CUSTOM.ide"
+          "sha256": "285c45f84934e647af0bb31f07f2292461f22ec147fff548e14752a6502a6ca8",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v168-regional-maps/285c45f84934e647af0bb31f07f2292461f22ec147fff548e14752a6502a6ca8-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
           "sizeBytes": 54736896,
-          "sha256": "fa75ad7271e16a624fba49dda0bb7a8ff29b543358a212987c42b3bb29faf559",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v166-alcatraz-exact-collision/fa75ad7271e16a624fba49dda0bb7a8ff29b543358a212987c42b3bb29faf559-custom.img"
+          "sha256": "339e50e5e1f7693587d698951b6f557420e635e8ed9afa185dfa6098d9928859",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v168-regional-maps/339e50e5e1f7693587d698951b6f557420e635e8ed9afa185dfa6098d9928859-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -18067,9 +18067,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "sha256": "c3ecbd61b2cf8fcb7ab6a0e28fc0558845e5a8a2898b67597f1f38fd856d649c",
-          "sizeBytes": 4020,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v166-alcatraz-exact-collision/c3ecbd61b2cf8fcb7ab6a0e28fc0558845e5a8a2898b67597f1f38fd856d649c-NOVA-Mansao.lua"
+          "sha256": "12b079c28a770cc836369b7f0308c7464b11437c07e9ed9e7aa64b0cdc4ab6a4",
+          "sizeBytes": 4676,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v168-regional-maps/12b079c28a770cc836369b7f0308c7464b11437c07e9ed9e7aa64b0cdc4ab6a4-NOVA-Mansao.lua"
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20339,7 +20339,7 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2787937452,
+      "totalBytes": 2787938108,
       "publishedAt": "2026-12-12T10:51:22.486941+00:00",
       "notes": "Alcatraz com interior, fabrica de placas, escada de resgate e colisoes."
     }
