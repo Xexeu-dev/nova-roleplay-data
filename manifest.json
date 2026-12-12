@@ -20312,7 +20312,7 @@
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 76,
+    "version": 77,
     "models": [
       {
         "name": "admiral.dff",
@@ -23460,25 +23460,25 @@
       },
       {
         "name": "eb26_enfermaria.dff",
-        "sizeBytes": 3252564,
-        "sha256": "65db95873502d24eaff6fa7585e05bc3ef67a6153a2e4d1854e9cd0726d490da",
+        "sizeBytes": 3254272,
+        "sha256": "3bac014f1641c7f7a1a06da039042a0d1af83a0cbd7dda6e5137be73a87865c4",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-col-v79/NOVA-ALCATRAZ-COL-v79.zip",
-          "start": 56,
-          "sizeBytes": 805942,
-          "archiveSizeBytes": 1053934,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v77-sector-fix/NOVA-MODS-v77-model-sector-fix.zip",
+          "start": 49,
+          "sizeBytes": 808054,
+          "archiveSizeBytes": 1058697,
           "compression": 8
         }
       },
       {
         "name": "eb26_refeitorio.dff",
-        "sizeBytes": 1350448,
-        "sha256": "6153ec6641d8c39450d60445e47bc7f5c6f733f41073d98186f0e0e6c4872c66",
+        "sizeBytes": 1351680,
+        "sha256": "5599f7a80f4000cecb4973110bfa60d014c2e9db1ddb7322e526dfa6d8e48157",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-col-v79/NOVA-ALCATRAZ-COL-v79.zip",
-          "start": 806054,
-          "sizeBytes": 247714,
-          "archiveSizeBytes": 1053934,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v77-sector-fix/NOVA-MODS-v77-model-sector-fix.zip",
+          "start": 808152,
+          "sizeBytes": 250393,
+          "archiveSizeBytes": 1058697,
           "compression": 8
         }
       }
@@ -23667,6 +23667,7 @@
         }
       }
     ],
-    "stockAnimationFiles": true
+    "stockAnimationFiles": true,
+    "updatedAt": "2026-12-12T14:42:26.014Z"
   }
 }
