@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 165,
+      "dataVersion": 166,
       "publicationId": "f6b034d2-5954-4a6b-9a23-b9b87e277b92",
-      "updatedAt": "2026-12-12T16:58:46.490693+00:00",
+      "updatedAt": "2026-12-12T18:28:29.001768+00:00",
       "distributionMode": "official",
       "files": [
         {
@@ -16610,14 +16610,14 @@
         {
           "path": "SAMP/CUSTOM.ide",
           "sizeBytes": 2166,
-          "sha256": "a6ed9a2d5e7a77c92b75b1506b5af8bae5c72640c4d8e6461c68325ecf956d51",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v165-alcatraz-tiles/a6ed9a2d5e7a77c92b75b1506b5af8bae5c72640c4d8e6461c68325ecf956d51-CUSTOM.ide"
+          "sha256": "a88a22decae6353db779961fa4f5493ae19086005ef4a59499b96b0afe3a56b4",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v166-alcatraz-exact-collision/a88a22decae6353db779961fa4f5493ae19086005ef4a59499b96b0afe3a56b4-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 54738944,
-          "sha256": "63543aa58c705c32c6ad70e861628428699f415f5a7d9a0a2c3ac27e313ddb11",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v165-alcatraz-tiles/63543aa58c705c32c6ad70e861628428699f415f5a7d9a0a2c3ac27e313ddb11-custom.img"
+          "sizeBytes": 54736896,
+          "sha256": "fa75ad7271e16a624fba49dda0bb7a8ff29b543358a212987c42b3bb29faf559",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v166-alcatraz-exact-collision/fa75ad7271e16a624fba49dda0bb7a8ff29b543358a212987c42b3bb29faf559-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -18067,9 +18067,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "sha256": "399d80698391743f0d3aff503e339ebc849f7d244b22105e75dbd28916e22ae6",
+          "sha256": "c3ecbd61b2cf8fcb7ab6a0e28fc0558845e5a8a2898b67597f1f38fd856d649c",
           "sizeBytes": 4020,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v165-alcatraz-tiles/399d80698391743f0d3aff503e339ebc849f7d244b22105e75dbd28916e22ae6-NOVA-Mansao.lua"
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v166-alcatraz-exact-collision/c3ecbd61b2cf8fcb7ab6a0e28fc0558845e5a8a2898b67597f1f38fd856d649c-NOVA-Mansao.lua"
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20312,7 +20312,7 @@
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 78,
+    "version": 79,
     "models": [
       {
         "name": "admiral.dff",
@@ -23461,12 +23461,12 @@
       {
         "name": "eb26_enfermaria.dff",
         "sizeBytes": 182272,
-        "sha256": "c60b391778592c75660d4a34e2a3dbb3aa0b3c52cdca3eeebfeb333a1473a57a",
+        "sha256": "0d3fa5e450ef695de0e9b9419fc56bebc99081d2fbff7de83d12dd1ec655b81c",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v79-alcatraz-tiles/NOVA-MODS-v79-alcatraz-tiles.zip",
           "start": 49,
-          "sizeBytes": 72275,
-          "archiveSizeBytes": 1029633,
+          "sizeBytes": 72279,
+          "archiveSizeBytes": 1029531,
           "compression": 8
         }
       },
@@ -23485,60 +23485,60 @@
       {
         "name": "eb26_direcao.dff",
         "sizeBytes": 772096,
-        "sha256": "17e847a619b6f4a123a5a3203ac2d37ba0f2f1a215b54417687257be176b371e",
+        "sha256": "b20019ead99c2df848149a5deee510b13c65974cafd10e264d9eddf07724c564",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
-          "start": 72370,
-          "sizeBytes": 205584,
-          "archiveSizeBytes": 1029633,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v79-alcatraz-tiles/NOVA-MODS-v79-alcatraz-tiles.zip",
+          "start": 72374,
+          "sizeBytes": 205663,
+          "archiveSizeBytes": 1029531,
           "compression": 8
         }
       },
       {
         "name": "eb26_paraquedismo.dff",
         "sizeBytes": 294912,
-        "sha256": "d3cd5d88d9569d58d024a0532eb699a9ddaa944789db688295c94cd7c5dde5dc",
+        "sha256": "24bddbae5972fdd85415ccefa9720b86b09baa11bdfe065e3403ee21d584909c",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
-          "start": 278005,
-          "sizeBytes": 82473,
-          "archiveSizeBytes": 1029633,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v79-alcatraz-tiles/NOVA-MODS-v79-alcatraz-tiles.zip",
+          "start": 278088,
+          "sizeBytes": 82655,
+          "archiveSizeBytes": 1029531,
           "compression": 8
         }
       },
       {
         "name": "eb26_obstaculos.dff",
         "sizeBytes": 208896,
-        "sha256": "820189834ba748de98ab9a1736452dbfc0911f6bc3ed1eb8c9bd43c3c51bc733",
+        "sha256": "6de6fdcff5b722a4d107a94bddf393a25895c1add370bc1f6c997e93826a57ec",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
-          "start": 360527,
-          "sizeBytes": 92231,
-          "archiveSizeBytes": 1029633,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v79-alcatraz-tiles/NOVA-MODS-v79-alcatraz-tiles.zip",
+          "start": 360792,
+          "sizeBytes": 92242,
+          "archiveSizeBytes": 1029531,
           "compression": 8
         }
       },
       {
         "name": "eb26_taf.dff",
-        "sizeBytes": 1200128,
-        "sha256": "b1b23da4a75807f92ee118c75c138b86b98faef063557719577d97419ed72188",
+        "sizeBytes": 1198080,
+        "sha256": "77b34a02537271e39957b9d05027fdf187d75756246c757fde0fefa80917ed0f",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
-          "start": 452800,
-          "sizeBytes": 294868,
-          "archiveSizeBytes": 1029633,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v79-alcatraz-tiles/NOVA-MODS-v79-alcatraz-tiles.zip",
+          "start": 453076,
+          "sizeBytes": 294304,
+          "archiveSizeBytes": 1029531,
           "compression": 8
         }
       },
       {
         "name": "eb26_tiros.dff",
         "sizeBytes": 1073152,
-        "sha256": "3ad17547c97b871f0196f3ca1a14798530887f2b6f1d96f362e40c9ef4a87248",
+        "sha256": "658e923e8c39c9a0250b97a68bad423a7b75be998f28eb89aa9e1504be9a2513",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v78-alcatraz-tiles/NOVA-MODS-v78-alcatraz-tiles.zip",
-          "start": 747712,
-          "sizeBytes": 281522,
-          "archiveSizeBytes": 1029633,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v79-alcatraz-tiles/NOVA-MODS-v79-alcatraz-tiles.zip",
+          "start": 747424,
+          "sizeBytes": 281708,
+          "archiveSizeBytes": 1029531,
           "compression": 8
         }
       }
@@ -23728,6 +23728,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-12T16:58:46.488304+00:00"
+    "updatedAt": "2026-12-12T18:28:28.999304+00:00"
   }
 }
