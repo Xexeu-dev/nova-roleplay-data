@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 79,
-  "updatedAt": "2026-12-13T01:44:22.678Z",
+  "updatedAt": "2026-12-13T02:36:32.984Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 170,
+      "dataVersion": 171,
       "publicationId": "f6b034d2-5954-4a6b-9a23-b9b87e277b92",
-      "updatedAt": "2026-12-13T01:44:22.678Z",
+      "updatedAt": "2026-12-13T02:36:32.984Z",
       "distributionMode": "official",
       "files": [
         {
@@ -19165,33 +19165,33 @@
         },
         {
           "path": "modloader/zz-NOVA-ANIMACOES-OBRIGATORIAS/anim/ped.ifp",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v167-animations/ped.ifp",
-          "sha256": "dc15fcc0284c142be5ac5084350288d08a338fde523ac3575fbaf7d8d7a84dd7",
-          "sizeBytes": 3909832
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v171-original/ped.ifp",
+          "sha256": "f7483f49080a0f833dc73ef09aa2224f99a9e90757fa5c2b7db5505cbef33eac",
+          "sizeBytes": 1433248
         },
         {
           "path": "modloader/zz-NOVA-ANIMACOES-OBRIGATORIAS/beach.ifp",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v167-animations/beach.ifp",
-          "sha256": "249f4d811177c0874b7886f9b75bae016298b6a8a00412330f6931aeb851d2ca",
-          "sizeBytes": 49774
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v171-original/beach.ifp",
+          "sha256": "de1f0bd516283c5adcbd2c40be021efcff58b0cf838ffb414407c4f7392351b2",
+          "sizeBytes": 44124
         },
         {
           "path": "modloader/zz-NOVA-ANIMACOES-OBRIGATORIAS/parachute.ifp",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v167-animations/parachute.ifp",
-          "sha256": "19dfca2d2b7143076347f753295c1de7e852a8865fd78349841fce49a011fed1",
-          "sizeBytes": 154152
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v171-original/parachute.ifp",
+          "sha256": "20912745432ad4b4416bd6b77c69a93c5f894e280e608a1725c58c84c8988666",
+          "sizeBytes": 147782
         },
         {
           "path": "modloader/zz-NOVA-ANIMACOES-OBRIGATORIAS/wayfarer.ifp",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v167-animations/wayfarer.ifp",
-          "sha256": "2c83d2c8d28b4c3ca5b6afc42b06a37efdb4ab48392153388e3bca397c5c6cc4",
-          "sizeBytes": 63810
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v171-original/wayfarer.ifp",
+          "sha256": "d2edcd63632897550c821a006d202cf8c0904d5f16a2cb60e9b548758ac713af",
+          "sizeBytes": 63474
         },
         {
           "path": "modloader/zz-NOVA-ANIMACOES-OBRIGATORIAS/dam_jump.ifp",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v167-animations/dam_jump.ifp",
-          "sha256": "57675534e56d236ef1e8db99c6b156e599f978c560c23473d7397b3641d802bb",
-          "sizeBytes": 68264
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v171-original/dam_jump.ifp",
+          "sha256": "ee03d9d37285535a77c4d59d0a4eeec0bd31fe97c0ec57242976203f5cae382e",
+          "sizeBytes": 59102
         },
         {
           "path": "modloader/zz-NOVA-ANIMACOES-OBRIGATORIAS/creditos.txt",
@@ -20339,7 +20339,7 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2602717048,
+      "totalBytes": 2600218946,
       "publishedAt": "2026-12-12T10:51:22.486941+00:00",
       "notes": "Alcatraz com interior, fabrica de placas, escada de resgate e colisoes."
     }
