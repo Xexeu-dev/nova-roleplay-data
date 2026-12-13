@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 79,
-  "updatedAt": "2026-12-13T10:40:17.542Z",
+  "updatedAt": "2026-12-13T11:51:58.438Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 174,
-      "publicationId": "nova-pf-camera-174",
-      "updatedAt": "2026-12-13T10:40:17.542Z",
+      "dataVersion": 175,
+      "publicationId": "nova-pf-estacao-175",
+      "updatedAt": "2026-12-13T11:51:58.438Z",
       "distributionMode": "official",
       "files": [
         {
@@ -5971,9 +5971,9 @@
         },
         {
           "path": "data/maps/SF/SFSe.ipl",
-          "sizeBytes": 53363,
-          "sha256": "5d1a0fd6aeb9cf0df5abcee8e2e5affec884eeaac67002a620abc8488940a21c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-camera-174/5d1a0fd6aeb9cf0df5abcee8e2e5affec884eeaac67002a620abc8488940a21c-SFSe.ipl"
+          "sizeBytes": 53359,
+          "sha256": "a04ff8e238acd0de906d903225741b779a73ce8206a13ff034fcdfa2a768ebd5",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/a04ff8e238acd0de906d903225741b779a73ce8206a13ff034fcdfa2a768ebd5-SFSe.ipl"
         },
         {
           "path": "data/maps/SF/SFw.ide",
@@ -16609,15 +16609,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "sizeBytes": 3393,
-          "sha256": "a8dcb991b0a8e52bf6b6d2ceaed46a14b2cf095d9ee8839a08aea548ad747cca",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-173/a8dcb991b0a8e52bf6b6d2ceaed46a14b2cf095d9ee8839a08aea548ad747cca-CUSTOM.ide"
+          "sizeBytes": 3432,
+          "sha256": "6e111da263d756ba2a578a35326ffc03e962cf5598abe0440d23f1651867bf4b",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-estacao-175/6e111da263d756ba2a578a35326ffc03e962cf5598abe0440d23f1651867bf4b-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 125046784,
-          "sha256": "d71de9efacc769fdc39036f45053bcb75f5acc789ff0cf9509da072d3819e672",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-camera-174/d71de9efacc769fdc39036f45053bcb75f5acc789ff0cf9509da072d3819e672-custom.img"
+          "sizeBytes": 125067264,
+          "sha256": "74ec1d887d2902762d530f5b537b027d5ca96ad4eea6e20bd13b564f31eebe42",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-estacao-175/74ec1d887d2902762d530f5b537b027d5ca96ad4eea6e20bd13b564f31eebe42-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -20345,9 +20345,9 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2656936215,
-      "publishedAt": "2026-12-13T10:40:17.542Z",
-      "notes": "Ajuste de câmera nos corredores da Polícia Federal e da placa da garagem."
+      "totalBytes": 2656956730,
+      "publishedAt": "2026-12-13T11:51:58.438Z",
+      "notes": "Policia Federal na estacao de San Fierro e restauracao da antiga garagem."
     }
   },
   "minimumGameBuild": 302,
