@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 80,
-  "updatedAt": "2026-12-13T16:57:59.640Z",
+  "updatedAt": "2026-12-13T18:08:33.896Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 178,
-      "publicationId": "nova-pc-hmenu-178",
-      "updatedAt": "2026-12-13T16:57:59.640Z",
+      "dataVersion": 179,
+      "publicationId": "nova-pc-input-179",
+      "updatedAt": "2026-12-13T18:08:33.896Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16435,9 +16435,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 36034,
-          "sha256": "348ed1e3b27e472a7aad5fef3e015ac597abdd8628908b9a4c0546d60d254373",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-hmenu-178/348ed1e3b27e472a7aad5fef3e015ac597abdd8628908b9a4c0546d60d254373-NOVA-Phone.lua"
+          "sizeBytes": 37030,
+          "sha256": "db638d2760ce742eda572b2172450dfae8f6aaf0c4cdcce268ba4088b70cc52c",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-input-179/db638d2760ce742eda572b2172450dfae8f6aaf0c4cdcce268ba4088b70cc52c-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -17833,9 +17833,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Hud.lua",
-          "sha256": "41be348dd9615093ad1c9dbf5ca672bbe906d3a189c4138d5b2d8e7f7fe05fb0",
-          "sizeBytes": 8858,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/41be348dd9615093ad1c9dbf5ca672bbe906d3a189c4138d5b2d8e7f7fe05fb0-NOVA-Hud.lua"
+          "sha256": "02ec840dd9a9c1809121dc79d90a83c1e6a9a4adb9bb26fce4cccf47e8385faf",
+          "sizeBytes": 8956,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-input-179/02ec840dd9a9c1809121dc79d90a83c1e6a9a4adb9bb26fce4cccf47e8385faf-NOVA-Hud.lua"
         },
         {
           "path": "MoonLoader/resource/nova-hud/nova-n.png",
@@ -18031,9 +18031,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Navigation.lua",
-          "sha256": "a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5",
-          "sizeBytes": 11386,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v132-gameplay-dec03/a4f28e938dd5c0ba8e9d70c591f6cc218f6edb4797a923f71e9ec04e9dc42ee5-NOVA-Navigation.lua"
+          "sha256": "c904290e17784001a0903d39cc732662869f29fb9fa42ea80f4e22e0e4b272f0",
+          "sizeBytes": 11484,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-input-179/c904290e17784001a0903d39cc732662869f29fb9fa42ea80f4e22e0e4b272f0-NOVA-Navigation.lua"
         },
         {
           "path": "MoonLoader/lib/NOVA-Workshop.lua",
@@ -20297,9 +20297,9 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2666082456,
-      "publishedAt": "2026-12-13T16:57:59.640Z",
-      "notes": "Menus: libera H e movimento ao fechar a interface."
+      "totalBytes": 2666083648,
+      "publishedAt": "2026-12-13T18:08:33.896Z",
+      "notes": "PC: HUD e GPS somente visuais. Controle de foco nos menus e chat nativo do SA-MP."
     }
   },
   "minimumGameBuild": 302,
