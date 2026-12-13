@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 79,
-  "updatedAt": "2026-12-12T23:56:44.751Z",
+  "updatedAt": "2026-12-13T00:56:18.675Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 168,
+      "dataVersion": 169,
       "publicationId": "f6b034d2-5954-4a6b-9a23-b9b87e277b92",
-      "updatedAt": "2026-12-12T23:56:44.751Z",
+      "updatedAt": "2026-12-13T00:56:18.675Z",
       "distributionMode": "official",
       "files": [
         {
@@ -8791,9 +8791,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/bravura/bravura.dff",
-          "sizeBytes": 12462084,
-          "sha256": "5a8c7551de0e6ec12d400bc8ac8b7892726f1d4e4f43f26866007cc37bd9ed2e",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v106-nov27-corrections/5a8c7551de0e6ec12d400bc8ac8b7892726f1d4e4f43f26866007cc37bd9ed2e-bravura.dff"
+          "sizeBytes": 9359100,
+          "sha256": "b140e161e247da885700b4b5d3c8298ba1594af915961caf12b79e94151054cb",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/b140e161e247da885700b4b5d3c8298ba1594af915961caf12b79e94151054cb-bravura.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/bravura/bravura.txd",
@@ -8923,9 +8923,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/linerun/linerun.dff",
-          "sizeBytes": 48740352,
-          "sha256": "f5ba62665de228cdba608cd39f0679493eeb178ddb22b87862bc785d2076b502",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v4-d7210caf/f5ba62665de228cdba608cd39f0679493eeb178ddb22b87862bc785d2076b502-linerun.dff"
+          "sizeBytes": 21281484,
+          "sha256": "9758ec9f35d964685f5124c968acd01c613e31f76b77282206d2b60ce0cae683",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/9758ec9f35d964685f5124c968acd01c613e31f76b77282206d2b60ce0cae683-linerun.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/linerun/linerun.txd",
@@ -16747,15 +16747,15 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/copcarru/copcarru.dff",
-          "sizeBytes": 12875776,
-          "sha256": "a654518ffda58aee51e59bb969bfa9b4bb02496e71a65ecc772566935cc08971",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v57-native-hud-wheels-8a2cf618/a654518ffda58aee51e59bb969bfa9b4bb02496e71a65ecc772566935cc08971-copcarru.dff"
+          "sizeBytes": 8904676,
+          "sha256": "f086711e47d2ad25507751455e36c1e87c396dc0441e33fe894f927922137723",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/f086711e47d2ad25507751455e36c1e87c396dc0441e33fe894f927922137723-copcarru.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/copcarru/copcarru.txd",
-          "sha256": "0193fa7000e02f8435ec843abc1cbb857dad6f1b057673ba2252ad4a03f816d6",
-          "sizeBytes": 6264284,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v46-corporacoes-cde80882/0193fa7000e02f8435ec843abc1cbb857dad6f1b057673ba2252ad4a03f816d6-copcarru.txd"
+          "sha256": "77f0236dff9c855822721fabcb68944d6b5237ad9d0cc45e9c0d0bb5b86a66fc",
+          "sizeBytes": 4167128,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/77f0236dff9c855822721fabcb68944d6b5237ad9d0cc45e9c0d0bb5b86a66fc-copcarru.txd"
         },
         {
           "path": "modloader/NOVA-VEICULOS/copcarla/copcarla.dff",
@@ -16801,9 +16801,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/copbike/copbike.txd",
-          "sizeBytes": 55407896,
-          "sha256": "63f02baf1f0cda976185db89fada2164b89efc8495acef18d033e206737838a5",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v13-policia-a6db45b9/63f02baf1f0cda976185db89fada2164b89efc8495acef18d033e206737838a5-copbike.txd"
+          "sizeBytes": 31814936,
+          "sha256": "10d6c70ca5b946df3d189297935e2a14d4564f455f3e56380739efbbfb7f812e",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/10d6c70ca5b946df3d189297935e2a14d4564f455f3e56380739efbbfb7f812e-copbike.txd"
         },
         {
           "path": "modloader/NOVA-VEICULOS/patriot/patriot.dff",
@@ -16951,9 +16951,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/infernus/infernus.dff",
-          "sizeBytes": 12169216,
-          "sha256": "a444019851e8b5a142bb75d4bceb10276f09456fda7eb79d2df58c324ceb97ac",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v57-native-hud-wheels-8a2cf618/a444019851e8b5a142bb75d4bceb10276f09456fda7eb79d2df58c324ceb97ac-infernus.dff"
+          "sizeBytes": 8416816,
+          "sha256": "3e843502edb932802efa141e38bdf7d3f9232c975e5e6d16f8c2bdef90854b08",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/3e843502edb932802efa141e38bdf7d3f9232c975e5e6d16f8c2bdef90854b08-infernus.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/infernus/infernus.txd",
@@ -17071,9 +17071,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/monsterb/monsterb.txd",
-          "sha256": "d5eb9860fa5efd1f06317dd739194dcfe7212d16eb7a19f2c803983c0412aeb4",
-          "sizeBytes": 8334252,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v22-veiculos-612bebdb/d5eb9860fa5efd1f06317dd739194dcfe7212d16eb7a19f2c803983c0412aeb4-monsterb.txd"
+          "sha256": "6e1cdf3e67b112180d28a4b2545816bce4b03f765ced071a362dcc0b21f67031",
+          "sizeBytes": 4139940,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/6e1cdf3e67b112180d28a4b2545816bce4b03f765ced071a362dcc0b21f67031-monsterb.txd"
         },
         {
           "path": "modloader/NOVA-VEICULOS/club/club.dff",
@@ -17101,9 +17101,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/euros/euros.dff",
-          "sizeBytes": 49235968,
-          "sha256": "b51289c290dbeb972737c10af1077a5e92d472b090a96969be3d5d909c9c41ea",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v106-nov27-corrections/b51289c290dbeb972737c10af1077a5e92d472b090a96969be3d5d909c9c41ea-euros.dff"
+          "sizeBytes": 17781480,
+          "sha256": "577a552c0ae1eb71239a42901c0369989c753bc9e5ead187c4e68b95e8ba65ac",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/577a552c0ae1eb71239a42901c0369989c753bc9e5ead187c4e68b95e8ba65ac-euros.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/euros/euros.txd",
@@ -17149,15 +17149,15 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/supergt/supergt.dff",
-          "sizeBytes": 15474688,
-          "sha256": "d730f143ce77308487c88907fb871bf2f12fe4abc4ae85c4bc6657219183a6c1",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/assentos-creta-ford-gt40/d730f143ce77308487c88907fb871bf2f12fe4abc4ae85c4bc6657219183a6c1-supergt.dff"
+          "sizeBytes": 9691028,
+          "sha256": "e40241aa8e21a22874ff49d2bf1b15922b07cb7e80ba1f32f5825ec45563b997",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/e40241aa8e21a22874ff49d2bf1b15922b07cb7e80ba1f32f5825ec45563b997-supergt.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/supergt/supergt.txd",
-          "sha256": "b25fe45461373fbd60851faae39825970d5185a595762d26c46d211b3b02b80d",
-          "sizeBytes": 9990192,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v22-veiculos-612bebdb/b25fe45461373fbd60851faae39825970d5185a595762d26c46d211b3b02b80d-supergt.txd"
+          "sha256": "e94f88b4c0d43af980805a649f48ac67b56127c11250809526282e80998d28c9",
+          "sizeBytes": 7893036,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/e94f88b4c0d43af980805a649f48ac67b56127c11250809526282e80998d28c9-supergt.txd"
         },
         {
           "path": "modloader/NOVA-VEICULOS/stallion/stallion.dff",
@@ -17179,9 +17179,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/camper/camper.txd",
-          "sha256": "5266e99fc420ca275fd46494a4727fb57fd3f91499c2a629f83355986c214f8d",
-          "sizeBytes": 8938816,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v22-veiculos-612bebdb/5266e99fc420ca275fd46494a4727fb57fd3f91499c2a629f83355986c214f8d-camper.txd"
+          "sha256": "bf7e4413e40e37f224c5c7888600fde4fc0cd29875827ab1aa7eacda560fff52",
+          "sizeBytes": 6841660,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/bf7e4413e40e37f224c5c7888600fde4fc0cd29875827ab1aa7eacda560fff52-camper.txd"
         },
         {
           "path": "modloader/NOVA-VEICULOS/kart/kart.dff",
@@ -17521,9 +17521,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/merit/merit.dff",
-          "sizeBytes": 23801856,
-          "sha256": "4a1ea398151120ca07fddc5c6b8929b12a758b382e59aaa81e378d15cb1ce028",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v106-nov27-corrections/4a1ea398151120ca07fddc5c6b8929b12a758b382e59aaa81e378d15cb1ce028-merit.dff"
+          "sizeBytes": 11851772,
+          "sha256": "6662c6bab693a59c941ec670aa8bdf524461aec43313f07160145b745f49e04f",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/6662c6bab693a59c941ec670aa8bdf524461aec43313f07160145b745f49e04f-merit.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/merit/merit.txd",
@@ -17725,15 +17725,15 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/sentinel/sentinel.dff",
-          "sizeBytes": 12410880,
-          "sha256": "a181e56d6abf964169de603e7864f96b178091fb42b3cb83a09ed2aec919862c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v57-native-hud-wheels-8a2cf618/a181e56d6abf964169de603e7864f96b178091fb42b3cb83a09ed2aec919862c-sentinel.dff"
+          "sizeBytes": 8593904,
+          "sha256": "1097ad190e16cbe22be08947537733200718de345c72840853e3da5e13c5ff5f",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/1097ad190e16cbe22be08947537733200718de345c72840853e3da5e13c5ff5f-sentinel.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/sentinel/sentinel.txd",
-          "sha256": "5fa34d7a13800ee41164141b3c95bcd3c7bef85b95ba036aa067ed008fcaf9c2",
-          "sizeBytes": 5883316,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v53-stafford-stability-b84940fd/5fa34d7a13800ee41164141b3c95bcd3c7bef85b95ba036aa067ed008fcaf9c2-sentinel.txd"
+          "sha256": "a67b89c7f5345fba0fa7b5428421b96dd0d3624dcd17d99e70e8d77a3f34662b",
+          "sizeBytes": 3786160,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/a67b89c7f5345fba0fa7b5428421b96dd0d3624dcd17d99e70e8d77a3f34662b-sentinel.txd"
         },
         {
           "path": "modloader/NOVA-VEICULOS/stafford/stafford.dff",
@@ -17833,9 +17833,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/landstal/landstal.dff",
-          "sizeBytes": 26077184,
-          "sha256": "f9ee2b0df021877487d23a38f80abf6d647213724ea640a8870bf793979b651a",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v57-native-hud-wheels-8a2cf618/f9ee2b0df021877487d23a38f80abf6d647213724ea640a8870bf793979b651a-landstal.dff"
+          "sizeBytes": 19019496,
+          "sha256": "5163a7706ea9e5df09fb8906aaa128f55083440c1f20df91585b7e75bd35aaaa",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/5163a7706ea9e5df09fb8906aaa128f55083440c1f20df91585b7e75bd35aaaa-landstal.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/landstal/landstal.txd",
@@ -17845,9 +17845,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/peren/peren.dff",
-          "sizeBytes": 17666048,
-          "sha256": "9031e9fd3f8c9cb93b175f894e0f497147b0f00ad4b4c5c58928c9f2fe747ba3",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v57-native-hud-wheels-8a2cf618/9031e9fd3f8c9cb93b175f894e0f497147b0f00ad4b4c5c58928c9f2fe747ba3-peren.dff"
+          "sizeBytes": 9665568,
+          "sha256": "4aa3d2b3a11c242a66aa1a2feeb089879e9df4d316e4dc4e8f9c84d507db3631",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/4aa3d2b3a11c242a66aa1a2feeb089879e9df4d316e4dc4e8f9c84d507db3631-peren.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/peren/peren.txd",
@@ -17857,9 +17857,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/regina/regina.dff",
-          "sizeBytes": 16095934,
-          "sha256": "d0cd57790acf209cb7b9a584a941ffba1a671e0614f5c80a51d611f479ffeede",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/assentos-creta-ford-gt40/d0cd57790acf209cb7b9a584a941ffba1a671e0614f5c80a51d611f479ffeede-regina.dff"
+          "sizeBytes": 9174566,
+          "sha256": "f22739f3005e571f6260b84dc6a215fc816029b0f45895bdde4722d70f6fff7d",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/f22739f3005e571f6260b84dc6a215fc816029b0f45895bdde4722d70f6fff7d-regina.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/regina/regina.txd",
@@ -18589,9 +18589,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/willard/willard.dff",
-          "sizeBytes": 13593446,
-          "sha256": "463a11d2be9e34fb89e70d398b52ce39d501679e2dedd14ce1be71bd848c0cba",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v134-sw4-willard/463a11d2be9e34fb89e70d398b52ce39d501679e2dedd14ce1be71bd848c0cba-willard.dff"
+          "sizeBytes": 9917030,
+          "sha256": "95cf4523181444ecffcf1e207530d2984398bf8dbb0e5eead72e745403e915a1",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/95cf4523181444ecffcf1e207530d2984398bf8dbb0e5eead72e745403e915a1-willard.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/willard/willard.txd",
@@ -18697,9 +18697,9 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/topfun/topfun.txd",
-          "sizeBytes": 36964264,
-          "sha256": "605bc6e9c9afe2f12b26f7e66357078ebca7e864f3d12608d00f7cbbcbf414ee",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v140-mercado-van/605bc6e9c9afe2f12b26f7e66357078ebca7e864f3d12608d00f7cbbcbf414ee-topfun.txd"
+          "sizeBytes": 11798440,
+          "sha256": "1d0266dbcabc37a47d7ee3affe932e9e7a720309bb5f757d0e3b436fe22c5272",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/1d0266dbcabc37a47d7ee3affe932e9e7a720309bb5f757d0e3b436fe22c5272-topfun.txd"
         },
         {
           "path": "CREDITOS-MODS/mercado-livre-van/creditos.txt",
@@ -18865,9 +18865,9 @@
         },
         {
           "path": "modloader/NOVA-VEHICLES/tahoma.dff",
-          "sizeBytes": 18252452,
-          "sha256": "6779d28950b9bba73fe19c91cb513f6d64e48d916cb5fb2f7a52d20d4daa09d5",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v149-models/6779d28950b9bba73fe19c91cb513f6d64e48d916cb5fb2f7a52d20d4daa09d5-tahoma.dff"
+          "sizeBytes": 10023672,
+          "sha256": "76a434e637f1395e33080ab914622330c94fc6df66ed16828a721dbe57e7996a",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/76a434e637f1395e33080ab914622330c94fc6df66ed16828a721dbe57e7996a-tahoma.dff"
         },
         {
           "path": "modloader/NOVA-VEHICLES/tahoma.txd",
@@ -18877,9 +18877,9 @@
         },
         {
           "path": "modloader/NOVA-VEHICLES/bobcat.dff",
-          "sizeBytes": 27834431,
-          "sha256": "578a800fc5c34db337db01ae6a1be8d2a751ca7c4bda635d502c479b44a16652",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v149-models/578a800fc5c34db337db01ae6a1be8d2a751ca7c4bda635d502c479b44a16652-bobcat.dff"
+          "sizeBytes": 15686863,
+          "sha256": "a618b997963c8bb32a3e09980d70032f36b11ee9aef507efe4ea184f0fd390fc",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v169-vehicle-streaming/a618b997963c8bb32a3e09980d70032f36b11ee9aef507efe4ea184f0fd390fc-bobcat.dff"
         },
         {
           "path": "modloader/NOVA-VEHICLES/bobcat.txd",
@@ -20339,7 +20339,7 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2787938108,
+      "totalBytes": 2589273528,
       "publishedAt": "2026-12-12T10:51:22.486941+00:00",
       "notes": "Alcatraz com interior, fabrica de placas, escada de resgate e colisoes."
     }
