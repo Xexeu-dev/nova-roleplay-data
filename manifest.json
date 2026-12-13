@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 80,
-  "updatedAt": "2026-12-13T19:25:01.562Z",
+  "updatedAt": "2026-12-13T20:05:08.276Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 181,
-      "publicationId": "nova-pc-maplimits-181",
-      "updatedAt": "2026-12-13T19:25:01.562Z",
+      "dataVersion": 182,
+      "publicationId": "nova-pc-click-182",
+      "updatedAt": "2026-12-13T20:05:08.276Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16435,9 +16435,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 37030,
-          "sha256": "db638d2760ce742eda572b2172450dfae8f6aaf0c4cdcce268ba4088b70cc52c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-input-179/db638d2760ce742eda572b2172450dfae8f6aaf0c4cdcce268ba4088b70cc52c-NOVA-Phone.lua"
+          "sizeBytes": 37489,
+          "sha256": "17bacd7e1ff9f0128f2b314a38e65899c4ea36451a0a70b3d9f752966a42b016",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-click-182/17bacd7e1ff9f0128f2b314a38e65899c4ea36451a0a70b3d9f752966a42b016-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -20298,9 +20298,9 @@
         "MoonLoader/NOVA-MapLimits.lua"
       ],
       "mods": [],
-      "totalBytes": 2666088283,
-      "publishedAt": "2026-12-13T19:25:01.562Z",
-      "notes": "PC: suporte a 2000 remocoes em todas as Datas, inclusive personalizada."
+      "totalBytes": 2666088742,
+      "publishedAt": "2026-12-13T20:05:08.276Z",
+      "notes": "PC: corrige tratamento de cliques e arraste no celular e menus HTML da NOVA."
     }
   },
   "minimumGameBuild": 302,
