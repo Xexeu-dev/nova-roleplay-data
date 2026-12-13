@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 80,
-  "updatedAt": "2026-12-13T15:24:53.094Z",
+  "updatedAt": "2026-12-13T16:57:59.640Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 177,
-      "publicationId": "nova-pc-alcatraz-177",
-      "updatedAt": "2026-12-13T15:24:53.094Z",
+      "dataVersion": 178,
+      "publicationId": "nova-pc-hmenu-178",
+      "updatedAt": "2026-12-13T16:57:59.640Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16435,9 +16435,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 35788,
-          "sha256": "d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v136-notices-dec06/d84626f77b74a2e78bb2aceb43c2a2e2788c527009c202d3ef94a2d7283358b4-NOVA-Phone.lua"
+          "sizeBytes": 36034,
+          "sha256": "348ed1e3b27e472a7aad5fef3e015ac597abdd8628908b9a4c0546d60d254373",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-hmenu-178/348ed1e3b27e472a7aad5fef3e015ac597abdd8628908b9a4c0546d60d254373-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -20297,9 +20297,9 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2666082210,
-      "publishedAt": "2026-12-13T15:24:53.094Z",
-      "notes": "Alcatraz: carregamento gradual e texturas separadas da base do Exercito."
+      "totalBytes": 2666082456,
+      "publishedAt": "2026-12-13T16:57:59.640Z",
+      "notes": "Menus: libera H e movimento ao fechar a interface."
     }
   },
   "minimumGameBuild": 302,
