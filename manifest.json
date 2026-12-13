@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 80,
-  "updatedAt": "2026-12-13T18:08:33.896Z",
+  "updatedAt": "2026-12-13T19:21:16.947Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 179,
-      "publicationId": "nova-pc-input-179",
-      "updatedAt": "2026-12-13T18:08:33.896Z",
+      "dataVersion": 180,
+      "publicationId": "nova-pc-maplimits-180",
+      "updatedAt": "2026-12-13T19:21:16.947Z",
       "distributionMode": "official",
       "files": [
         {
@@ -19156,6 +19156,12 @@
           "sizeBytes": 1835300,
           "sha256": "5220c832fe6c5ba08d457df50a16a35271a51cad2bf49e8c8677a13688d0999e",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-dec13-172/5220c832fe6c5ba08d457df50a16a35271a51cad2bf49e8c8677a13688d0999e-dancing.ifp"
+        },
+        {
+          "path": "MoonLoader/NOVA-MapLimits.lua",
+          "sha256": "76db982e781b32cf66884b677b9ee8059269048f69ec421dd68244337470524b",
+          "sizeBytes": 4613,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-maplimits-180/76db982e781b32cf66884b677b9ee8059269048f69ec421dd68244337470524b-NOVA-MapLimits.lua"
         }
       ],
       "deletes": [
@@ -20297,9 +20303,9 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2666083648,
-      "publishedAt": "2026-12-13T18:08:33.896Z",
-      "notes": "PC: HUD e GPS somente visuais. Controle de foco nos menus e chat nativo do SA-MP."
+      "totalBytes": 2666088261,
+      "publishedAt": "2026-12-13T19:21:16.947Z",
+      "notes": "PC: suporte a 2000 remocoes de mapa, com protecao contra duplicatas."
     }
   },
   "minimumGameBuild": 302,
