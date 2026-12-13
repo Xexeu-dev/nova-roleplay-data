@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 80,
-  "updatedAt": "2026-12-13T14:07:56.645Z",
+  "updatedAt": "2026-12-13T15:24:53.094Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 176,
-      "publicationId": "nova-pf-frota-176",
-      "updatedAt": "2026-12-13T13:59:54.216Z",
+      "dataVersion": 177,
+      "publicationId": "nova-pc-alcatraz-177",
+      "updatedAt": "2026-12-13T15:24:53.094Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16561,15 +16561,15 @@
         },
         {
           "path": "SAMP/CUSTOM.ide",
-          "sizeBytes": 3432,
-          "sha256": "6e111da263d756ba2a578a35326ffc03e962cf5598abe0440d23f1651867bf4b",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-estacao-175/6e111da263d756ba2a578a35326ffc03e962cf5598abe0440d23f1651867bf4b-CUSTOM.ide"
+          "sizeBytes": 3344,
+          "sha256": "d2a1f7108c59815b6da232adb55da647960a7bc7da47033dac6f2dac408a7d37",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-alcatraz-177/d2a1f7108c59815b6da232adb55da647960a7bc7da47033dac6f2dac408a7d37-CUSTOM.ide"
         },
         {
           "path": "SAMP/custom.img",
-          "sizeBytes": 125067264,
-          "sha256": "74ec1d887d2902762d530f5b537b027d5ca96ad4eea6e20bd13b564f31eebe42",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-estacao-175/74ec1d887d2902762d530f5b537b027d5ca96ad4eea6e20bd13b564f31eebe42-custom.img"
+          "sizeBytes": 101677056,
+          "sha256": "2523ffd315cc1636774f23fc60710c00f964129d42b1b2a5e58de728ef11eb51",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-alcatraz-177/2523ffd315cc1636774f23fc60710c00f964129d42b1b2a5e58de728ef11eb51-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -18019,9 +18019,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "sha256": "4b39787039e6e858f9811e14ad0047fa2b07e7b17aefd6a5b5c0fc0c22922e4e",
-          "sizeBytes": 4793,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v170-m7/4b39787039e6e858f9811e14ad0047fa2b07e7b17aefd6a5b5c0fc0c22922e4e-NOVA-Mansao.lua"
+          "sha256": "e4238928f89bc784e89e91b130f470c32404e317ea9e86dc410fbf5b2ab200fe",
+          "sizeBytes": 4868,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-alcatraz-177/e4238928f89bc784e89e91b130f470c32404e317ea9e86dc410fbf5b2ab200fe-NOVA-Mansao.lua"
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -20297,9 +20297,9 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2689472431,
-      "publishedAt": "2026-12-13T13:59:54.216Z",
-      "notes": "Frota da Policia Federal: Corolla, Opala, Trailblazer e Novator."
+      "totalBytes": 2666082210,
+      "publishedAt": "2026-12-13T15:24:53.094Z",
+      "notes": "Alcatraz: carregamento gradual e texturas separadas da base do Exercito."
     }
   },
   "minimumGameBuild": 302,
