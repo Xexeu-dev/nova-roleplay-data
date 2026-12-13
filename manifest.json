@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 80,
-  "updatedAt": "2026-12-13T19:21:16.947Z",
+  "updatedAt": "2026-12-13T19:25:01.562Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 180,
-      "publicationId": "nova-pc-maplimits-180",
-      "updatedAt": "2026-12-13T19:21:16.947Z",
+      "dataVersion": 181,
+      "publicationId": "nova-pc-maplimits-181",
+      "updatedAt": "2026-12-13T19:25:01.562Z",
       "distributionMode": "official",
       "files": [
         {
@@ -18019,9 +18019,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Mansao.lua",
-          "sha256": "e4238928f89bc784e89e91b130f470c32404e317ea9e86dc410fbf5b2ab200fe",
-          "sizeBytes": 4868,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-alcatraz-177/e4238928f89bc784e89e91b130f470c32404e317ea9e86dc410fbf5b2ab200fe-NOVA-Mansao.lua"
+          "sha256": "8d9c59fc423108dd95d50f045c584f6e4962c9c7c3eca045a9f9491c92afbe04",
+          "sizeBytes": 9503,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-maplimits-181/8d9c59fc423108dd95d50f045c584f6e4962c9c7c3eca045a9f9491c92afbe04-NOVA-Mansao.lua"
         },
         {
           "path": "MoonLoader/NOVA-Reticle.lua",
@@ -19156,12 +19156,6 @@
           "sizeBytes": 1835300,
           "sha256": "5220c832fe6c5ba08d457df50a16a35271a51cad2bf49e8c8677a13688d0999e",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-dec13-172/5220c832fe6c5ba08d457df50a16a35271a51cad2bf49e8c8677a13688d0999e-dancing.ifp"
-        },
-        {
-          "path": "MoonLoader/NOVA-MapLimits.lua",
-          "sha256": "76db982e781b32cf66884b677b9ee8059269048f69ec421dd68244337470524b",
-          "sizeBytes": 4613,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-maplimits-180/76db982e781b32cf66884b677b9ee8059269048f69ec421dd68244337470524b-NOVA-MapLimits.lua"
         }
       ],
       "deletes": [
@@ -20300,12 +20294,13 @@
         "modloader/NOVA-PLACAS/yankee.txd",
         "modloader/NOVA-PLACAS/topfun.dff",
         "modloader/NOVA-PLACAS/topfun.txd",
-        "MoonLoader/NOVA-Exercito.lua"
+        "MoonLoader/NOVA-Exercito.lua",
+        "MoonLoader/NOVA-MapLimits.lua"
       ],
       "mods": [],
-      "totalBytes": 2666088261,
-      "publishedAt": "2026-12-13T19:21:16.947Z",
-      "notes": "PC: suporte a 2000 remocoes de mapa, com protecao contra duplicatas."
+      "totalBytes": 2666088283,
+      "publishedAt": "2026-12-13T19:25:01.562Z",
+      "notes": "PC: suporte a 2000 remocoes em todas as Datas, inclusive personalizada."
     }
   },
   "minimumGameBuild": 302,
