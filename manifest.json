@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 79,
-  "updatedAt": "2026-12-13T11:51:58.438Z",
+  "dataVersion": 80,
+  "updatedAt": "2026-12-13T14:07:56.645Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -1648,13 +1648,13 @@
     },
     {
       "path": "data/handling.cfg",
-      "sizeBytes": 63824,
-      "sha256": "16ddf167bd0893d0ea627c2963ce05116aea64c44b2b017afcb556dd31ee14ea",
+      "sizeBytes": 63697,
+      "sha256": "b349a75a0b77dde91e3ec27f7d6e23b7fbf4601fa95c1fa3a07f658658229187",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v74-models/NOVA-DATA-v74-models.zip",
-        "start": 700083888,
-        "sizeBytes": 17196,
-        "archiveSizeBytes": 700118780,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+        "start": 47,
+        "sizeBytes": 19218,
+        "archiveSizeBytes": 182924603,
         "compression": 8
       }
     },
@@ -3574,13 +3574,13 @@
     },
     {
       "path": "SAMP/handling.cfg",
-      "sizeBytes": 63976,
-      "sha256": "56b6fac0a265411c1fe2cb2efbd96776bb5f9e9ae5015af6e9056e1fb366a396",
+      "sizeBytes": 63849,
+      "sha256": "67b7584fc0ddeb6a8108bd19364ec23da4d6eea24d4631a1c3b03efd955e31b6",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v74-models/NOVA-DATA-v74-models.zip",
-        "start": 700101131,
-        "sizeBytes": 17129,
-        "archiveSizeBytes": 700118780,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+        "start": 8303866,
+        "sizeBytes": 19160,
+        "archiveSizeBytes": 182924603,
         "compression": 8
       }
     },
@@ -3766,111 +3766,63 @@
     },
     {
       "path": "texdb/gta3.img",
-      "sizeBytes": 1270497280,
-      "sha256": "6fdd6b4685f5d93d7883ba253db02db3fd7fd14caf942eed2442d422129ecbd0",
+      "sizeBytes": 1289183232,
+      "sha256": "1e093080ed604e734afed98e109f16ec4ae1d3c09f8c342692bd08300d566335",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-DATA-v77-skins.zip",
-        "start": 44,
-        "sizeBytes": 556623413,
-        "archiveSizeBytes": 710050324,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-data-80/NOVA-PF-DATA-80.zip",
+        "start": 2454068,
+        "sizeBytes": 579242690,
+        "archiveSizeBytes": 581696896,
         "compression": 8
       },
       "modelDelta": {
-        "fromSha256": "87af84c9aaeb813a537e6dfe29e21feeccc590d1a618fd241393f063d196a22a",
+        "fromSha256": "6fdd6b4685f5d93d7883ba253db02db3fd7fd14caf942eed2442d422129ecbd0",
         "models": [
           {
-            "name": "dwmolc1.dff",
-            "sizeBytes": 1138688,
-            "sha256": "2093e4dc921b08be0cd7df251ca87f2e2b10812c61ad33019fde733061b7d846",
+            "name": "elegant.dff",
+            "sizeBytes": 8681472,
+            "sha256": "3266a646cdf5e132bd22af9958d140f7b9855d04b7c2e03d04b85337aa222f0e",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
               "start": 48,
-              "sizeBytes": 628761,
-              "archiveSizeBytes": 8903634,
+              "sizeBytes": 4415481,
+              "archiveSizeBytes": 8284899,
               "compression": 8
             }
           },
           {
-            "name": "dwmylc1.dff",
-            "sizeBytes": 575488,
-            "sha256": "446a55f8b84c06ba35093a396c9e62d56ac09fbb0ddfde5b73ac79650ee80e0c",
+            "name": "intruder.dff",
+            "sizeBytes": 636928,
+            "sha256": "36086611e5fc164d45b1d235480e2791c501f05184c9595383ff5ab5284d8f7d",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-              "start": 628857,
-              "sizeBytes": 261304,
-              "archiveSizeBytes": 8903634,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
+              "start": 4415578,
+              "sizeBytes": 281732,
+              "archiveSizeBytes": 8284899,
               "compression": 8
             }
           },
           {
-            "name": "hfost.dff",
-            "sizeBytes": 835584,
-            "sha256": "b75b1d251bb7801dec4d018386312f154b6076cbf78c10299e4a33250a4a85f6",
+            "name": "oceanic.dff",
+            "sizeBytes": 4448256,
+            "sha256": "06c0c6ce12d19c58339ffb6dbc0566d880ba271a19e2c060d37b092af5b6cb9e",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-              "start": 890207,
-              "sizeBytes": 396231,
-              "archiveSizeBytes": 8903634,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
+              "start": 4697358,
+              "sizeBytes": 1827144,
+              "archiveSizeBytes": 8284899,
               "compression": 8
             }
           },
           {
-            "name": "hfyst.dff",
-            "sizeBytes": 2234368,
-            "sha256": "ed1539613d98f040156519275bebfa7220f532c7e3f2583ae94f6d5aa46b9331",
+            "name": "stretch.dff",
+            "sizeBytes": 5691392,
+            "sha256": "6528df957103bda49a1cc2c4ceaf6dd83d19cf34a8ba6760e4385aef1811114e",
             "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-              "start": 1286484,
-              "sizeBytes": 1036235,
-              "archiveSizeBytes": 8903634,
-              "compression": 8
-            }
-          },
-          {
-            "name": "hmogar.dff",
-            "sizeBytes": 3559424,
-            "sha256": "c91ac72a4a02590b7803001ab7baf78ad62be9182ced62dba2c7797bc2b9ddf9",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-              "start": 2322766,
-              "sizeBytes": 1217674,
-              "archiveSizeBytes": 8903634,
-              "compression": 8
-            }
-          },
-          {
-            "name": "wmybmx.dff",
-            "sizeBytes": 899072,
-            "sha256": "f6eafb8bebadd236806519a481e00bc309052b0860f4db0d29bdc4b1297e7430",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-              "start": 3540487,
-              "sizeBytes": 379613,
-              "archiveSizeBytes": 8903634,
-              "compression": 8
-            }
-          },
-          {
-            "name": "wmycon.dff",
-            "sizeBytes": 231424,
-            "sha256": "33a676f300624f400d4938007d53dcc1a54e0e3dbdf70ce7e9aee2a9c0ff0003",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-              "start": 3920147,
-              "sizeBytes": 111783,
-              "archiveSizeBytes": 8903634,
-              "compression": 8
-            }
-          },
-          {
-            "name": "wmydrug.dff",
-            "sizeBytes": 210944,
-            "sha256": "90f918d7cba516d9d87c8ea37a4b561d3c32211c96c3e01e0a83c0e9c0c2d051",
-            "source": {
-              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/data-v77-skins/NOVA-skins-v77-delta.zip",
-              "start": 4031978,
-              "sizeBytes": 100307,
-              "archiveSizeBytes": 8903634,
+              "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
+              "start": 6524550,
+              "sizeBytes": 1760070,
+              "archiveSizeBytes": 8284899,
               "compression": 8
             }
           }
@@ -4647,61 +4599,61 @@
     },
     {
       "path": "texdb/nova_mods/nova_mods.txt",
-      "sizeBytes": 223151,
-      "sha256": "f2a52cb8a3ef14489a54c9abeb1fe77ef914b5e6f1eb16ece5943ba30e6f499f",
+      "sizeBytes": 227001,
+      "sha256": "64f040967b3df9b8ce95fca7653ecf91378c13c953e520b191e38f5546990895",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-        "start": 59,
-        "sizeBytes": 42747,
-        "archiveSizeBytes": 167005902,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+        "start": 182879736,
+        "sizeBytes": 44150,
+        "archiveSizeBytes": 182924603,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.dat",
-      "sizeBytes": 874509422,
-      "sha256": "5c029a5b686ae023e7d6136e737bb20534dace1be356df4afc3c99ec431e82ec",
+      "sizeBytes": 886990286,
+      "sha256": "8011c29b872f5e3b32a3e566fceed77076faeb6aa4c430f6e1f99b24c23f1f1a",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-        "start": 42869,
-        "sizeBytes": 163133168,
-        "archiveSizeBytes": 167005902,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+        "start": 8323089,
+        "sizeBytes": 174526361,
+        "archiveSizeBytes": 182924603,
         "compression": 8
       },
       "appendDelta": {
-        "fromSizeBytes": 863673854,
-        "fromSha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
-        "sha256": "02e51b5d8ced843f5568f8d3d22be5c6b450dd2e013e04f126876e1ecc03f034",
+        "fromSizeBytes": 874509422,
+        "fromSha256": "5c029a5b686ae023e7d6136e737bb20534dace1be356df4afc3c99ec431e82ec",
+        "sha256": "dadf0e59691b707c8c7127d77ae86a7d7fe715ed61d6d3fa78563a2972bfbf7d",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-          "start": 163943701,
-          "sizeBytes": 3061649,
-          "archiveSizeBytes": 167005902,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-data-80/NOVA-PF-DATA-80.zip",
+          "start": 40,
+          "sizeBytes": 2453984,
+          "archiveSizeBytes": 581696896,
           "compression": 8
         }
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.tmb",
-      "sizeBytes": 55980,
-      "sha256": "cac9570a5c3d8b706e751f1a1a730e3a96a505b9cd94bca244a4d530e99247b5",
+      "sizeBytes": 56980,
+      "sha256": "8aa711290294f5eadd8257c04c0f37a93c3827b9e3e442d92560ae190aae7538",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-        "start": 163187036,
-        "sizeBytes": 18418,
-        "archiveSizeBytes": 167005902,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+        "start": 182849513,
+        "sizeBytes": 19042,
+        "archiveSizeBytes": 182924603,
         "compression": 8
       }
     },
     {
       "path": "texdb/nova_mods/nova_mods.etc.toc",
-      "sizeBytes": 11200,
-      "sha256": "80306c48364b30cf1e4f407fa9820a3dc4e691dc1634df83c838795039bac7b9",
+      "sizeBytes": 11400,
+      "sha256": "93826a630a0eaf003e4578785bcf794941a845370f7f16733a216951b44a13c4",
       "source": {
-        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-        "start": 163176100,
-        "sizeBytes": 10873,
-        "archiveSizeBytes": 167005902,
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+        "start": 182868618,
+        "sizeBytes": 11059,
+        "archiveSizeBytes": 182924603,
         "compression": 8
       }
     },
@@ -4720,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 175,
-      "publicationId": "nova-pf-estacao-175",
-      "updatedAt": "2026-12-13T11:51:58.438Z",
+      "dataVersion": 176,
+      "publicationId": "nova-pf-frota-176",
+      "updatedAt": "2026-12-13T13:59:54.216Z",
       "distributionMode": "official",
       "files": [
         {
@@ -8023,15 +7975,15 @@
         },
         {
           "path": "modloader/NOVA-PLACAS/elegant.dff",
-          "sizeBytes": 236140,
-          "sha256": "4bb3b7c4e5c017d028cfeef24c44fd9f845ed8aaf38aab0d2749358937282372",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/4bb3b7c4e5c017d028cfeef24c44fd9f845ed8aaf38aab0d2749358937282372-elegant.dff"
+          "sizeBytes": 8680453,
+          "sha256": "28d7a8fd6f6460b76c5338ebdf7d9702361b096fd918b77ae584d20f6ef0c737",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/28d7a8fd6f6460b76c5338ebdf7d9702361b096fd918b77ae584d20f6ef0c737-elegant.dff"
         },
         {
           "path": "modloader/NOVA-PLACAS/elegant.txd",
-          "sizeBytes": 137032,
-          "sha256": "21688864a04c858f0311a3034d1b8a8432affbd498fa7ac1ad05c87a692a3945",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/21688864a04c858f0311a3034d1b8a8432affbd498fa7ac1ad05c87a692a3945-elegant.txd"
+          "sizeBytes": 875340,
+          "sha256": "b328a63b7f9ec03a20598d194b837c4a93414a5af355bd513683815902201ac3",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/b328a63b7f9ec03a20598d194b837c4a93414a5af355bd513683815902201ac3-elegant.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/esperant.dff",
@@ -8155,15 +8107,15 @@
         },
         {
           "path": "modloader/NOVA-PLACAS/intruder.dff",
-          "sizeBytes": 260073,
-          "sha256": "78e246c4f0be5351c1075006f8c6fd90e85cac173bea9770c0154ef2eb03cfcf",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/78e246c4f0be5351c1075006f8c6fd90e85cac173bea9770c0154ef2eb03cfcf-intruder.dff"
+          "sizeBytes": 635752,
+          "sha256": "68666a3bcdaf4516162f6551bb78fa75cfbd6bc6eccac1fbbeaf6f5c427ec9d9",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/68666a3bcdaf4516162f6551bb78fa75cfbd6bc6eccac1fbbeaf6f5c427ec9d9-intruder.dff"
         },
         {
           "path": "modloader/NOVA-PLACAS/intruder.txd",
-          "sizeBytes": 137032,
-          "sha256": "5934a6fd48cb5c82f1dbcd8015b46abd52a6f14772815b751b1c5332d3c51692",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/5934a6fd48cb5c82f1dbcd8015b46abd52a6f14772815b751b1c5332d3c51692-intruder.txd"
+          "sizeBytes": 653416,
+          "sha256": "dbf61f9e8d050d5a3870d97e4ef64a63f4fb2f9f2ba8d16886d4fefedfb00449",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/dbf61f9e8d050d5a3870d97e4ef64a63f4fb2f9f2ba8d16886d4fefedfb00449-intruder.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/journey.dff",
@@ -8287,15 +8239,15 @@
         },
         {
           "path": "modloader/NOVA-PLACAS/oceanic.dff",
-          "sizeBytes": 215916,
-          "sha256": "769b3b8d19cd81686a4e7e7a380cf6f5fc7c3f081f7b5d39fde17f1a0d3921a6",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/769b3b8d19cd81686a4e7e7a380cf6f5fc7c3f081f7b5d39fde17f1a0d3921a6-oceanic.dff"
+          "sizeBytes": 4445387,
+          "sha256": "d22db7c62368ee521b82fb9d4bd4f0323a25311bd46062b3a9d7334ac4388a94",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/d22db7c62368ee521b82fb9d4bd4f0323a25311bd46062b3a9d7334ac4388a94-oceanic.dff"
         },
         {
           "path": "modloader/NOVA-PLACAS/oceanic.txd",
-          "sizeBytes": 137032,
-          "sha256": "f4630a878e92cbcc779d145fe6bb08eb40a833d59b8efe4530a33ca6318733da",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/f4630a878e92cbcc779d145fe6bb08eb40a833d59b8efe4530a33ca6318733da-oceanic.txd"
+          "sizeBytes": 7498648,
+          "sha256": "6767c986dde8d1f346e4188554b7561dbc0bf41944180e00a0d8b25ed9ad57ed",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/6767c986dde8d1f346e4188554b7561dbc0bf41944180e00a0d8b25ed9ad57ed-oceanic.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/packer.dff",
@@ -8443,15 +8395,15 @@
         },
         {
           "path": "modloader/NOVA-PLACAS/stretch.dff",
-          "sizeBytes": 258765,
-          "sha256": "fb2e9736e80ec121d8d1f529f53d41eb751a6a5806cde6c9e8b15c9061bb7854",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/fb2e9736e80ec121d8d1f529f53d41eb751a6a5806cde6c9e8b15c9061bb7854-stretch.dff"
+          "sizeBytes": 5690021,
+          "sha256": "0bab00055275da986b4d8dbded76fe0c7dc0e66bcfd5ae4b2ab189f94bb57f39",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/0bab00055275da986b4d8dbded76fe0c7dc0e66bcfd5ae4b2ab189f94bb57f39-stretch.dff"
         },
         {
           "path": "modloader/NOVA-PLACAS/stretch.txd",
-          "sizeBytes": 138568,
-          "sha256": "c09ff62691623cfd412eec235846c358b312e29edd6936e05dbc399c63d80f79",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/c09ff62691623cfd412eec235846c358b312e29edd6936e05dbc399c63d80f79-stretch.txd"
+          "sizeBytes": 5556191,
+          "sha256": "017692407a7223dda2181589414246edaff053da49e54ee2869fbda7444578b1",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/017692407a7223dda2181589414246edaff053da49e54ee2869fbda7444578b1-stretch.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/sunrise.dff",
@@ -17395,15 +17347,15 @@
         },
         {
           "path": "MoonLoader/lib/NOVA-VehiclePhysicsCore.lua",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v133-approved-r1-ram/31640db6f1b1099dfbdf799661cf4ea1ea8e25b526278b76eed1699a801539d9-NOVA-VehiclePhysicsCore.lua",
-          "sha256": "31640db6f1b1099dfbdf799661cf4ea1ea8e25b526278b76eed1699a801539d9",
-          "sizeBytes": 23316
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/a7cbdd7429c9564225d21a1295eec2e09e62c0e9c5bedec70aba287268131bab-NOVA-VehiclePhysicsCore.lua",
+          "sha256": "a7cbdd7429c9564225d21a1295eec2e09e62c0e9c5bedec70aba287268131bab",
+          "sizeBytes": 24134
         },
         {
           "path": "MoonLoader/lib/NOVA-VehicleProfiles.lua",
-          "sizeBytes": 7972,
-          "sha256": "62fd95369eb48e21249ad3c899866450a29be97703138e0e18fca231e80310b5",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v149-models/62fd95369eb48e21249ad3c899866450a29be97703138e0e18fca231e80310b5-NOVA-VehicleProfiles.lua"
+          "sizeBytes": 8332,
+          "sha256": "2826bab223762268ee3ed8e35da224bbef4864b74eafd4f8c519468768bf1847",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/2826bab223762268ee3ed8e35da224bbef4864b74eafd4f8c519468768bf1847-NOVA-VehicleProfiles.lua"
         },
         {
           "path": "MoonLoader/NOVA-EntityGuard.lua",
@@ -17881,9 +17833,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Hud.lua",
-          "sha256": "bea5bd9eebff6fd670a4e15c0220ee37e1cb16ff48240096fd2a6552d1fec033",
+          "sha256": "41be348dd9615093ad1c9dbf5ca672bbe906d3a189c4138d5b2d8e7f7fe05fb0",
           "sizeBytes": 8858,
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v167-animations/NOVA-Hud.lua"
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/41be348dd9615093ad1c9dbf5ca672bbe906d3a189c4138d5b2d8e7f7fe05fb0-NOVA-Hud.lua"
         },
         {
           "path": "MoonLoader/resource/nova-hud/nova-n.png",
@@ -18727,9 +18679,9 @@
         },
         {
           "path": "data/handling.cfg",
-          "sizeBytes": 63824,
-          "sha256": "16ddf167bd0893d0ea627c2963ce05116aea64c44b2b017afcb556dd31ee14ea",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v149-models/16ddf167bd0893d0ea627c2963ce05116aea64c44b2b017afcb556dd31ee14ea-handling.cfg"
+          "sizeBytes": 63697,
+          "sha256": "b349a75a0b77dde91e3ec27f7d6e23b7fbf4601fa95c1fa3a07f658658229187",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/b349a75a0b77dde91e3ec27f7d6e23b7fbf4601fa95c1fa3a07f658658229187-handling.cfg"
         },
         {
           "path": "modloader/NOVA-VEHICLES/admiral.dff",
@@ -20345,16 +20297,16 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2656956730,
-      "publishedAt": "2026-12-13T11:51:58.438Z",
-      "notes": "Policia Federal na estacao de San Fierro e restauracao da antiga garagem."
+      "totalBytes": 2689472431,
+      "publishedAt": "2026-12-13T13:59:54.216Z",
+      "notes": "Frota da Policia Federal: Corolla, Opala, Trailblazer e Novator."
     }
   },
   "minimumGameBuild": 302,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 80,
+    "version": 81,
     "models": [
       {
         "name": "admiral.dff",
@@ -20934,13 +20886,13 @@
       },
       {
         "name": "elegant.dff",
-        "sizeBytes": 188416,
-        "sha256": "f1cc7f458b5cb6a21cc6e98512b92b3cda24b1fd094c8099d219983d85c2764c",
+        "sizeBytes": 8681472,
+        "sha256": "3266a646cdf5e132bd22af9958d140f7b9855d04b7c2e03d04b85337aa222f0e",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 61761447,
-          "sizeBytes": 71077,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
+          "start": 48,
+          "sizeBytes": 4415481,
+          "archiveSizeBytes": 8284899,
           "compression": 8
         }
       },
@@ -21306,13 +21258,13 @@
       },
       {
         "name": "intruder.dff",
-        "sizeBytes": 206848,
-        "sha256": "f4301948aca9c2e60ea86c128743223fb59b38ca48e886a0c946fc7400d9e74f",
+        "sizeBytes": 636928,
+        "sha256": "36086611e5fc164d45b1d235480e2791c501f05184c9595383ff5ab5284d8f7d",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 109323872,
-          "sizeBytes": 77967,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
+          "start": 4415578,
+          "sizeBytes": 281732,
+          "archiveSizeBytes": 8284899,
           "compression": 8
         }
       },
@@ -21654,13 +21606,13 @@
       },
       {
         "name": "oceanic.dff",
-        "sizeBytes": 174080,
-        "sha256": "d361547937821caf0076e8a9b5cf09f7769b4a2095087684bb7224fe0a64cf11",
+        "sizeBytes": 4448256,
+        "sha256": "06c0c6ce12d19c58339ffb6dbc0566d880ba271a19e2c060d37b092af5b6cb9e",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 144054346,
-          "sizeBytes": 64223,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
+          "start": 4697358,
+          "sizeBytes": 1827144,
+          "archiveSizeBytes": 8284899,
           "compression": 8
         }
       },
@@ -22158,13 +22110,13 @@
       },
       {
         "name": "stretch.dff",
-        "sizeBytes": 202752,
-        "sha256": "6a344a7f9d22bb1f7bed30c5dd920c94833ca548af4744a14d295e410a28dd52",
+        "sizeBytes": 5691392,
+        "sha256": "6528df957103bda49a1cc2c4ceaf6dd83d19cf34a8ba6760e4385aef1811114e",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 187058658,
-          "sizeBytes": 75648,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-models-81/NOVA-PF-MODELOS-81.zip",
+          "start": 6524550,
+          "sizeBytes": 1760070,
+          "archiveSizeBytes": 8284899,
           "compression": 8
         }
       },
@@ -23588,73 +23540,73 @@
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 223151,
-        "sha256": "f2a52cb8a3ef14489a54c9abeb1fe77ef914b5e6f1eb16ece5943ba30e6f499f",
+        "sizeBytes": 227001,
+        "sha256": "64f040967b3df9b8ce95fca7653ecf91378c13c953e520b191e38f5546990895",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-          "start": 59,
-          "sizeBytes": 42747,
-          "archiveSizeBytes": 167005902,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+          "start": 182879736,
+          "sizeBytes": 44150,
+          "archiveSizeBytes": 182924603,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 874509422,
-        "sha256": "5c029a5b686ae023e7d6136e737bb20534dace1be356df4afc3c99ec431e82ec",
+        "sizeBytes": 886990286,
+        "sha256": "8011c29b872f5e3b32a3e566fceed77076faeb6aa4c430f6e1f99b24c23f1f1a",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-          "start": 42869,
-          "sizeBytes": 163133168,
-          "archiveSizeBytes": 167005902,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+          "start": 8323089,
+          "sizeBytes": 174526361,
+          "archiveSizeBytes": 182924603,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 863673854,
-          "fromSha256": "7818a258482c16e0533810d5cc540eaa83c8ad1557b5034de5169050f31321b2",
-          "sha256": "02e51b5d8ced843f5568f8d3d22be5c6b450dd2e013e04f126876e1ecc03f034",
+          "fromSizeBytes": 874509422,
+          "fromSha256": "5c029a5b686ae023e7d6136e737bb20534dace1be356df4afc3c99ec431e82ec",
+          "sha256": "dadf0e59691b707c8c7127d77ae86a7d7fe715ed61d6d3fa78563a2972bfbf7d",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-            "start": 163943701,
-            "sizeBytes": 3061649,
-            "archiveSizeBytes": 167005902,
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-data-80/NOVA-PF-DATA-80.zip",
+            "start": 40,
+            "sizeBytes": 2453984,
+            "archiveSizeBytes": 581696896,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 11200,
-        "sha256": "80306c48364b30cf1e4f407fa9820a3dc4e691dc1634df83c838795039bac7b9",
+        "sizeBytes": 11400,
+        "sha256": "93826a630a0eaf003e4578785bcf794941a845370f7f16733a216951b44a13c4",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-          "start": 163176100,
-          "sizeBytes": 10873,
-          "archiveSizeBytes": 167005902,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+          "start": 182868618,
+          "sizeBytes": 11059,
+          "archiveSizeBytes": 182924603,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 55980,
-        "sha256": "cac9570a5c3d8b706e751f1a1a730e3a96a505b9cd94bca244a4d530e99247b5",
+        "sizeBytes": 56980,
+        "sha256": "8aa711290294f5eadd8257c04c0f37a93c3827b9e3e442d92560ae190aae7538",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/alcatraz-data-v78/NOVA-ALCATRAZ-v78.zip",
-          "start": 163187036,
-          "sizeBytes": 18418,
-          "archiveSizeBytes": 167005902,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+          "start": 182849513,
+          "sizeBytes": 19042,
+          "archiveSizeBytes": 182924603,
           "compression": 8
         }
       },
       {
         "path": "data/handling.cfg",
-        "sizeBytes": 63824,
-        "sha256": "16ddf167bd0893d0ea627c2963ce05116aea64c44b2b017afcb556dd31ee14ea",
+        "sizeBytes": 63697,
+        "sha256": "b349a75a0b77dde91e3ec27f7d6e23b7fbf4601fa95c1fa3a07f658658229187",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v72-models/NOVA-MODS-v72-models.zip",
-          "start": 209484947,
-          "sizeBytes": 17196,
-          "archiveSizeBytes": 209521423,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+          "start": 47,
+          "sizeBytes": 19218,
+          "archiveSizeBytes": 182924603,
           "compression": 8
         }
       },
@@ -23744,13 +23696,13 @@
       },
       {
         "path": "SAMP/handling.cfg",
-        "sizeBytes": 63976,
-        "sha256": "56b6fac0a265411c1fe2cb2efbd96776bb5f9e9ae5015af6e9056e1fb366a396",
+        "sizeBytes": 63849,
+        "sha256": "67b7584fc0ddeb6a8108bd19364ec23da4d6eea24d4631a1c3b03efd955e31b6",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v72-models/NOVA-MODS-v72-models.zip",
-          "start": 209502190,
-          "sizeBytes": 17129,
-          "archiveSizeBytes": 209521423,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-android-81/NOVA-FROTA-PF-81.zip",
+          "start": 8303866,
+          "sizeBytes": 19160,
+          "archiveSizeBytes": 182924603,
           "compression": 8
         }
       }
@@ -23770,6 +23722,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-13T08:21:41.157Z"
+    "updatedAt": "2026-12-13T13:59:54.216Z"
   }
 }
