@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 79,
-  "updatedAt": "2026-12-13T10:18:53.438Z",
+  "updatedAt": "2026-12-13T10:40:17.542Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4720,9 +4720,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 173,
-      "publicationId": "nova-pf-173",
-      "updatedAt": "2026-12-13T10:18:53.438Z",
+      "dataVersion": 174,
+      "publicationId": "nova-pf-camera-174",
+      "updatedAt": "2026-12-13T10:40:17.542Z",
       "distributionMode": "official",
       "files": [
         {
@@ -5971,9 +5971,9 @@
         },
         {
           "path": "data/maps/SF/SFSe.ipl",
-          "sizeBytes": 53359,
-          "sha256": "a04ff8e238acd0de906d903225741b779a73ce8206a13ff034fcdfa2a768ebd5",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v1-4ae48af5/a04ff8e238acd0de906d903225741b779a73ce8206a13ff034fcdfa2a768ebd5-SFSe.ipl"
+          "sizeBytes": 53363,
+          "sha256": "5d1a0fd6aeb9cf0df5abcee8e2e5affec884eeaac67002a620abc8488940a21c",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-camera-174/5d1a0fd6aeb9cf0df5abcee8e2e5affec884eeaac67002a620abc8488940a21c-SFSe.ipl"
         },
         {
           "path": "data/maps/SF/SFw.ide",
@@ -16616,8 +16616,8 @@
         {
           "path": "SAMP/custom.img",
           "sizeBytes": 125046784,
-          "sha256": "20f2e7dd47b8c309527092b0d9b71b4fd3eae380b99b908c327bcc8c0049b3f7",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-173/20f2e7dd47b8c309527092b0d9b71b4fd3eae380b99b908c327bcc8c0049b3f7-custom.img"
+          "sha256": "d71de9efacc769fdc39036f45053bcb75f5acc789ff0cf9509da072d3819e672",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-camera-174/d71de9efacc769fdc39036f45053bcb75f5acc789ff0cf9509da072d3819e672-custom.img"
         },
         {
           "path": "SAMP/samaps.txd",
@@ -20345,9 +20345,9 @@
         "MoonLoader/NOVA-Exercito.lua"
       ],
       "mods": [],
-      "totalBytes": 2656936211,
-      "publishedAt": "2026-12-13T10:18:53.438Z",
-      "notes": "Superintendencia da Policia Federal"
+      "totalBytes": 2656936215,
+      "publishedAt": "2026-12-13T10:40:17.542Z",
+      "notes": "Ajuste de câmera nos corredores da Polícia Federal e da placa da garagem."
     }
   },
   "minimumGameBuild": 302,
