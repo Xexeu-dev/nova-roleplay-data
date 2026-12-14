@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 81,
-  "updatedAt": "2026-12-13T21:29:10.959Z",
+  "updatedAt": "2026-12-14T15:13:49.350Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 183,
-      "publicationId": "nova-pc-pf-183",
-      "updatedAt": "2026-12-13T21:27:02.624Z",
+      "dataVersion": 184,
+      "publicationId": "pc-data-184-2b537113e",
+      "updatedAt": "2026-12-14T15:13:49.350Z",
       "distributionMode": "official",
       "files": [
         {
@@ -7879,15 +7879,15 @@
         },
         {
           "path": "modloader/NOVA-PLACAS/bullet.dff",
-          "sizeBytes": 250084,
-          "sha256": "af6e2a54ba9d9a94211843a1893857165b949e73d24bbd70790dc516d74ff08d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/af6e2a54ba9d9a94211843a1893857165b949e73d24bbd70790dc516d74ff08d-bullet.dff"
+          "sizeBytes": 5722091,
+          "sha256": "970239a13b393d9f32d1608b4cbaec885e8f8b627277615c5bd90477ef2ed481",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/970239a13b393d9f32d1608b4cbaec885e8f8b627277615c5bd90477ef2ed481-bullet.dff"
         },
         {
           "path": "modloader/NOVA-PLACAS/bullet.txd",
-          "sizeBytes": 134136,
-          "sha256": "d901ac124c85e927d449a549c7e3ea540e58fcbcefba397f6192a5e7a39619d4",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/d901ac124c85e927d449a549c7e3ea540e58fcbcefba397f6192a5e7a39619d4-bullet.txd"
+          "sizeBytes": 1671304,
+          "sha256": "69f354c7559a3ca8d2045fb735b4cc66731195eff133bb61810006f7860fe5ca",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/69f354c7559a3ca8d2045fb735b4cc66731195eff133bb61810006f7860fe5ca-bullet.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/burrito.dff",
@@ -8023,15 +8023,15 @@
         },
         {
           "path": "modloader/NOVA-PLACAS/flash.dff",
-          "sizeBytes": 254856,
-          "sha256": "ab4f8b92913c25e7c96f5de0ea8e1f9b8542788dff663c137f15ba3bf79fdf8e",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/ab4f8b92913c25e7c96f5de0ea8e1f9b8542788dff663c137f15ba3bf79fdf8e-flash.dff"
+          "sizeBytes": 1873920,
+          "sha256": "f1c4f5113d58476cd27b833a2964bc159f4ae14548a12cdf8e6c9f7106cb3442",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/f1c4f5113d58476cd27b833a2964bc159f4ae14548a12cdf8e6c9f7106cb3442-flash.dff"
         },
         {
           "path": "modloader/NOVA-PLACAS/flash.txd",
-          "sizeBytes": 137032,
-          "sha256": "9ea8cbd45f4a6220ff2c0951557d32ee5de10b939213dedaaa22d3d7e8d7424e",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/9ea8cbd45f4a6220ff2c0951557d32ee5de10b939213dedaaa22d3d7e8d7424e-flash.txd"
+          "sizeBytes": 1484296,
+          "sha256": "c74d708c22a8a347c0cef863dd72b234899cce84386c1d1e1618c14db770c3a3",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/c74d708c22a8a347c0cef863dd72b234899cce84386c1d1e1618c14db770c3a3-flash.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/flatbed.dff",
@@ -20346,16 +20346,16 @@
         "MoonLoader/NOVA-MapLimits.lua"
       ],
       "mods": [],
-      "totalBytes": 2683212846,
-      "publishedAt": "2026-12-13T21:27:02.624Z",
-      "notes": "PF: quatro novas fardas e Novator com massa e forca ampliadas. Paineis mostram apenas a janela atual."
+      "totalBytes": 2693188349,
+      "publishedAt": "2026-12-14T15:13:49.350Z",
+      "notes": "VeicleDr e DropVeiculo Booster"
     }
   },
   "minimumGameBuild": 302,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 82,
+    "version": 83,
     "models": [
       {
         "name": "admiral.dff",
@@ -20659,13 +20659,13 @@
       },
       {
         "name": "bullet.dff",
-        "sizeBytes": 186368,
-        "sha256": "2a94ce70d1686a86273560da41acf48861aa4fe9c7ed3dc288459942b9ca2b7e",
+        "sizeBytes": 5724160,
+        "sha256": "dd5ef10cdbef3ab65b6a2baf82899d000f9c942ebc6dbdbb547ec6ad81927d14",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 22805847,
-          "sizeBytes": 74613,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
+          "start": 1907170,
+          "sizeBytes": 2759067,
+          "archiveSizeBytes": 185634588,
           "compression": 8
         }
       },
@@ -21115,13 +21115,13 @@
       },
       {
         "name": "flash.dff",
-        "sizeBytes": 196608,
-        "sha256": "c2316aa227b3f2c7459d46739ec86e23cbb66bb512c9ca0c6aabd430341c51da",
+        "sizeBytes": 1873920,
+        "sha256": "345f2a8ba9c3176fc6bbf25eead8675c156c222b6dbd73382756cfa1e4f74ff5",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 90086889,
-          "sizeBytes": 81496,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
+          "start": 4666283,
+          "sizeBytes": 880900,
+          "archiveSizeBytes": 185634588,
           "compression": 8
         }
       },
@@ -23637,61 +23637,61 @@
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 230748,
-        "sha256": "b15f9882816080e052d7fe6c4f87668b8913c1a3df8aaf7d5f7c667507bb6dbe",
+        "sizeBytes": 232830,
+        "sha256": "9639f35ced37dd398b3288168b938ab35a34a11f47fbc3a378454b86187c49a4",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-skins-82/NOVA-PF-SKINS-82.zip",
-          "start": 183192422,
-          "sizeBytes": 44838,
-          "archiveSizeBytes": 183237850,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
+          "start": 185588832,
+          "sizeBytes": 45241,
+          "archiveSizeBytes": 185634588,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 903101952,
-        "sha256": "c9d4fc5f342fe31d760e3785a172260766e5a890acaf4c6c9a92b10fdc4ffeee",
+        "sizeBytes": 912917070,
+        "sha256": "b3768c122a8025edaefb014e465371ed256334ea93d6a12dc7f91b14bcd9f418",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-skins-82/NOVA-PF-SKINS-82.zip",
-          "start": 5060996,
-          "sizeBytes": 178100629,
-          "archiveSizeBytes": 183237850,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
+          "start": 5547246,
+          "sizeBytes": 180010501,
+          "archiveSizeBytes": 185634588,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 886990286,
-          "fromSha256": "8011c29b872f5e3b32a3e566fceed77076faeb6aa4c430f6e1f99b24c23f1f1a",
-          "sha256": "b431942b408a3b1fd7032125b3e87585e1c4e641d81b3ccde6afae494885a06b",
+          "fromSizeBytes": 903101952,
+          "fromSha256": "c9d4fc5f342fe31d760e3785a172260766e5a890acaf4c6c9a92b10fdc4ffeee",
+          "sha256": "5ac2918f6b57f931a5fb8e3b57306cfb3bb7085b74d6cad2950ed04ec39b50e0",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-data-81/NOVA-PF-DATA-81.zip",
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
             "start": 40,
-            "sizeBytes": 3726159,
-            "archiveSizeBytes": 588004405,
+            "sizeBytes": 1907083,
+            "archiveSizeBytes": 185634588,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 11588,
-        "sha256": "0554ab6105baf1732a4c8c13861182103cd4f16c692293356453b6ecd7ecdbea",
+        "sizeBytes": 11696,
+        "sha256": "75de64a476161dcd582dd020c841f26a5dc12ec4cafb495eda2b5a8f3db88ac5",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-skins-82/NOVA-PF-SKINS-82.zip",
-          "start": 183181111,
-          "sizeBytes": 11252,
-          "archiveSizeBytes": 183237850,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
+          "start": 185577415,
+          "sizeBytes": 11358,
+          "archiveSizeBytes": 185634588,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 57920,
-        "sha256": "62cad7b04ca9eed1a6e1f88087deeb8c6fccdb7c288095d9cabe21397990c066",
+        "sizeBytes": 58460,
+        "sha256": "6f69e6bf2772815827209a30606b7745149da08e9d656c1478ef45ce7b1518dd",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-skins-82/NOVA-PF-SKINS-82.zip",
-          "start": 183161688,
-          "sizeBytes": 19360,
-          "archiveSizeBytes": 183237850,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
+          "start": 185557810,
+          "sizeBytes": 19542,
+          "archiveSizeBytes": 185634588,
           "compression": 8
         }
       },
@@ -23819,6 +23819,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-13T21:29:10.959Z"
+    "updatedAt": "2026-12-14T15:13:49.350Z"
   }
 }
