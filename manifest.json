@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 81,
-  "updatedAt": "2026-12-16T08:39:01.897Z",
+  "updatedAt": "2026-12-16T09:24:43.347Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 190,
-      "publicationId": "pc-data-190-d37ed6de9",
-      "updatedAt": "2026-12-16T08:39:01.897Z",
+      "dataVersion": 191,
+      "publicationId": "pc-data-191-24380abbe",
+      "updatedAt": "2026-12-16T09:24:43.347Z",
       "distributionMode": "official",
       "files": [
         {
@@ -8791,15 +8791,15 @@
         },
         {
           "path": "modloader/NOVA-VEICULOS/faggio/faggio.dff",
-          "sizeBytes": 407552,
-          "sha256": "a8ba5d0c718c331b8a2ff786973a260c16b9a3a7224b9b62e39466b65f1f5edf",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-41-correcoes-20261113/a8ba5d0c718c331b8a2ff786973a260c16b9a3a7224b9b62e39466b65f1f5edf-faggio.dff"
+          "sizeBytes": 4333602,
+          "sha256": "312ce29b1bda15bb8697467400df96a7d23ff550685d2434dfadecf19a6fe789",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-biz-86/312ce29b1bda15bb8697467400df96a7d23ff550685d2434dfadecf19a6fe789-faggio.dff"
         },
         {
           "path": "modloader/NOVA-VEICULOS/faggio/faggio.txd",
-          "sizeBytes": 4771112,
-          "sha256": "1719d0828baa480e685d560c909af8ce056a6988ae19ede1667de5f4a1f7aec2",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v4-d7210caf/1719d0828baa480e685d560c909af8ce056a6988ae19ede1667de5f4a1f7aec2-faggio.txd"
+          "sizeBytes": 174980,
+          "sha256": "d2bc09e016a272d4b0c962ee60918b32ae903df4db11bb7a3d25cb4c5aaf6ee3",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-biz-86/d2bc09e016a272d4b0c962ee60918b32ae903df4db11bb7a3d25cb4c5aaf6ee3-faggio.txd"
         },
         {
           "path": "modloader/NOVA-VEICULOS/fbiranch/fbiranch.dff",
@@ -20358,16 +20358,16 @@
         "MoonLoader/NOVA-MapLimits.lua"
       ],
       "mods": [],
-      "totalBytes": 2706652136,
-      "publishedAt": "2026-12-16T08:39:01.897Z",
-      "notes": "Impala 1971 no Remington (534)"
+      "totalBytes": 2705982054,
+      "publishedAt": "2026-12-16T09:24:43.347Z",
+      "notes": "Honda Biz 125 2016 na Faggio (462)"
     }
   },
   "minimumGameBuild": 302,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 85,
+    "version": 86,
     "models": [
       {
         "name": "admiral.dff",
@@ -21031,13 +21031,13 @@
       },
       {
         "name": "faggio.dff",
-        "sizeBytes": 407552,
-        "sha256": "e8fb78dd33154bda1327f99e955e872b1b294dece068a3ee7c8afc94ea804c2b",
+        "sizeBytes": 4335616,
+        "sha256": "b093cabd7432c9d0ffb215aba25b5a71540a011fd5f34989c00a58e0e3a02903",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/android-mods-v26-d564adc0/NOVA-ANDROID-MODS.zip",
-          "start": 74385128,
-          "sizeBytes": 216307,
-          "archiveSizeBytes": 211294944,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-biz-86/NOVA-BIZ-86.zip",
+          "start": 47,
+          "sizeBytes": 2020331,
+          "archiveSizeBytes": 2020463,
           "compression": 8
         }
       },
@@ -23843,6 +23843,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-16T08:39:01.897Z"
+    "updatedAt": "2026-12-16T09:24:43.347Z"
   }
 }
