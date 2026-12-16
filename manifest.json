@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 81,
-  "updatedAt": "2026-12-15T21:12:51.832Z",
+  "updatedAt": "2026-12-16T01:46:24.234Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 188,
-      "publicationId": "pc-data-188-1c0109699",
-      "updatedAt": "2026-12-15T21:12:51.832Z",
+      "dataVersion": 189,
+      "publicationId": "pc-data-189-9082c8679",
+      "updatedAt": "2026-12-16T01:46:24.234Z",
       "distributionMode": "official",
       "files": [
         {
@@ -19204,6 +19204,18 @@
           "sha256": "bfeca18549c5cfa1e4b403a001df1136dbf76bb307ae1ca63d65fbcf93464e42",
           "sizeBytes": 2574996,
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-pf-183/bfeca18549c5cfa1e4b403a001df1136dbf76bb307ae1ca63d65fbcf93464e42-wmymoun.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hmost.dff",
+          "sizeBytes": 3030023,
+          "sha256": "0a9952387e97c2fd985874c024a7f7c4792ccd7dba4d9d254353b673b5812695",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/0a9952387e97c2fd985874c024a7f7c4792ccd7dba4d9d254353b673b5812695-hmost.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hmost.txd",
+          "sizeBytes": 2808360,
+          "sha256": "0adaf5206c516d84a4f7faa3ae583e733decd74ea2a1301c19709b8eceff8ee3",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/0adaf5206c516d84a4f7faa3ae583e733decd74ea2a1301c19709b8eceff8ee3-hmost.txd"
         }
       ],
       "deletes": [
@@ -20346,16 +20358,16 @@
         "MoonLoader/NOVA-MapLimits.lua"
       ],
       "mods": [],
-      "totalBytes": 2693194543,
-      "publishedAt": "2026-12-15T21:12:51.832Z",
-      "notes": "Telao da praia: corrige o esgotamento de tipos do Lua durante a reproducao de videos."
+      "totalBytes": 2699032926,
+      "publishedAt": "2026-12-16T01:46:24.234Z",
+      "notes": "Skin VIP com mochila"
     }
   },
   "minimumGameBuild": 302,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 83,
+    "version": 84,
     "models": [
       {
         "name": "admiral.dff",
@@ -23632,66 +23644,78 @@
           "archiveSizeBytes": 183237850,
           "compression": 8
         }
+      },
+      {
+        "name": "hmost.dff",
+        "sizeBytes": 3031040,
+        "sha256": "0be4fa4588f319461290c61236fb0710d68ad8f8172b4a97fe67f8415f068697",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/NOVA-RAMOS-84.zip",
+          "start": 1430930,
+          "sizeBytes": 898963,
+          "archiveSizeBytes": 183848225,
+          "compression": 8
+        }
       }
     ],
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 232830,
-        "sha256": "9639f35ced37dd398b3288168b938ab35a34a11f47fbc3a378454b86187c49a4",
+        "sizeBytes": 233715,
+        "sha256": "9ca045bbd833b81a7678aaaed84dd06b27b55985c29abc4f293f6badde85f44d",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
-          "start": 185588832,
-          "sizeBytes": 45241,
-          "archiveSizeBytes": 185634588,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/NOVA-RAMOS-84.zip",
+          "start": 183802375,
+          "sizeBytes": 45398,
+          "archiveSizeBytes": 183848225,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 912917070,
-        "sha256": "b3768c122a8025edaefb014e465371ed256334ea93d6a12dc7f91b14bcd9f418",
+        "sizeBytes": 917999692,
+        "sha256": "76a40eb66495bcfd805b07fbe7888bec1e2e9629a37c38d260bd8f04fcfe3280",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
-          "start": 5547246,
-          "sizeBytes": 180010501,
-          "archiveSizeBytes": 185634588,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/NOVA-RAMOS-84.zip",
+          "start": 2329956,
+          "sizeBytes": 181441216,
+          "archiveSizeBytes": 183848225,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 903101952,
-          "fromSha256": "c9d4fc5f342fe31d760e3785a172260766e5a890acaf4c6c9a92b10fdc4ffeee",
-          "sha256": "5ac2918f6b57f931a5fb8e3b57306cfb3bb7085b74d6cad2950ed04ec39b50e0",
+          "fromSizeBytes": 912917070,
+          "fromSha256": "b3768c122a8025edaefb014e465371ed256334ea93d6a12dc7f91b14bcd9f418",
+          "sha256": "e11a96d12f95683c189ee615c3ef75f26808eece3bd0ebb5eaf2f9ed918402ca",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/NOVA-RAMOS-84.zip",
             "start": 40,
-            "sizeBytes": 1907083,
-            "archiveSizeBytes": 185634588,
+            "sizeBytes": 1430844,
+            "archiveSizeBytes": 183848225,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 11696,
-        "sha256": "75de64a476161dcd582dd020c841f26a5dc12ec4cafb495eda2b5a8f3db88ac5",
+        "sizeBytes": 11740,
+        "sha256": "3a1d5ed4e5c4f05f079fcdef60e9a9ef8feca3823f936d8432c505406868fe26",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
-          "start": 185577415,
-          "sizeBytes": 11358,
-          "archiveSizeBytes": 185634588,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/NOVA-RAMOS-84.zip",
+          "start": 183790915,
+          "sizeBytes": 11401,
+          "archiveSizeBytes": 183848225,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 58460,
-        "sha256": "6f69e6bf2772815827209a30606b7745149da08e9d656c1478ef45ce7b1518dd",
+        "sizeBytes": 58680,
+        "sha256": "84c639b4d109d355c27b55e49324f92de74b5c0fb71b8796421df90bbe68c035",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-beyby-83/NOVA-BEYBY-83.zip",
-          "start": 185557810,
-          "sizeBytes": 19542,
-          "archiveSizeBytes": 185634588,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-ramos-84/NOVA-RAMOS-84.zip",
+          "start": 183771235,
+          "sizeBytes": 19617,
+          "archiveSizeBytes": 183848225,
           "compression": 8
         }
       },
@@ -23819,6 +23843,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-14T15:13:49.350Z"
+    "updatedAt": "2026-12-16T01:46:24.234Z"
   }
 }
