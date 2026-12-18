@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 81,
-  "updatedAt": "2026-12-18T21:12:18.550Z",
+  "updatedAt": "2026-12-18T23:00:23.404Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 194,
-      "publicationId": "pc-data-194-654d58118",
-      "updatedAt": "2026-12-18T10:27:06.328Z",
+      "dataVersion": 195,
+      "publicationId": "pc-data-195-d5f9f16a67",
+      "updatedAt": "2026-12-18T23:00:23.404Z",
       "distributionMode": "official",
       "files": [
         {
@@ -16171,9 +16171,9 @@
         },
         {
           "path": "MoonLoader/NOVA-Phone.lua",
-          "sizeBytes": 44103,
-          "sha256": "1c0109699aadfcc0853f8223f75aa7a011798424ac340fd9810d4448b1dfd277",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-beach-188/1c0109699aadfcc0853f8223f75aa7a011798424ac340fd9810d4448b1dfd277-NOVA-Phone.lua"
+          "sizeBytes": 42219,
+          "sha256": "6b32d1735fbc66420bed40f76aa34fcfc4cb434a448708d4a2fb8560712ceb8e",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-beach-195/6b32d1735fbc66420bed40f76aa34fcfc4cb434a448708d4a2fb8560712ceb8e-NOVA-Phone.lua"
         },
         {
           "path": "MoonLoader/NOVA-VoiceRecovery.lua",
@@ -19228,6 +19228,12 @@
           "sizeBytes": 733104,
           "sha256": "e72c21af1847777054dd66fefc22bbd7812036bc3a70ed4bc545c37a19f4615b",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/e72c21af1847777054dd66fefc22bbd7812036bc3a70ed4bc545c37a19f4615b-hfybe.txd"
+        },
+        {
+          "path": "MoonLoader/lib/nova/NovaBeachScreen.dll",
+          "sizeBytes": 11776,
+          "sha256": "152175d0969813ac115504082831ada69a14500b1cab082242d159f977dceb67",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pc-beach-195/152175d0969813ac115504082831ada69a14500b1cab082242d159f977dceb67-NovaBeachScreen.dll"
         }
       ],
       "deletes": [
@@ -20414,9 +20420,9 @@
         "modloader/NOVA-PLACAS/washing.txd"
       ],
       "mods": [],
-      "totalBytes": 2848780699,
-      "publishedAt": "2026-12-18T10:27:06.328Z",
-      "notes": "NOVA - 11 skins civis para PC e Android"
+      "totalBytes": 2848790591,
+      "publishedAt": "2026-12-18T23:00:23.404Z",
+      "notes": "Telao da praia desenhado no palco, sem recortes no chat nem no personagem."
     }
   },
   "minimumGameBuild": 302,
