@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 81,
-  "updatedAt": "2026-12-17T22:55:54.364Z",
+  "updatedAt": "2026-12-18T00:58:30.742Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 192,
-      "publicationId": "pc-data-192-eadf9b89b",
-      "updatedAt": "2026-12-17T22:55:54.364Z",
+      "dataVersion": 193,
+      "publicationId": "pc-data-193-784e1ff92",
+      "updatedAt": "2026-12-18T00:58:30.742Z",
       "distributionMode": "official",
       "files": [
         {
@@ -7734,30 +7734,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v5-7d812a00/9f8bc72ef77ce04803bfacc6209d37e0c1637d58661a747f923dfd7cf0ff138e-jetpack.txd"
         },
         {
-          "path": "modloader/NOVA-PLACAS/admiral.dff",
-          "sizeBytes": 211996,
-          "sha256": "c82b78d51f6cc08f6dd023a6a480b8dd133dfca82b7f05e66ffa6ae525a7b2d3",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/c82b78d51f6cc08f6dd023a6a480b8dd133dfca82b7f05e66ffa6ae525a7b2d3-admiral.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/admiral.txd",
-          "sizeBytes": 137032,
-          "sha256": "7930375eca2d115d01d7515a4b986dfee8e7e42213d4db623ea7a7bd7b821d97",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/7930375eca2d115d01d7515a4b986dfee8e7e42213d4db623ea7a7bd7b821d97-admiral.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/alpha.dff",
-          "sizeBytes": 201405,
-          "sha256": "dac78296ca7f39ca5d8b29d0ee787441416ee27f3f61051e5d111e5a2e825139",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/dac78296ca7f39ca5d8b29d0ee787441416ee27f3f61051e5d111e5a2e825139-alpha.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/alpha.txd",
-          "sizeBytes": 137900,
-          "sha256": "da852890a48c4f73acb8a69c711394dbdfb56e39fa573821bfe635cd47c1f4cd",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/da852890a48c4f73acb8a69c711394dbdfb56e39fa573821bfe635cd47c1f4cd-alpha.txd"
-        },
-        {
           "path": "modloader/NOVA-PLACAS/benson.dff",
           "sizeBytes": 204300,
           "sha256": "eb11d38b38b94d42c65158c69ae87b2897654d4e32629bb71cf21058e3a46e75",
@@ -7806,18 +7782,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/789487c40bdb20d2a12e527cfff2c996ac9c3418bfaceebf29e7d53463ad2e74-bloodra.txd"
         },
         {
-          "path": "modloader/NOVA-PLACAS/bobcat.dff",
-          "sizeBytes": 227550,
-          "sha256": "9d2ad88a7b861aaeb1d0b6080e76abe35f72bf93bcb8c7c207bfdf46424f8214",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/9d2ad88a7b861aaeb1d0b6080e76abe35f72bf93bcb8c7c207bfdf46424f8214-bobcat.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/bobcat.txd",
-          "sizeBytes": 138608,
-          "sha256": "082602db3793cb8becb1aeac95930db25d1c1aafce19e240783cafa8e1b07bdd",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/082602db3793cb8becb1aeac95930db25d1c1aafce19e240783cafa8e1b07bdd-bobcat.txd"
-        },
-        {
           "path": "modloader/NOVA-PLACAS/boxburg.dff",
           "sizeBytes": 213708,
           "sha256": "5ea8986ec54bbb2625804f8835eab5bc11481eb525a0989652ff1e0fe5ae109e",
@@ -7852,30 +7816,6 @@
           "sizeBytes": 139928,
           "sha256": "e518da7681f4eecf7ed10b78ff7b8fcf1c610c1a4739e0c2cfbdb569965f0807",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/e518da7681f4eecf7ed10b78ff7b8fcf1c610c1a4739e0c2cfbdb569965f0807-broadway.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/buccanee.dff",
-          "sizeBytes": 228096,
-          "sha256": "c416368636e8aea5fd166c14dbef9d81a129f7406aae02a65fd58e57fd72e784",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/c416368636e8aea5fd166c14dbef9d81a129f7406aae02a65fd58e57fd72e784-buccanee.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/buccanee.txd",
-          "sizeBytes": 137032,
-          "sha256": "f90320554bcb6989e1c38f387d02b87483a68d628f73a3bb9c5b2884cdc08808",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/f90320554bcb6989e1c38f387d02b87483a68d628f73a3bb9c5b2884cdc08808-buccanee.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/buffalo.dff",
-          "sizeBytes": 215849,
-          "sha256": "6f9ad3dd89d051ac5e92b188a38793fd35f3b0ccf773156bc2898c41c3ce19cd",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/6f9ad3dd89d051ac5e92b188a38793fd35f3b0ccf773156bc2898c41c3ce19cd-buffalo.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/buffalo.txd",
-          "sizeBytes": 134980,
-          "sha256": "ffe12b9b9643fbbd5da8a11a9d7dccf3a1562abdbd3a4e9064445dd91b4064c0",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/ffe12b9b9643fbbd5da8a11a9d7dccf3a1562abdbd3a4e9064445dd91b4064c0-buffalo.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/bullet.dff",
@@ -7950,18 +7890,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/5019a1e0768e2ebe9274724def052861a61447f6576a411e29f285e841062742-cheetah.txd"
         },
         {
-          "path": "modloader/NOVA-PLACAS/clover.dff",
-          "sizeBytes": 243344,
-          "sha256": "dc770d3d891bf96701ff86102a580f03b34096f13aaf6ca9b81fefac7116687e",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/dc770d3d891bf96701ff86102a580f03b34096f13aaf6ca9b81fefac7116687e-clover.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/clover.txd",
-          "sizeBytes": 137208,
-          "sha256": "8f94a71171dd56ebe85fd88acd863ca902526c3df1cbae1fbe90a418549ae78b",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/8f94a71171dd56ebe85fd88acd863ca902526c3df1cbae1fbe90a418549ae78b-clover.txd"
-        },
-        {
           "path": "modloader/NOVA-PLACAS/dft30.dff",
           "sizeBytes": 258261,
           "sha256": "cae536bc98a6f44cfa06cab0fa4121baa00853ee61a3b6d7193900521929fc32",
@@ -7984,18 +7912,6 @@
           "sizeBytes": 875340,
           "sha256": "b328a63b7f9ec03a20598d194b837c4a93414a5af355bd513683815902201ac3",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/b328a63b7f9ec03a20598d194b837c4a93414a5af355bd513683815902201ac3-elegant.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/esperant.dff",
-          "sizeBytes": 214093,
-          "sha256": "ccfb1653e35c9071a5ffc582ea201d1a8321c0fa8fbfa4d73ce9c08472e8c34c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/ccfb1653e35c9071a5ffc582ea201d1a8321c0fa8fbfa4d73ce9c08472e8c34c-esperant.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/esperant.txd",
-          "sizeBytes": 137032,
-          "sha256": "8b48cc7f81da7b574b89cfd48906da3c9a88bd66b37e7d13967b029aed80f21f",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/8b48cc7f81da7b574b89cfd48906da3c9a88bd66b37e7d13967b029aed80f21f-esperant.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/feltzer.dff",
@@ -8046,18 +7962,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/b61456f2ff497347d7d256c873bbaa6192d5c8dc4b64b5db7b7a80085a2fa5fb-flatbed.txd"
         },
         {
-          "path": "modloader/NOVA-PLACAS/fortune.dff",
-          "sizeBytes": 207208,
-          "sha256": "7daad85833a915d3414aeafc337568818b639346d60b5897066071ec4101e1eb",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/7daad85833a915d3414aeafc337568818b639346d60b5897066071ec4101e1eb-fortune.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/fortune.txd",
-          "sizeBytes": 137032,
-          "sha256": "2599a71bf556724c599f06a2e3a04b57472119cf1d8f9279350ef421ac599aef",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/2599a71bf556724c599f06a2e3a04b57472119cf1d8f9279350ef421ac599aef-fortune.txd"
-        },
-        {
           "path": "modloader/NOVA-PLACAS/freeway.dff",
           "sizeBytes": 181945,
           "sha256": "664c7a266d2465303b9474ccbd5446f2d610fb5340b5617ea8f86763f5405523",
@@ -8080,18 +7984,6 @@
           "sizeBytes": 137032,
           "sha256": "3003a5110e0d7ecfb6a7df34c3f46cb34dd21559eca24fe1e2ba871065f85ac4",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/3003a5110e0d7ecfb6a7df34c3f46cb34dd21559eca24fe1e2ba871065f85ac4-glenshit.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/greenwoo.dff",
-          "sizeBytes": 250939,
-          "sha256": "4b505eeabe199e15ba7d7521733e8f362c4fb3ab9b293a9ee21a97daff814868",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/4b505eeabe199e15ba7d7521733e8f362c4fb3ab9b293a9ee21a97daff814868-greenwoo.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/greenwoo.txd",
-          "sizeBytes": 137032,
-          "sha256": "095b1f16efb1a177c04b79e1bae0aa973517c2ee7c5ac1b9c587938259f56c6c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/095b1f16efb1a177c04b79e1bae0aa973517c2ee7c5ac1b9c587938259f56c6c-greenwoo.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/hotdog.dff",
@@ -8128,42 +8020,6 @@
           "sizeBytes": 141272,
           "sha256": "a66be4336fb3cafd1a45858f4cb28866661d25f8a8f076df5823e7ea3a5fd0b6",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/a66be4336fb3cafd1a45858f4cb28866661d25f8a8f076df5823e7ea3a5fd0b6-journey.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/landstal.dff",
-          "sizeBytes": 277528,
-          "sha256": "4f1bbb058b94f95b96e1cff7634ffe7c44b01eee20b869760c60c56011476713",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/4f1bbb058b94f95b96e1cff7634ffe7c44b01eee20b869760c60c56011476713-landstal.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/landstal.txd",
-          "sizeBytes": 134980,
-          "sha256": "2b7326363267740646f60159f706db9c66b8242525950c5130265d9c2771be47",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/2b7326363267740646f60159f706db9c66b8242525950c5130265d9c2771be47-landstal.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/majestic.dff",
-          "sizeBytes": 249428,
-          "sha256": "4edfd21d0940bfd44e5907b0e5ddab1c241a49d9a9814d2aaacf875c3c19b5d3",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/4edfd21d0940bfd44e5907b0e5ddab1c241a49d9a9814d2aaacf875c3c19b5d3-majestic.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/majestic.txd",
-          "sizeBytes": 132776,
-          "sha256": "70a07b46fa9d47100c9b841147a84043a7b169d097142b3d9c121e9e8bb44c0c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/70a07b46fa9d47100c9b841147a84043a7b169d097142b3d9c121e9e8bb44c0c-majestic.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/manana.dff",
-          "sizeBytes": 189614,
-          "sha256": "95824a7ca7a5c84162343e7985175e8b9aebd121db785614d8d41b8055eea2f6",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/95824a7ca7a5c84162343e7985175e8b9aebd121db785614d8d41b8055eea2f6-manana.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/manana.txd",
-          "sizeBytes": 137032,
-          "sha256": "3eae0f50309cd071be2cc9d48408b627e89058a6e2452368d25966e66224771c",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/3eae0f50309cd071be2cc9d48408b627e89058a6e2452368d25966e66224771c-manana.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/mesa.dff",
@@ -8262,30 +8118,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/177cee4eada4efde116151df6a535e76fdef570d03268491e4623275281de2ba-packer.txd"
         },
         {
-          "path": "modloader/NOVA-PLACAS/peren.dff",
-          "sizeBytes": 252734,
-          "sha256": "c6ab4ca0eb8508ef99bfdab232e3ff61941838a7a5d75f6754c04f30abf57591",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/c6ab4ca0eb8508ef99bfdab232e3ff61941838a7a5d75f6754c04f30abf57591-peren.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/peren.txd",
-          "sizeBytes": 137032,
-          "sha256": "f0301c5f360f8e9199dc7d2de52c403cf277f1d5be55094e42ae76cbe6f62b97",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/f0301c5f360f8e9199dc7d2de52c403cf277f1d5be55094e42ae76cbe6f62b97-peren.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/premier.dff",
-          "sizeBytes": 234394,
-          "sha256": "6b6fe7ad3248a49d4984d3acbcd27cdd3adf10edc3b45c320749a54981479083",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/6b6fe7ad3248a49d4984d3acbcd27cdd3adf10edc3b45c320749a54981479083-premier.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/premier.txd",
-          "sizeBytes": 137032,
-          "sha256": "30b5b108999d4c8dddc8ec8272acf93641f12a6ceaf60a99d756f566183f0aba",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/30b5b108999d4c8dddc8ec8272acf93641f12a6ceaf60a99d756f566183f0aba-premier.txd"
-        },
-        {
           "path": "modloader/NOVA-PLACAS/rdtrain.dff",
           "sizeBytes": 240064,
           "sha256": "f9824213a663cb6e31b83ef9dd256d0c0d248102e52a74ddfc1f4ff2ed6cef43",
@@ -8296,18 +8128,6 @@
           "sizeBytes": 142672,
           "sha256": "59da50dbe37a1ee9bb2255e3523a3883ef44cffdb0e42b08d94f07959ae33791",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/59da50dbe37a1ee9bb2255e3523a3883ef44cffdb0e42b08d94f07959ae33791-rdtrain.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/regina.dff",
-          "sizeBytes": 257118,
-          "sha256": "f641a4507d13df24b66c6bf5c97523fdfb58bf9ee31bf86dc3d238492c8d8779",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/f641a4507d13df24b66c6bf5c97523fdfb58bf9ee31bf86dc3d238492c8d8779-regina.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/regina.txd",
-          "sizeBytes": 137032,
-          "sha256": "d87242b2e35c0967ac5aa041f64c5d70e1943b10745501a1e1b4fd13e886e547",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/d87242b2e35c0967ac5aa041f64c5d70e1943b10745501a1e1b4fd13e886e547-regina.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/remingtn.dff",
@@ -8358,18 +8178,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/65c75ca5c581839f283aac1d92a026a3d3ac8e04567676c3ffcd2c20b4957695-rumpo.txd"
         },
         {
-          "path": "modloader/NOVA-PLACAS/sadler.dff",
-          "sizeBytes": 252676,
-          "sha256": "480cf9f095504e555fd1a4879b7e58008e4820b08d3cd6aacdfa26705f15ee90",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/480cf9f095504e555fd1a4879b7e58008e4820b08d3cd6aacdfa26705f15ee90-sadler.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/sadler.txd",
-          "sizeBytes": 139928,
-          "sha256": "8b300d04ced5cfc6e3d0018b444003edabaae6b499c31544684e968fb345e70a",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/8b300d04ced5cfc6e3d0018b444003edabaae6b499c31544684e968fb345e70a-sadler.txd"
-        },
-        {
           "path": "modloader/NOVA-PLACAS/sadlshit.dff",
           "sizeBytes": 231870,
           "sha256": "e5e66ff3755b8c51dbe5919a745945670f69d0572b9909be97462f78ba0a5091",
@@ -8404,42 +8212,6 @@
           "sizeBytes": 5556191,
           "sha256": "017692407a7223dda2181589414246edaff053da49e54ee2869fbda7444578b1",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-frota-176/017692407a7223dda2181589414246edaff053da49e54ee2869fbda7444578b1-stretch.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/sunrise.dff",
-          "sizeBytes": 244128,
-          "sha256": "ea96090390141e0d13992bf4c1c4231d7757fe95a0d3b2c5ca6a7fb3ed922654",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/ea96090390141e0d13992bf4c1c4231d7757fe95a0d3b2c5ca6a7fb3ed922654-sunrise.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/sunrise.txd",
-          "sizeBytes": 137032,
-          "sha256": "c7f7760e11e305d29dae841b96ca21780f0de52e09bb2eef15d952642c6b1d06",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/c7f7760e11e305d29dae841b96ca21780f0de52e09bb2eef15d952642c6b1d06-sunrise.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/sweeper.dff",
-          "sizeBytes": 207032,
-          "sha256": "2ed01a89678005b486196295b6fefa3e4efbf1dc9be961eda326daf78f1e522d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/2ed01a89678005b486196295b6fefa3e4efbf1dc9be961eda326daf78f1e522d-sweeper.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/sweeper.txd",
-          "sizeBytes": 140620,
-          "sha256": "7039ef8cc74ab05cf0cfefd4d2d40a693c6f76864c074d60fc609779f16551c7",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/7039ef8cc74ab05cf0cfefd4d2d40a693c6f76864c074d60fc609779f16551c7-sweeper.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/tahoma.dff",
-          "sizeBytes": 226351,
-          "sha256": "f7b7e31a4b86c9c559e0b673715bd0d22bdfa97b3bb5a03ea0f1853a811badea",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/f7b7e31a4b86c9c559e0b673715bd0d22bdfa97b3bb5a03ea0f1853a811badea-tahoma.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/tahoma.txd",
-          "sizeBytes": 134136,
-          "sha256": "74119a486f6e9367f9cd7c0bb860443802ce3f011dda578c42d2b93278c12002",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/74119a486f6e9367f9cd7c0bb860443802ce3f011dda578c42d2b93278c12002-tahoma.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/taxi.dff",
@@ -8490,30 +8262,6 @@
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/089b635652c390bd122a68ea28152281ac6fedcad5600c0ab25900ce43af670a-utility.txd"
         },
         {
-          "path": "modloader/NOVA-PLACAS/vincent.dff",
-          "sizeBytes": 240997,
-          "sha256": "1d1a89d0edcf6d345bcbe9653b1eeeb4d11d88873ae596032996ca7c83d17306",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/1d1a89d0edcf6d345bcbe9653b1eeeb4d11d88873ae596032996ca7c83d17306-vincent.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/vincent.txd",
-          "sizeBytes": 137032,
-          "sha256": "f75bcd1806927b3ea767c477b967e905d1835d4d33c2224efd9f8f184d85ec60",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/f75bcd1806927b3ea767c477b967e905d1835d4d33c2224efd9f8f184d85ec60-vincent.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/virgo.dff",
-          "sizeBytes": 234817,
-          "sha256": "1499fd44b02f0dfe3b21ad7252982aef9774aaa280994289462ee48bd8bf0951",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/1499fd44b02f0dfe3b21ad7252982aef9774aaa280994289462ee48bd8bf0951-virgo.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/virgo.txd",
-          "sizeBytes": 134980,
-          "sha256": "3aa3d2f1cb7784e4b97e508ae1cfadb633bcdb4151eb601b5b3aa9aeb6eeed6d",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/3aa3d2f1cb7784e4b97e508ae1cfadb633bcdb4151eb601b5b3aa9aeb6eeed6d-virgo.txd"
-        },
-        {
           "path": "modloader/NOVA-PLACAS/voodoo.dff",
           "sizeBytes": 180094,
           "sha256": "5ed1591ac6c012592f6b9495bb34a65729b1e8cba9cef011740b571b7d8617d5",
@@ -8536,18 +8284,6 @@
           "sizeBytes": 139928,
           "sha256": "54493a9ba154da8411a164592ab17e40830372182d81fe13600d1ba56d926dee",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/54493a9ba154da8411a164592ab17e40830372182d81fe13600d1ba56d926dee-walton.txd"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/washing.dff",
-          "sizeBytes": 241365,
-          "sha256": "3c482d75a34a5bf090a832a1c104763ef8737bfc7e4ce7eccf8a7d5ce2cd5973",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/3c482d75a34a5bf090a832a1c104763ef8737bfc7e4ce7eccf8a7d5ce2cd5973-washing.dff"
-        },
-        {
-          "path": "modloader/NOVA-PLACAS/washing.txd",
-          "sizeBytes": 137032,
-          "sha256": "8c9ee7a92af73247c9cf3706c92f9e3ff78e56521d552e02f50cf5d8659cc253",
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/pc-data-v7-26bff56a/8c9ee7a92af73247c9cf3706c92f9e3ff78e56521d552e02f50cf5d8659cc253-washing.txd"
         },
         {
           "path": "modloader/NOVA-PLACAS/wayfarer.dff",
@@ -20499,12 +20235,56 @@
         "modloader/NOVA-PLACAS/topfun.dff",
         "modloader/NOVA-PLACAS/topfun.txd",
         "MoonLoader/NOVA-Exercito.lua",
-        "MoonLoader/NOVA-MapLimits.lua"
+        "MoonLoader/NOVA-MapLimits.lua",
+        "modloader/NOVA-PLACAS/admiral.dff",
+        "modloader/NOVA-PLACAS/admiral.txd",
+        "modloader/NOVA-PLACAS/alpha.dff",
+        "modloader/NOVA-PLACAS/alpha.txd",
+        "modloader/NOVA-PLACAS/bobcat.dff",
+        "modloader/NOVA-PLACAS/bobcat.txd",
+        "modloader/NOVA-PLACAS/buccanee.dff",
+        "modloader/NOVA-PLACAS/buccanee.txd",
+        "modloader/NOVA-PLACAS/buffalo.dff",
+        "modloader/NOVA-PLACAS/buffalo.txd",
+        "modloader/NOVA-PLACAS/clover.dff",
+        "modloader/NOVA-PLACAS/clover.txd",
+        "modloader/NOVA-PLACAS/esperant.dff",
+        "modloader/NOVA-PLACAS/esperant.txd",
+        "modloader/NOVA-PLACAS/fortune.dff",
+        "modloader/NOVA-PLACAS/fortune.txd",
+        "modloader/NOVA-PLACAS/greenwoo.dff",
+        "modloader/NOVA-PLACAS/greenwoo.txd",
+        "modloader/NOVA-PLACAS/landstal.dff",
+        "modloader/NOVA-PLACAS/landstal.txd",
+        "modloader/NOVA-PLACAS/majestic.dff",
+        "modloader/NOVA-PLACAS/majestic.txd",
+        "modloader/NOVA-PLACAS/manana.dff",
+        "modloader/NOVA-PLACAS/manana.txd",
+        "modloader/NOVA-PLACAS/peren.dff",
+        "modloader/NOVA-PLACAS/peren.txd",
+        "modloader/NOVA-PLACAS/premier.dff",
+        "modloader/NOVA-PLACAS/premier.txd",
+        "modloader/NOVA-PLACAS/regina.dff",
+        "modloader/NOVA-PLACAS/regina.txd",
+        "modloader/NOVA-PLACAS/sadler.dff",
+        "modloader/NOVA-PLACAS/sadler.txd",
+        "modloader/NOVA-PLACAS/sunrise.dff",
+        "modloader/NOVA-PLACAS/sunrise.txd",
+        "modloader/NOVA-PLACAS/sweeper.dff",
+        "modloader/NOVA-PLACAS/sweeper.txd",
+        "modloader/NOVA-PLACAS/tahoma.dff",
+        "modloader/NOVA-PLACAS/tahoma.txd",
+        "modloader/NOVA-PLACAS/vincent.dff",
+        "modloader/NOVA-PLACAS/vincent.txd",
+        "modloader/NOVA-PLACAS/virgo.dff",
+        "modloader/NOVA-PLACAS/virgo.txd",
+        "modloader/NOVA-PLACAS/washing.dff",
+        "modloader/NOVA-PLACAS/washing.txd"
       ],
       "mods": [],
-      "totalBytes": 2751978432,
-      "publishedAt": "2026-12-17T22:55:54.364Z",
-      "notes": "NOVA - 12 skins civis para PC e Android"
+      "totalBytes": 2743859270,
+      "publishedAt": "2026-12-18T00:58:30.742Z",
+      "notes": "Prioridade dos modelos de veiculos, sem duplicatas do pacote de placas."
     }
   },
   "minimumGameBuild": 302,
