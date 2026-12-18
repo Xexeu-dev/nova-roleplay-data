@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 81,
-  "updatedAt": "2026-12-18T00:58:30.742Z",
+  "updatedAt": "2026-12-18T10:27:06.328Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4672,9 +4672,9 @@
   ],
   "platforms": {
     "windows": {
-      "dataVersion": 193,
-      "publicationId": "pc-data-193-784e1ff92",
-      "updatedAt": "2026-12-18T00:58:30.742Z",
+      "dataVersion": 194,
+      "publicationId": "pc-data-194-654d58118",
+      "updatedAt": "2026-12-18T10:27:06.328Z",
       "distributionMode": "official",
       "files": [
         {
@@ -19096,6 +19096,138 @@
           "sizeBytes": 7341352,
           "sha256": "2a65461b0ff1caf4ee785c866215bfccca3dc251ac95a40a3c77d8b176fe40bd",
           "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-87/2a65461b0ff1caf4ee785c866215bfccca3dc251ac95a40a3c77d8b176fe40bd-omost.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/omyri.dff",
+          "sizeBytes": 510879,
+          "sha256": "a327a7188f7738f75d2e27c7cfc0cc58476817ee5f037449e42b42a5962d3547",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/a327a7188f7738f75d2e27c7cfc0cc58476817ee5f037449e42b42a5962d3547-omyri.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/omyri.txd",
+          "sizeBytes": 828456,
+          "sha256": "e54c46d3430912853859990e036d97feb66e4556e641b4d071a1c40a00d851e7",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/e54c46d3430912853859990e036d97feb66e4556e641b4d071a1c40a00d851e7-omyri.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfyjg.dff",
+          "sizeBytes": 4063956,
+          "sha256": "487f9ab39e9f7c21f6e35836219ca58b3fcd8fc0284c87fc129bf8d6b0671fec",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/487f9ab39e9f7c21f6e35836219ca58b3fcd8fc0284c87fc129bf8d6b0671fec-wfyjg.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfyjg.txd",
+          "sizeBytes": 10320684,
+          "sha256": "21ee5b1e911358e96f45839a38ce4d082f535e770fc63b9ee3f090173961b478",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/21ee5b1e911358e96f45839a38ce4d082f535e770fc63b9ee3f090173961b478-wfyjg.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfyri.dff",
+          "sizeBytes": 4266420,
+          "sha256": "e95f0f2f5ddd2c7357e700e9ba142e75fd9a82bc8b81dad9a4a65f13eb8de9dd",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/e95f0f2f5ddd2c7357e700e9ba142e75fd9a82bc8b81dad9a4a65f13eb8de9dd-wfyri.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfyri.txd",
+          "sizeBytes": 21505708,
+          "sha256": "1dfcd2701c2f75985b8c5fa5d4661a81bd1fbd2bb7cbe9de08fd528be83bd448",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/1dfcd2701c2f75985b8c5fa5d4661a81bd1fbd2bb7cbe9de08fd528be83bd448-wfyri.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfyro.dff",
+          "sizeBytes": 2777832,
+          "sha256": "11552fec78f38ec5f790d1cfbfe103b0edc2f5146edcd27ce3a77594cd0c3698",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/11552fec78f38ec5f790d1cfbfe103b0edc2f5146edcd27ce3a77594cd0c3698-wfyro.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfyro.txd",
+          "sizeBytes": 4539816,
+          "sha256": "ee6dc72c718ba37a941df7bdfcd0a32757a1a477aba7acd940b22056aa13bddf",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/ee6dc72c718ba37a941df7bdfcd0a32757a1a477aba7acd940b22056aa13bddf-wfyro.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/dnfylc.dff",
+          "sizeBytes": 3294000,
+          "sha256": "eb64c13841470abe8f6bc8940e69ce4ab35e5869ac02c45cf03516c817d4462c",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/eb64c13841470abe8f6bc8940e69ce4ab35e5869ac02c45cf03516c817d4462c-dnfylc.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/dnfylc.txd",
+          "sizeBytes": 37050740,
+          "sha256": "089e4657e832f253f1fb5369766074e9327ff1dd39e93eff23f1bee32ef4a189",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/089e4657e832f253f1fb5369766074e9327ff1dd39e93eff23f1bee32ef4a189-dnfylc.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmori.dff",
+          "sizeBytes": 197879,
+          "sha256": "769fd9db912f60006fbb0ce4cf099e00a739653f4de597a07785aec541f9af63",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/769fd9db912f60006fbb0ce4cf099e00a739653f4de597a07785aec541f9af63-wmori.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmori.txd",
+          "sizeBytes": 349724,
+          "sha256": "951695c612957c0dfa24215a0085b27d9ae5c3d8d3eed4e2de3d2de653fc61c7",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/951695c612957c0dfa24215a0085b27d9ae5c3d8d3eed4e2de3d2de653fc61c7-wmori.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfybe.dff",
+          "sizeBytes": 2210619,
+          "sha256": "fb0fca245dbdf6a8d217c8500dd480c0df2166c1705cb6bad231b95b754ad4d5",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/fb0fca245dbdf6a8d217c8500dd480c0df2166c1705cb6bad231b95b754ad4d5-wfybe.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wfybe.txd",
+          "sizeBytes": 1433960,
+          "sha256": "6b528e774e72076b49abf2ae4b24b575e518f4bf5434de3a222bb0e6a1c45ad4",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/6b528e774e72076b49abf2ae4b24b575e518f4bf5434de3a222bb0e6a1c45ad4-wfybe.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmost.dff",
+          "sizeBytes": 785737,
+          "sha256": "35e5b87de1708ec455f9d1c398a1a8b7471983727df93e3f41f3fb4f3d95c477",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/35e5b87de1708ec455f9d1c398a1a8b7471983727df93e3f41f3fb4f3d95c477-wmost.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmost.txd",
+          "sizeBytes": 1408032,
+          "sha256": "5c47e8608090cbfafcf7b6fc3305d214a90d13f6aab54f3ced4b39ee158b5c13",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/5c47e8608090cbfafcf7b6fc3305d214a90d13f6aab54f3ced4b39ee158b5c13-wmost.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/bfybe.dff",
+          "sizeBytes": 3514275,
+          "sha256": "cf9ded2e79a917d72c95b17d996952872dffe745b99a9aa8b20469ed39f8fedd",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/cf9ded2e79a917d72c95b17d996952872dffe745b99a9aa8b20469ed39f8fedd-bfybe.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/bfybe.txd",
+          "sizeBytes": 849768,
+          "sha256": "14861524fc518c2143255a8a3f720f4941b355e35551b36f2edc35bb9ce512e0",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/14861524fc518c2143255a8a3f720f4941b355e35551b36f2edc35bb9ce512e0-bfybe.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmyjg.dff",
+          "sizeBytes": 1880527,
+          "sha256": "d5aeb82a57e02c1e47d1f57778d732a9fb4f041d33303160d2c790c5ec4b4c7c",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/d5aeb82a57e02c1e47d1f57778d732a9fb4f041d33303160d2c790c5ec4b4c7c-wmyjg.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/wmyjg.txd",
+          "sizeBytes": 1596512,
+          "sha256": "7b68165fe0a9a5d4e0f2a8fe56470ed9948285eb9460ab10e850c8dd3700ada9",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/7b68165fe0a9a5d4e0f2a8fe56470ed9948285eb9460ab10e850c8dd3700ada9-wmyjg.txd"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hfybe.dff",
+          "sizeBytes": 802801,
+          "sha256": "8a5026cddf2cbcdf1fc79fc4a2ac36bc9768a2f10c395161d9553022d7a42b17",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/8a5026cddf2cbcdf1fc79fc4a2ac36bc9768a2f10c395161d9553022d7a42b17-hfybe.dff"
+        },
+        {
+          "path": "modloader/NOVA-SKINS/hfybe.txd",
+          "sizeBytes": 733104,
+          "sha256": "e72c21af1847777054dd66fefc22bbd7812036bc3a70ed4bc545c37a19f4615b",
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/e72c21af1847777054dd66fefc22bbd7812036bc3a70ed4bc545c37a19f4615b-hfybe.txd"
         }
       ],
       "deletes": [
@@ -20282,16 +20414,16 @@
         "modloader/NOVA-PLACAS/washing.txd"
       ],
       "mods": [],
-      "totalBytes": 2743859270,
-      "publishedAt": "2026-12-18T00:58:30.742Z",
-      "notes": "Prioridade dos modelos de veiculos, sem duplicatas do pacote de placas."
+      "totalBytes": 2848780699,
+      "publishedAt": "2026-12-18T10:27:06.328Z",
+      "notes": "NOVA - 11 skins civis para PC e Android"
     }
   },
   "minimumGameBuild": 302,
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 87,
+    "version": 88,
     "models": [
       {
         "name": "admiral.dff",
@@ -23724,66 +23856,198 @@
           "archiveSizeBytes": 212890031,
           "compression": 8
         }
+      },
+      {
+        "name": "bfybe.dff",
+        "sizeBytes": 3516416,
+        "sha256": "033f284c96b1dfd42a1735b965a5170a1efc0ce6a360777af9688126d827874c",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 8762817,
+          "sizeBytes": 1507992,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "dnfylc.dff",
+        "sizeBytes": 3295232,
+        "sha256": "61b28f63e1ce067df39e9cf2fb1bf150b1f94a9a2e9c849c4cc3ac676365385a",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 10270856,
+          "sizeBytes": 1709012,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "hfybe.dff",
+        "sizeBytes": 804864,
+        "sha256": "b54f90d203e9d4d188b65c6b51ff6d2c4423e21056b8454aa086e7c7f01526ae",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 11979914,
+          "sizeBytes": 389664,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "omyri.dff",
+        "sizeBytes": 512000,
+        "sha256": "55b73623555a0d099387c0d3530b8d1544de3a956000284f5ab0e0348db538b2",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 12369624,
+          "sizeBytes": 263090,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wfybe.dff",
+        "sizeBytes": 2211840,
+        "sha256": "07e6424f2a9e22a621ad79c2504f570558a9384ee003667facc65032fc9d0982",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 12632760,
+          "sizeBytes": 976746,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wfyjg.dff",
+        "sizeBytes": 4065280,
+        "sha256": "c28f8eb1c40c08e1df22217a4258eb5d16cbf5c7852bfa9cbfe77787f7e6793a",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 13609552,
+          "sizeBytes": 2219495,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wfyri.dff",
+        "sizeBytes": 4268032,
+        "sha256": "3524fa797a232f9f356ceb3d36837f3144c20ddc1752620c2a01bdeeb328ae2e",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 15829093,
+          "sizeBytes": 2308127,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wfyro.dff",
+        "sizeBytes": 2779136,
+        "sha256": "576b359fa0af9a7fb8f07619775e0cd9a0bbca58588a785ecbf128ecf01745f1",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 18137266,
+          "sizeBytes": 1356018,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wmori.dff",
+        "sizeBytes": 198656,
+        "sha256": "88f743e79d2e8da3bba424f93e45a4065ca91419627434e65b6bf7c845eb1a2a",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 19493330,
+          "sizeBytes": 95963,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wmost.dff",
+        "sizeBytes": 786432,
+        "sha256": "67fdab8914ac6130cd13b06cff13285dcae1f3069c8e1037df6f19d2798adabc",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 19589339,
+          "sizeBytes": 369885,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
+      },
+      {
+        "name": "wmyjg.dff",
+        "sizeBytes": 1882112,
+        "sha256": "6075f1d306805f2e81f004af6279b634a784780d88cb024cd80e7aeb32211010",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 19959270,
+          "sizeBytes": 840367,
+          "archiveSizeBytes": 222539184,
+          "compression": 8
+        }
       }
     ],
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 243516,
-        "sha256": "3be1354a5566a666ece81cb38e6dbb3559a1d1e130e7e832c3d62904867e14a4",
+        "sizeBytes": 250254,
+        "sha256": "4430826823cf3a9fa110259853c344bcf9f12573f4a9255a7aaf9a638f6a9462",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-87/NOVA-CITY-87.zip",
-          "start": 212841719,
-          "sizeBytes": 47172,
-          "archiveSizeBytes": 212890031,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 222489746,
+          "sizeBytes": 48365,
+          "archiveSizeBytes": 222539184,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 968604404,
-        "sha256": "2a97cbf932ab37d491816d2b792654ba0d42d3e0cf3a8092def3ac522f3caff8",
+        "sizeBytes": 1007981938,
+        "sha256": "e7a088a87e069ef91e7488bad7ffdf2be3352290a947a8408f98b82179aad0d8",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-87/NOVA-CITY-87.zip",
-          "start": 19914759,
-          "sizeBytes": 192894410,
-          "archiveSizeBytes": 212890031,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 20799700,
+          "sizeBytes": 201656582,
+          "archiveSizeBytes": 222539184,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 926523302,
-          "fromSha256": "192f9e0253538fe065bfb4e3b0105343af622709f885331dc6bc9cd9919f0022",
-          "sha256": "a175d21cb9ffb623849aae6de8f088aedd776bb3b19dcc562d7557d7fdeff55f",
+          "fromSizeBytes": 968604404,
+          "fromSha256": "2a97cbf932ab37d491816d2b792654ba0d42d3e0cf3a8092def3ac522f3caff8",
+          "sha256": "3b7f8663b23dd9e76990924c6682de4721ec1c31c212154c4f3a112e17a96ada",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-87/NOVA-CITY-87.zip",
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
             "start": 40,
-            "sizeBytes": 9422151,
-            "archiveSizeBytes": 212890031,
+            "sizeBytes": 8762731,
+            "archiveSizeBytes": 222539184,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 12236,
-        "sha256": "486b8cfc06b7e3386e8dd3627e2c14d23919737a8754ca354130f7e0256aa798",
+        "sizeBytes": 12576,
+        "sha256": "6d6aa1535469ac0ba56db3d63a90d03fb95c01b651a7ba1c4706d4fe7965ab36",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-87/NOVA-CITY-87.zip",
-          "start": 212829767,
-          "sizeBytes": 11893,
-          "archiveSizeBytes": 212890031,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 222477455,
+          "sizeBytes": 12232,
+          "archiveSizeBytes": 222539184,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 61160,
-        "sha256": "17a331240de350f574bf86239e3afc5c7a65a64bdbbeba13cb6fcba844c20a42",
+        "sizeBytes": 62860,
+        "sha256": "f112909ecca5406e1aac798ed4f47aa205dbdf5a0ad2821793be83c696889991",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-87/NOVA-CITY-87.zip",
-          "start": 212809232,
-          "sizeBytes": 20472,
-          "archiveSizeBytes": 212890031,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-city-88/NOVA-CITY-88.zip",
+          "start": 222456345,
+          "sizeBytes": 21047,
+          "archiveSizeBytes": 222539184,
           "compression": 8
         }
       },
@@ -23911,6 +24175,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-17T22:55:54.364Z"
+    "updatedAt": "2026-12-18T10:27:06.328Z"
   }
 }
