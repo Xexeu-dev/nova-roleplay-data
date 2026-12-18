@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 81,
-  "updatedAt": "2026-12-18T10:27:06.328Z",
+  "updatedAt": "2026-12-18T21:12:18.550Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -20423,7 +20423,7 @@
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 88,
+    "version": 89,
     "models": [
       {
         "name": "admiral.dff",
@@ -24146,18 +24146,6 @@
           "archiveSizeBytes": 153344945,
           "compression": 8
         }
-      },
-      {
-        "path": "SAMP/handling.cfg",
-        "sizeBytes": 63850,
-        "sha256": "0c34bb8dbfc67d4b6f79318f2a4fc03f2321c182591072f00dbee5f54a46f9e2",
-        "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-pf-data-81/NOVA-PF-DATA-81.zip",
-          "start": 3746610,
-          "sizeBytes": 20270,
-          "archiveSizeBytes": 588004405,
-          "compression": 8
-        }
       }
     ],
     "stockMotorcycleAnimation": [
@@ -24175,6 +24163,6 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-18T10:27:06.328Z"
+    "updatedAt": "2026-12-18T21:12:18.550Z"
   }
 }
