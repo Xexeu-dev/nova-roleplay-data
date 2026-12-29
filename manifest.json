@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 81,
-  "updatedAt": "2026-12-20T10:38:06.010Z",
+  "dataVersion": 82,
+  "updatedAt": "2026-12-29T16:39:47.540Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -4666,6 +4666,18 @@
         "start": 377819250,
         "sizeBytes": 29,
         "archiveSizeBytes": 381060940,
+        "compression": 8
+      }
+    },
+    {
+      "path": "SAMP/nova5_base.dat",
+      "sizeBytes": 390,
+      "sha256": "2971da4fe140f059c38fddb50408b32aa44dafdc2112a48d59d5de90a9146fa8",
+      "source": {
+        "url": "https://github.com/Xexeu-dev/nova-roleplay-downloads/releases/download/android-world-324/nova5_base.dat.gz",
+        "start": 10,
+        "sizeBytes": 174,
+        "archiveSizeBytes": 192,
         "compression": 8
       }
     }
@@ -24170,5 +24182,6 @@
     ],
     "stockAnimationFiles": true,
     "updatedAt": "2026-12-20T10:38:06.010Z"
-  }
+  },
+  "nova5SiteSha256": "c21467cef1450d3fcdb1c069832df528a0be29a9547d755de3586e1cebd4b5ea"
 }
