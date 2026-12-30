@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataVersion": 82,
-  "updatedAt": "2026-12-29T16:39:47.540Z",
+  "updatedAt": "2026-12-30T21:18:56.522Z",
   "requiredRoots": [
     "SAMP",
     "texdb",
@@ -20441,7 +20441,7 @@
   "fileSyncSchema": 1,
   "mobileMods": {
     "schemaVersion": 1,
-    "version": 90,
+    "version": 91,
     "models": [
       {
         "name": "admiral.dff",
@@ -24006,66 +24006,90 @@
           "archiveSizeBytes": 222539184,
           "compression": 8
         }
+      },
+      {
+        "name": "sbfystr.dff",
+        "sizeBytes": 3145728,
+        "sha256": "e0670ecf7895b20fc0e0ada4a6af2a8922e4499e366db3994010148764a6a00f",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-vanilla-91/NOVA-VANILLA-91.zip",
+          "start": 888024,
+          "sizeBytes": 1597337,
+          "archiveSizeBytes": 208321812,
+          "compression": 8
+        }
+      },
+      {
+        "name": "swfystr.dff",
+        "sizeBytes": 2414592,
+        "sha256": "22107a107f291f0e268315587841e5330617a91af6c0fad792d7875ed7b30d68",
+        "source": {
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-vanilla-91/NOVA-VANILLA-91.zip",
+          "start": 2485409,
+          "sizeBytes": 1139982,
+          "archiveSizeBytes": 208321812,
+          "compression": 8
+        }
       }
     ],
     "files": [
       {
         "path": "texdb/nova_mods/nova_mods.txt",
-        "sizeBytes": 272870,
-        "sha256": "0882e01acceceaed4090dd24e627ff2f4a7b7a3a6633cc94fd46e95b0325957c",
+        "sizeBytes": 274409,
+        "sha256": "330f6eca820ee8d1dcd15797c3d7528d1715c73953474e2f4c60d568a50005ed",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-skins-90/NOVA-SKINS-90.zip",
-          "start": 205796856,
-          "sizeBytes": 56681,
-          "archiveSizeBytes": 205853927,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-vanilla-91/NOVA-VANILLA-91.zip",
+          "start": 3669590,
+          "sizeBytes": 56909,
+          "archiveSizeBytes": 208321812,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.dat",
-        "sizeBytes": 1013679608,
-        "sha256": "e4881a2556496dc13b5e85fffb7339c0781c702e422e8484d0d76986a343faba",
+        "sizeBytes": 1018311854,
+        "sha256": "eec34e1bbb5ac0e286e984e744c6e1f8403c8dcf387697d98ec432aaf636d770",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-skins-90/NOVA-SKINS-90.zip",
-          "start": 2048178,
-          "sizeBytes": 203704763,
-          "archiveSizeBytes": 205853927,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-vanilla-91/NOVA-VANILLA-91.zip",
+          "start": 3726562,
+          "sizeBytes": 204594732,
+          "archiveSizeBytes": 208321812,
           "compression": 8
         },
         "appendDelta": {
-          "fromSizeBytes": 1007981938,
-          "fromSha256": "e7a088a87e069ef91e7488bad7ffdf2be3352290a947a8408f98b82179aad0d8",
-          "sha256": "508b036ae0a47d80d159219aef647278843739a6702beaa18bb10ff9d1e71b36",
+          "fromSizeBytes": 1013679608,
+          "fromSha256": "e4881a2556496dc13b5e85fffb7339c0781c702e422e8484d0d76986a343faba",
+          "sha256": "f73f7951f3551dc488dfbfdfece682e2270496050c32e57fd4f065ffe1c068d4",
           "source": {
-            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-skins-90/NOVA-SKINS-90.zip",
+            "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-vanilla-91/NOVA-VANILLA-91.zip",
             "start": 40,
-            "sizeBytes": 2048075,
-            "archiveSizeBytes": 205853927,
+            "sizeBytes": 887936,
+            "archiveSizeBytes": 208321812,
             "compression": 8
           }
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.toc",
-        "sizeBytes": 14004,
-        "sha256": "480f7d72bda1c8b5520da55120a82cdf7ba6dbd1decf750fa857a8d0b61677ca",
+        "sizeBytes": 14096,
+        "sha256": "7aa194d3c4a7aa30298a292a6b589cdc59b7f2f6c4ada5fb03ff3453e288a962",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-skins-90/NOVA-SKINS-90.zip",
-          "start": 205783231,
-          "sizeBytes": 13566,
-          "archiveSizeBytes": 205853927,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-vanilla-91/NOVA-VANILLA-91.zip",
+          "start": 3655881,
+          "sizeBytes": 13650,
+          "archiveSizeBytes": 208321812,
           "compression": 8
         }
       },
       {
         "path": "texdb/nova_mods/nova_mods.etc.tmb",
-        "sizeBytes": 84316,
-        "sha256": "553ad6ef58636145f9ef2da240b7d26a17d10192aa60f4970633d91f339e7db1",
+        "sizeBytes": 84776,
+        "sha256": "85e1af010adbdb6f20be5941655913de01cbd13b0cb37a52d2c353feeee07b74",
         "source": {
-          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-skins-90/NOVA-SKINS-90.zip",
-          "start": 205753004,
-          "sizeBytes": 30164,
-          "archiveSizeBytes": 205853927,
+          "url": "https://github.com/Xexeu-dev/nova-roleplay-data/releases/download/nova-vanilla-91/NOVA-VANILLA-91.zip",
+          "start": 3625454,
+          "sizeBytes": 30364,
+          "archiveSizeBytes": 208321812,
           "compression": 8
         }
       },
@@ -24181,7 +24205,7 @@
       }
     ],
     "stockAnimationFiles": true,
-    "updatedAt": "2026-12-20T10:38:06.010Z"
+    "updatedAt": "2026-12-30T21:18:56.522Z"
   },
   "nova5SiteSha256": "c21467cef1450d3fcdb1c069832df528a0be29a9547d755de3586e1cebd4b5ea"
 }
